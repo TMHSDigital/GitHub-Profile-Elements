@@ -1,0 +1,27 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 6 * * 1' # weekly: hosted services and badges change under us
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generated files are up to date
+        run: |
+          node scripts/build.mjs --offline
+          git diff --exit-code || { echo "::error::Run node scripts/build.mjs and commit the result."; exit 1; }
+      - name: Every image renders
+        run: node scripts/check.mjs ${{ github.event_name == 'pull_request' && ' ' || '--remote' }}
