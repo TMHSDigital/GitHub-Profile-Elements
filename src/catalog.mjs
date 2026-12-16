@@ -46,6 +46,14 @@ export const languages = [
   ['Solidity', '363636', 'solidity'],
   ['Markdown', '000000', 'markdown'],
   ['LaTeX', '008080', 'latex'],
+  ['Fortran', '734F96', 'fortran'],
+  ['Erlang', 'A90533', 'erlang'],
+  ['F#', '378BBA', 'fsharp'],
+  ['Nix', '5277C3', 'nixos'],
+  ['WebAssembly', '654FF0', 'webassembly'],
+  ['Gleam', 'FFAFF3', 'gleam'],
+  ['Crystal', '000000', 'crystal'],
+  ['Assembly', '6E4C13', ''],
 ];
 
 export const frameworks = [
@@ -85,6 +93,18 @@ export const frameworks = [
   ['Unity', '000000', 'unity'],
   ['Unreal Engine', '0E1128', 'unrealengine'],
   ['Qt', '41CD52', 'qt'],
+  ['Hono', 'E36002', 'hono'],
+  ['Phoenix', 'FD4F00', 'phoenixframework'],
+  ['Gin', '008ECF', 'gin'],
+  ['Prisma', '2D3748', 'prisma'],
+  ['Jupyter', 'F37626', 'jupyter'],
+  ['pandas', '150458', 'pandas'],
+  ['NumPy', '013243', 'numpy'],
+  ['scikit-learn', 'F7931E', 'scikitlearn'],
+  ['LangChain', '1C3C3C', 'langchain'],
+  ['Phaser', '8A2BE2', ''],
+  ['Bevy', '232326', 'bevy'],
+  ['Ionic', '3880FF', 'ionic'],
 ];
 
 export const tools = [
@@ -136,6 +156,30 @@ export const tools = [
   ['Hugging Face', 'FFD21E', 'huggingface'],
   ['Ollama', '000000', 'ollama'],
   ['Claude', 'D97757', 'claude'],
+  ['Zed', '084CCF', 'zedindustries'],
+  ['tmux', '1BB91F', 'tmux'],
+  ['Zsh', 'F15A24', 'zsh'],
+  ['Podman', '892CA0', 'podman'],
+  ['Helm', '0F1689', 'helm'],
+  ['Argo', 'EF7B4D', 'argo'],
+  ['Jenkins', 'D24939', 'jenkins'],
+  ['Sentry', '362D59', 'sentry'],
+  ['Proxmox', 'E57000', 'proxmox'],
+  ['Home Assistant', '18BCF2', 'homeassistant'],
+  ['DuckDB', 'FFF000', 'duckdb'],
+  ['ClickHouse', 'FFCC01', 'clickhouse'],
+  ['Kafka', '231F20', 'apachekafka'],
+  ['RabbitMQ', 'FF6600', 'rabbitmq'],
+  ['Elasticsearch', '005571', 'elasticsearch'],
+  ['DigitalOcean', '0080FF', 'digitalocean'],
+  ['Hetzner', 'D50C2D', 'hetzner'],
+  ['Fly.io', '24175B', 'flydotio'],
+  ['Kali Linux', '557C94', 'kalilinux'],
+  ['Wireshark', '1679A7', 'wireshark'],
+  ['Burp Suite', 'FF6633', 'burpsuite'],
+  ['Aseprite', '7D929E', 'aseprite'],
+  ['GitHub Copilot', '000000', 'githubcopilot'],
+  ['Cursor', '000000', 'cursor'],
 ];
 
 // [label, color, logo, profile URL pattern]. YOUR_HANDLE is the placeholder to replace.
@@ -168,6 +212,22 @@ export const socials = [
   ['GitHub Sponsors', 'EA4AAA', 'githubsponsors', 'https://github.com/sponsors/YOUR_HANDLE'],
   ['Email', '0B57D0', 'maildotru', 'mailto:you@example.com'],
   ['Website', '3D4A5C', 'firefoxbrowser', 'https://example.com'],
+  ['Codeberg', '2185D0', 'codeberg', 'https://codeberg.org/YOUR_HANDLE'],
+  ['itch.io', 'FA5C5C', 'itchdotio', 'https://YOUR_HANDLE.itch.io'],
+  ['Steam', '000000', 'steam', 'https://steamcommunity.com/id/YOUR_HANDLE'],
+  ['Spotify', '1DB954', 'spotify', 'https://open.spotify.com/user/YOUR_ID'],
+  ['Product Hunt', 'DA552F', 'producthunt', 'https://www.producthunt.com/@YOUR_HANDLE'],
+  ['Hacker News', 'FF6600', 'ycombinator', 'https://news.ycombinator.com/user?id=YOUR_HANDLE'],
+  ['npm', 'CB3837', 'npm', 'https://www.npmjs.com/~YOUR_HANDLE'],
+  ['PyPI', '3775A9', 'pypi', 'https://pypi.org/user/YOUR_HANDLE'],
+  ['Docker Hub', '2496ED', 'docker', 'https://hub.docker.com/u/YOUR_HANDLE'],
+  ['Hugging Face', 'FFD21E', 'huggingface', 'https://huggingface.co/YOUR_HANDLE'],
+  ['ORCID', 'A6CE39', 'orcid', 'https://orcid.org/YOUR_ID'],
+  ['Google Scholar', '4285F4', 'googlescholar', 'https://scholar.google.com/citations?user=YOUR_ID'],
+  ['Exercism', '604FCD', 'exercism', 'https://exercism.org/profiles/YOUR_HANDLE'],
+  ['Codewars', 'B1361E', 'codewars', 'https://www.codewars.com/users/YOUR_HANDLE'],
+  ['Codeforces', '1F8ACB', 'codeforces', 'https://codeforces.com/profile/YOUR_HANDLE'],
+  ['Matrix', '000000', 'matrix', 'https://matrix.to/#/@YOUR_HANDLE:matrix.org'],
 ];
 
 // Status badges. `live` ones read GitHub data through shields.io and use DEMO_USER / DEMO_REPO in previews.
@@ -188,6 +248,12 @@ export const status = [
   { name: 'Repo size', path: 'github/repo-size/{repo}', query: {}, link: 'https://github.com/{repo}', live: true },
   { name: 'Contributors', path: 'github/contributors/{repo}', query: {}, link: 'https://github.com/{repo}/graphs/contributors', live: true },
   { name: 'Watchers', path: 'github/watchers/{repo}', query: { logo: 'github' }, link: 'https://github.com/{repo}/watchers', live: true },
+  { name: 'Release date', path: 'github/release-date/{repo}', query: {}, link: 'https://github.com/{repo}/releases', live: true },
+  { name: 'Commits since release', path: 'github/commits-since/{repo}/latest', query: {}, link: 'https://github.com/{repo}/commits', live: true },
+  { name: 'Code size', path: 'github/languages/code-size/{repo}', query: {}, link: 'https://github.com/{repo}', live: true },
+  { name: 'Closed issues', path: 'github/issues-closed/{repo}', query: {}, link: 'https://github.com/{repo}/issues?q=is%3Aclosed', live: true },
+  { name: 'Created', path: 'github/created-at/{repo}', query: {}, link: 'https://github.com/{repo}', live: true },
+  { name: 'Sponsors', path: 'github/sponsors/{user}', query: { logo: 'githubsponsors' }, link: 'https://github.com/sponsors/{user}', live: true, note: 'Shows 0 until you join GitHub Sponsors.' },
   // Static status badges: [label, message, color]
   { name: 'Open to work', static: ['status', 'open to work', '2DA44E'] },
   { name: 'Currently busy', static: ['status', 'heads down', 'BF8700'] },
@@ -199,6 +265,10 @@ export const status = [
   { name: 'Currently building', static: ['building', 'a home lab', '0969DA'] },
   { name: 'Time zone', static: ['time zone', 'UTC−5', '57606A'] },
   { name: 'Response time', static: ['replies within', '48 hours', '1F883D'] },
+  { name: 'Pronouns', static: ['pronouns', 'they/them', '6E40C9'], note: 'Set the message to your pronouns.' },
+  { name: 'Speaks', static: ['speaks', 'English · Español', '0969DA'] },
+  { name: 'Hacktoberfest', static: ['Hacktoberfest', '2026 contributor', 'FF8AE2'] },
+  { name: 'Mentoring', static: ['mentoring', 'open', '2DA44E'] },
 ];
 
 // Stats cards from public services. These are third-party: they can rate-limit or go down,
@@ -306,6 +376,12 @@ export const sections = [
   { id: 'theme-aware-image', name: 'Theme-aware image', blurb: 'Serve a different SVG to light and dark mode viewers.' },
   { id: 'auto-updating', name: 'Auto-updating list', blurb: 'Comment markers a scheduled workflow can fill with your latest posts or releases.' },
   { id: 'footer', name: 'Footer', blurb: 'A divider and a one-line sign-off.' },
+  { id: 'toc', name: 'Table of contents', blurb: 'A row of links to the headings further down your README.' },
+  { id: 'timeline', name: 'Timeline', blurb: 'A short career history, newest first, one line per year.' },
+  { id: 'talks', name: 'Talks and writing', blurb: 'Talks with slides and video, and posts with reading times.' },
+  { id: 'two-column', name: 'Two-column intro', blurb: 'Text on the left and status images on the right, using a table.' },
+  { id: 'services', name: 'Services', blurb: 'What people can hire you for, with a call-to-action badge.' },
+  { id: 'faq', name: 'FAQ', blurb: 'Questions people keep asking, each behind its own toggle.' },
 ];
 
 export const layouts = [
@@ -315,4 +391,8 @@ export const layouts = [
   { id: 'creative', name: 'Designer and creative', blurb: 'Contour header, a now-playing strip and project tables.' },
   { id: 'maintainer', name: 'Open-source maintainer', blurb: 'Project cards with live status badges and a sponsor link.' },
   { id: 'learner', name: 'Student and learner', blurb: 'Learning meters, a now section and a streak card.' },
+  { id: 'security', name: 'Security researcher', blurb: 'Punch-card header, lab profile badges, toolbox and write-ups.' },
+  { id: 'gamedev', name: 'Game developer', blurb: 'Orbit header, a passing build log and a games table with itch.io links.' },
+  { id: 'data', name: 'Data scientist', blurb: 'Skyline header, notebook stack and analyses with the question each answers.' },
+  { id: 'theme-aware', name: 'Light and dark', blurb: 'Every image switches with the reader’s GitHub theme.' },
 ];

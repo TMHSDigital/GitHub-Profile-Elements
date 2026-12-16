@@ -8,7 +8,7 @@ Building blocks for a profile README. Each preview below is the template rendere
 
 ## Contents
 
-[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer)
+[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq)
 
 ## Intro
 
@@ -312,6 +312,204 @@ A divider and a one-line sign-off.
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-notch.svg" width="100%" alt="">
 
 <p align="center"><sub>Thanks for reading. Issues and pull requests on any of my repos are welcome.</sub></p>
+```
+
+</details>
+
+## Table of contents
+
+A row of links to the headings further down your README.
+
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#writing">Writing</a> ·
+  <a href="#contact">Contact</a>
+</p>
+
+<sub>GitHub turns every heading into an anchor: <code>## About</code> becomes <code>#about</code>. Lowercase it, drop punctuation, and swap spaces for hyphens.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#writing">Writing</a> ·
+  <a href="#contact">Contact</a>
+</p>
+
+<sub>GitHub turns every heading into an anchor: <code>## About</code> becomes <code>#about</code>. Lowercase it, drop punctuation, and swap spaces for hyphens.</sub>
+```
+
+</details>
+
+## Timeline
+
+A short career history, newest first, one line per year.
+
+| When | What |
+|---|---|
+| **2026** | Lead on the build tooling team at Example Co. Cut CI time by 40%. |
+| **2024** | Shipped my first open-source CLI; it now has 300 contributors. |
+| **2022** | Backend engineer, payments. Learned to love idempotency keys. |
+| **2020** | Self-taught, one tutorial at a time. First pull request merged. |
+
+<details>
+<summary>Source</summary>
+
+```md
+| When | What |
+|---|---|
+| **2026** | Lead on the build tooling team at Example Co. Cut CI time by 40%. |
+| **2024** | Shipped my first open-source CLI; it now has 300 contributors. |
+| **2022** | Backend engineer, payments. Learned to love idempotency keys. |
+| **2020** | Self-taught, one tutorial at a time. First pull request merged. |
+```
+
+</details>
+
+## Talks and writing
+
+Talks with slides and video, and posts with reading times.
+
+#### Talks
+- **Making CI boring** · Example Conf 2026 · [slides](https://example.com/slides) · [video](https://example.com/video)
+- **Postgres for people who fear it** · Local meetup, 2025 · [slides](https://example.com/slides)
+
+#### Writing
+- [Why my tests run in 9 seconds](https://example.com/posts/fast-tests) · 6 min read
+- [The pull request template that halved review time](https://example.com/posts/pr-template) · 4 min read
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Talks
+- **Making CI boring** · Example Conf 2026 · [slides](https://example.com/slides) · [video](https://example.com/video)
+- **Postgres for people who fear it** · Local meetup, 2025 · [slides](https://example.com/slides)
+
+#### Writing
+- [Why my tests run in 9 seconds](https://example.com/posts/fast-tests) · 6 min read
+- [The pull request template that halved review time](https://example.com/posts/pr-template) · 4 min read
+```
+
+</details>
+
+## Two-column intro
+
+Text on the left and status images on the right, using a table.
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>Hi, I'm Your Name</h3>
+      <p>I build developer tools and write about the boring parts of shipping software.</p>
+      <p>Right now: a faster test runner and a lot of Rust.</p>
+      <p><a href="https://example.com">Website</a> · <a href="mailto:you@example.com">Email</a></p>
+    </td>
+    <td width="42%" valign="top">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC-5">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work from March">
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>Source</summary>
+
+```md
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>Hi, I'm Your Name</h3>
+      <p>I build developer tools and write about the boring parts of shipping software.</p>
+      <p>Right now: a faster test runner and a lot of Rust.</p>
+      <p><a href="https://example.com">Website</a> · <a href="mailto:you@example.com">Email</a></p>
+    </td>
+    <td width="42%" valign="top">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC-5">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work from March">
+    </td>
+  </tr>
+</table>
+```
+
+</details>
+
+## Services
+
+What people can hire you for, with a call-to-action badge.
+
+#### Work with me
+| | |
+|---|---|
+| **Code review** | A second pair of eyes on a pull request or a whole codebase, written up within a week. |
+| **CI and build speed** | Find out why your pipeline takes 30 minutes and make it take 5. |
+| **Pairing** | An hour on a call working through your problem together. |
+
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Book%20a%20call-0B57D0?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a call"></a>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Work with me
+| | |
+|---|---|
+| **Code review** | A second pair of eyes on a pull request or a whole codebase, written up within a week. |
+| **CI and build speed** | Find out why your pipeline takes 30 minutes and make it take 5. |
+| **Pairing** | An hour on a call working through your problem together. |
+
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Book%20a%20call-0B57D0?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a call"></a>
+```
+
+</details>
+
+## FAQ
+
+Questions people keep asking, each behind its own toggle.
+
+<details>
+<summary><b>Do you take contract work?</b></summary>
+
+Yes, for build tooling and CI projects of two weeks or longer. Email me with what you're trying to fix.
+</details>
+
+<details>
+<summary><b>Can I use your projects at work?</b></summary>
+
+Everything here is MIT licensed unless the repo says otherwise. A link back is appreciated, not required.
+</details>
+
+<details>
+<summary><b>How do I report a security problem?</b></summary>
+
+Please don't open a public issue. Use the repository's private vulnerability reporting, or email me.
+</details>
+
+<details>
+<summary>Source</summary>
+
+```md
+<details>
+<summary><b>Do you take contract work?</b></summary>
+
+Yes, for build tooling and CI projects of two weeks or longer. Email me with what you're trying to fix.
+</details>
+
+<details>
+<summary><b>Can I use your projects at work?</b></summary>
+
+Everything here is MIT licensed unless the repo says otherwise. A link back is appreciated, not required.
+</details>
+
+<details>
+<summary><b>How do I report a security problem?</b></summary>
+
+Please don't open a public issue. Use the repository's private vulnerability reporting, or email me.
+</details>
 ```
 
 </details>

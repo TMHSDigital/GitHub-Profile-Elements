@@ -7,7 +7,7 @@ Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#socials)
 
 <details>
-<summary>All 28 at a glance</summary>
+<summary>All 44 at a glance</summary>
 <br>
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -38,12 +38,28 @@ Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR
 ![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)
 ![Email](https://img.shields.io/badge/Email-0B57D0?style=for-the-badge&logo=maildotru&logoColor=white)
 ![Website](https://img.shields.io/badge/Website-3D4A5C?style=for-the-badge&logo=firefoxbrowser&logoColor=white)
+![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=codeberg&logoColor=white)
+![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)
+![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)
+![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
+![Product Hunt](https://img.shields.io/badge/Product%20Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)
+![Hacker News](https://img.shields.io/badge/Hacker%20News-FF6600?style=for-the-badge&logo=ycombinator&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
+![Docker Hub](https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=black)
+![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)
+![Exercism](https://img.shields.io/badge/Exercism-604FCD?style=for-the-badge&logo=exercism&logoColor=white)
+![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)
+![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)
+![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)
 
 </details>
 
 ## Contents
 
-[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website)
+[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website) · [Codeberg](#codeberg) · [itch.io](#itchio) · [Steam](#steam) · [Spotify](#spotify) · [Product Hunt](#product-hunt) · [Hacker News](#hacker-news) · [npm](#npm) · [PyPI](#pypi) · [Docker Hub](#docker-hub) · [Hugging Face](#hugging-face) · [ORCID](#orcid) · [Google Scholar](#google-scholar) · [Exercism](#exercism) · [Codewars](#codewars) · [Codeforces](#codeforces) · [Matrix](#matrix)
 
 ## GitHub
 
@@ -269,4 +285,132 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 [![Website](https://img.shields.io/badge/Website-3D4A5C?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://example.com)
+```
+
+## Codeberg
+
+![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=codeberg&logoColor=white)
+
+```md
+[![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=codeberg&logoColor=white)](https://codeberg.org/YOUR_HANDLE)
+```
+
+## itch.io
+
+![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)
+
+```md
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://YOUR_HANDLE.itch.io)
+```
+
+## Steam
+
+![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)
+
+```md
+[![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/YOUR_HANDLE)
+```
+
+## Spotify
+
+![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
+
+```md
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/YOUR_ID)
+```
+
+## Product Hunt
+
+![Product Hunt](https://img.shields.io/badge/Product%20Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)
+
+```md
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/@YOUR_HANDLE)
+```
+
+## Hacker News
+
+![Hacker News](https://img.shields.io/badge/Hacker%20News-FF6600?style=for-the-badge&logo=ycombinator&logoColor=white)
+
+```md
+[![Hacker News](https://img.shields.io/badge/Hacker%20News-FF6600?style=for-the-badge&logo=ycombinator&logoColor=white)](https://news.ycombinator.com/user?id=YOUR_HANDLE)
+```
+
+## npm
+
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+
+```md
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~YOUR_HANDLE)
+```
+
+## PyPI
+
+![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
+
+```md
+[![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/user/YOUR_HANDLE)
+```
+
+## Docker Hub
+
+![Docker Hub](https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+```md
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/u/YOUR_HANDLE)
+```
+
+## Hugging Face
+
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+```md
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/YOUR_HANDLE)
+```
+
+## ORCID
+
+![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=black)
+
+```md
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=black)](https://orcid.org/YOUR_ID)
+```
+
+## Google Scholar
+
+![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)
+
+```md
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=YOUR_ID)
+```
+
+## Exercism
+
+![Exercism](https://img.shields.io/badge/Exercism-604FCD?style=for-the-badge&logo=exercism&logoColor=white)
+
+```md
+[![Exercism](https://img.shields.io/badge/Exercism-604FCD?style=for-the-badge&logo=exercism&logoColor=white)](https://exercism.org/profiles/YOUR_HANDLE)
+```
+
+## Codewars
+
+![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)
+
+```md
+[![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](https://www.codewars.com/users/YOUR_HANDLE)
+```
+
+## Codeforces
+
+![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)
+
+```md
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/YOUR_HANDLE)
+```
+
+## Matrix
+
+![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)
+
+```md
+[![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@YOUR_HANDLE:matrix.org)
 ```

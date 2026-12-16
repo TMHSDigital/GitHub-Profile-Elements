@@ -484,7 +484,7 @@ export function headerPunchcard(input = {}) {
 <g font-family="${MONO}" font-size="12" font-weight="700" fill="${t.ink}" text-anchor="middle">${printed}</g>
 <g font-family="${MONO}" font-size="8" fill="${t.muted}" text-anchor="middle" opacity="0.7">${digits.join('')}</g>
 ${holes.join('')}
-<text x="1136" y="268" text-anchor="end" font-family="${MONO}" font-size="11" fill="${t.muted}">80 COLUMN · ${cols} USED</text>
+<text x="1136" y="96" text-anchor="end" font-family="${MONO}" font-size="11" fill="${t.muted}">80 COLUMN · ${cols} USED</text>
 </svg>`;
 }
 

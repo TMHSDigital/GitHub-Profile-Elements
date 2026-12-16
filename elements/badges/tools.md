@@ -7,7 +7,7 @@ Editors, databases, clouds, build tools and hardware.
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#tools)
 
 <details>
-<summary>All 48 at a glance</summary>
+<summary>All 72 at a glance</summary>
 <br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -58,12 +58,36 @@ Editors, databases, clouds, build tools and hardware.
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Zed](https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white)
+![tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)
+![Zsh](https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Argo](https://img.shields.io/badge/Argo-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=black)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white)
+![Fly.io](https://img.shields.io/badge/Fly.io-24175B?style=for-the-badge&logo=flydotio&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 
 </details>
 
 ## Contents
 
-[Git](#git) · [GitHub](#github) · [GitLab](#gitlab) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [npm](#npm) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Hugging Face](#hugging-face) · [Ollama](#ollama) · [Claude](#claude)
+[Git](#git) · [GitHub](#github) · [GitLab](#gitlab) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [npm](#npm) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Hugging Face](#hugging-face) · [Ollama](#ollama) · [Claude](#claude) · [Zed](#zed) · [tmux](#tmux) · [Zsh](#zsh) · [Podman](#podman) · [Helm](#helm) · [Argo](#argo) · [Jenkins](#jenkins) · [Sentry](#sentry) · [Proxmox](#proxmox) · [Home Assistant](#home-assistant) · [DuckDB](#duckdb) · [ClickHouse](#clickhouse) · [Kafka](#kafka) · [RabbitMQ](#rabbitmq) · [Elasticsearch](#elasticsearch) · [DigitalOcean](#digitalocean) · [Hetzner](#hetzner) · [Fly.io](#flyio) · [Kali Linux](#kali-linux) · [Wireshark](#wireshark) · [Burp Suite](#burp-suite) · [Aseprite](#aseprite) · [GitHub Copilot](#github-copilot) · [Cursor](#cursor)
 
 ## Git
 
@@ -447,4 +471,196 @@ Editors, databases, clouds, build tools and hardware.
 
 ```md
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+```
+
+## Zed
+
+![Zed](https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white)
+
+```md
+![Zed](https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white)
+```
+
+## tmux
+
+![tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)
+
+```md
+![tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)
+```
+
+## Zsh
+
+![Zsh](https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white)
+
+```md
+![Zsh](https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white)
+```
+
+## Podman
+
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+
+```md
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+```
+
+## Helm
+
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+
+```md
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+```
+
+## Argo
+
+![Argo](https://img.shields.io/badge/Argo-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+
+```md
+![Argo](https://img.shields.io/badge/Argo-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+```
+
+## Jenkins
+
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+```md
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+```
+
+## Sentry
+
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+
+```md
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+```
+
+## Proxmox
+
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+
+```md
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+```
+
+## Home Assistant
+
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=black)
+
+```md
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=black)
+```
+
+## DuckDB
+
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+
+```md
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+```
+
+## ClickHouse
+
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+
+```md
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+```
+
+## Kafka
+
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+```md
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+```
+
+## RabbitMQ
+
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
+```md
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+```
+
+## Elasticsearch
+
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+
+```md
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+```
+
+## DigitalOcean
+
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+
+```md
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+```
+
+## Hetzner
+
+![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white)
+
+```md
+![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white)
+```
+
+## Fly.io
+
+![Fly.io](https://img.shields.io/badge/Fly.io-24175B?style=for-the-badge&logo=flydotio&logoColor=white)
+
+```md
+![Fly.io](https://img.shields.io/badge/Fly.io-24175B?style=for-the-badge&logo=flydotio&logoColor=white)
+```
+
+## Kali Linux
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+```md
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+```
+
+## Wireshark
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+
+```md
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+```
+
+## Burp Suite
+
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+
+```md
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+```
+
+## Aseprite
+
+![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
+
+```md
+![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
+```
+
+## GitHub Copilot
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+
+```md
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+```
+
+## Cursor
+
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+
+```md
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 ```

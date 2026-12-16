@@ -71,6 +71,18 @@
   107,
   28
  ],
+ "https://img.shields.io/badge/Argo-EF7B4D?style=for-the-badge&logo=argo&logoColor=white": [
+  81,
+  28
+ ],
+ "https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white": [
+  109,
+  28
+ ],
+ "https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge": [
+  93,
+  28
+ ],
  "https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white": [
   88,
   28
@@ -81,6 +93,10 @@
  ],
  "https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white": [
   106,
+  28
+ ],
+ "https://img.shields.io/badge/Bevy-232326?style=for-the-badge&logo=bevy&logoColor=white": [
+  78,
   28
  ],
  "https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white": [
@@ -95,12 +111,24 @@
   104,
   28
  ],
+ "https://img.shields.io/badge/Book%20a%20call-0B57D0?style=for-the-badge&logo=googlecalendar&logoColor=white": [
+  132,
+  28
+ ],
  "https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white": [
   123,
   28
  ],
  "https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white": [
   72,
+  28
+ ],
+ "https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white": [
+  87,
+  20
+ ],
+ "https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white": [
+  125,
   28
  ],
  "https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black": [
@@ -127,6 +155,10 @@
   96,
   28
  ],
+ "https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black": [
+  129,
+  28
+ ],
  "https://img.shields.io/badge/Clojure-5881D8?style=for-the-badge&logo=clojure&logoColor=white": [
   103,
   28
@@ -137,6 +169,26 @@
  ],
  "https://img.shields.io/badge/CodePen-000000?style=for-the-badge": [
   86,
+  28
+ ],
+ "https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=codeberg&logoColor=white": [
+  115,
+  28
+ ],
+ "https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white": [
+  131,
+  28
+ ],
+ "https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white": [
+  118,
+  28
+ ],
+ "https://img.shields.io/badge/Crystal-000000?style=for-the-badge&logo=crystal&logoColor=white": [
+  103,
+  28
+ ],
+ "https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white": [
+  98,
   28
  ],
  "https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white": [
@@ -155,12 +207,20 @@
   81,
   28
  ],
+ "https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white": [
+  146,
+  28
+ ],
  "https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white": [
   105,
   28
  ],
  "https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white": [
   98,
+  28
+ ],
+ "https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white": [
+  130,
   28
  ],
  "https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white": [
@@ -171,8 +231,16 @@
   111,
   28
  ],
+ "https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black": [
+  99,
+  28
+ ],
  "https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white": [
   93,
+  28
+ ],
+ "https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white": [
+  152,
   28
  ],
  "https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white": [
@@ -187,12 +255,24 @@
   85,
   28
  ],
+ "https://img.shields.io/badge/Erlang-A90533?style=for-the-badge&logo=erlang&logoColor=white": [
+  97,
+  28
+ ],
+ "https://img.shields.io/badge/Exercism-604FCD?style=for-the-badge&logo=exercism&logoColor=white": [
+  112,
+  28
+ ],
  "https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white": [
   79,
   28
  ],
  "https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white": [
   103,
+  28
+ ],
+ "https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=white": [
+  62,
   28
  ],
  "https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white": [
@@ -223,8 +303,20 @@
   102,
   28
  ],
+ "https://img.shields.io/badge/Fly.io-24175B?style=for-the-badge&logo=flydotio&logoColor=white": [
+  89,
+  28
+ ],
+ "https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white": [
+  106,
+  28
+ ],
  "https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white": [
   112,
+  28
+ ],
+ "https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white": [
+  70,
   28
  ],
  "https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white": [
@@ -233,6 +325,10 @@
  ],
  "https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white": [
   161,
+  28
+ ],
+ "https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white": [
+  160,
   28
  ],
  "https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white": [
@@ -247,6 +343,14 @@
   94,
   28
  ],
+ "https://img.shields.io/badge/Gleam-FFAFF3?style=for-the-badge&logo=gleam&logoColor=black": [
+  88,
+  28
+ ],
+ "https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white": [
+  43,
+  20
+ ],
  "https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white": [
   63,
   28
@@ -257,6 +361,10 @@
  ],
  "https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white": [
   147,
+  28
+ ],
+ "https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white": [
+  165,
   28
  ],
  "https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white": [
@@ -275,6 +383,14 @@
   142,
   28
  ],
+ "https://img.shields.io/badge/Hacker%20News-FF6600?style=for-the-badge&logo=ycombinator&logoColor=white": [
+  140,
+  28
+ ],
+ "https://img.shields.io/badge/Hacktoberfest-2026%20contributor-FF8AE2?style=for-the-badge": [
+  286,
+  28
+ ],
  "https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white": [
   117,
   28
@@ -283,12 +399,32 @@
   103,
   28
  ],
+ "https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white": [
+  80,
+  28
+ ],
+ "https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white": [
+  105,
+  28
+ ],
+ "https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=black": [
+  162,
+  28
+ ],
  "https://img.shields.io/badge/Homebrew-FBB040?style=for-the-badge&logo=homebrew&logoColor=black": [
   120,
   28
  ],
+ "https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white": [
+  82,
+  28
+ ],
  "https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black": [
   145,
+  28
+ ],
+ "https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white": [
+  85,
   28
  ],
  "https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white": [
@@ -297,6 +433,10 @@
  ],
  "https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black": [
   127,
+  28
+ ],
+ "https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white": [
+  102,
   28
  ],
  "https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white": [
@@ -311,12 +451,28 @@
   83,
   28
  ],
+ "https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white": [
+  102,
+  28
+ ],
+ "https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white": [
+  87,
+  28
+ ],
  "https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=black": [
   96,
   28
  ],
  "https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white": [
   96,
+  28
+ ],
+ "https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white": [
+  81,
+  20
+ ],
+ "https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white": [
+  123,
   28
  ],
  "https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white": [
@@ -337,6 +493,10 @@
  ],
  "https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white": [
   85,
+  28
+ ],
+ "https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white": [
+  123,
   28
  ],
  "https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white": [
@@ -361,6 +521,10 @@
  ],
  "https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white": [
   118,
+  28
+ ],
+ "https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white": [
+  96,
   28
  ],
  "https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white": [
@@ -399,6 +563,10 @@
   88,
   28
  ],
+ "https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white": [
+  69,
+  28
+ ],
  "https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white": [
   101,
   28
@@ -407,12 +575,20 @@
   98,
   28
  ],
+ "https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white": [
+  90,
+  28
+ ],
  "https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=black": [
   80,
   28
  ],
  "https://img.shields.io/badge/OCaml-EC6813?style=for-the-badge&logo=ocaml&logoColor=white": [
   89,
+  28
+ ],
+ "https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=black": [
+  87,
   28
  ],
  "https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white": [
@@ -439,6 +615,18 @@
   77,
   28
  ],
+ "https://img.shields.io/badge/Phaser-8A2BE2?style=for-the-badge": [
+  77,
+  28
+ ],
+ "https://img.shields.io/badge/Phoenix-FD4F00?style=for-the-badge&logo=phoenixframework&logoColor=white": [
+  105,
+  28
+ ],
+ "https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white": [
+  101,
+  28
+ ],
  "https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white": [
   131,
   28
@@ -455,13 +643,33 @@
   109,
   28
  ],
+ "https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white": [
+  96,
+  28
+ ],
+ "https://img.shields.io/badge/Product%20Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white": [
+  148,
+  28
+ ],
  "https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white": [
   134,
+  28
+ ],
+ "https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white": [
+  109,
+  28
+ ],
+ "https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white": [
+  76,
   28
  ],
  "https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white": [
   106,
   28
+ ],
+ "https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white": [
+  67,
+  20
  ],
  "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white": [
   98,
@@ -473,6 +681,10 @@
  ],
  "https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white": [
   52,
+  28
+ ],
+ "https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white": [
+  115,
   28
  ],
  "https://img.shields.io/badge/Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white": [
@@ -527,6 +739,10 @@
   86,
   28
  ],
+ "https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white": [
+  96,
+  28
+ ],
  "https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white": [
   101,
   28
@@ -535,12 +751,20 @@
   109,
   28
  ],
+ "https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white": [
+  102,
+  28
+ ],
  "https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white": [
   96,
   28
  ],
  "https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white": [
   165,
+  28
+ ],
+ "https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white": [
+  87,
   28
  ],
  "https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white": [
@@ -643,12 +867,24 @@
   90,
   28
  ],
+ "https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white": [
+  143,
+  28
+ ],
  "https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black": [
   108,
   28
  ],
  "https://img.shields.io/badge/Website-3D4A5C?style=for-the-badge&logo=firefoxbrowser&logoColor=white": [
   104,
+  28
+ ],
+ "https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white": [
+  83,
+  20
+ ],
+ "https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white": [
+  125,
   28
  ],
  "https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white": [
@@ -659,8 +895,16 @@
   106,
   28
  ],
+ "https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white": [
+  70,
+  28
+ ],
  "https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black": [
   68,
+  28
+ ],
+ "https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white": [
+  70,
   28
  ],
  "https://img.shields.io/badge/building-a%20home%20lab-0969DA?style=for-the-badge": [
@@ -673,6 +917,10 @@
  ],
  "https://img.shields.io/badge/htmx-3366CC?style=for-the-badge&logo=htmx&logoColor=white": [
   81,
+  28
+ ],
+ "https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white": [
+  98,
   28
  ],
  "https://img.shields.io/badge/learning-Rust-DEA584?style=for-the-badge": [
@@ -691,16 +939,40 @@
   150,
   28
  ],
+ "https://img.shields.io/badge/mentoring-open-2DA44E?style=for-the-badge": [
+  157,
+  28
+ ],
  "https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white": [
   73,
+  28
+ ],
+ "https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white": [
+  98,
   28
  ],
  "https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=black": [
   81,
   28
  ],
+ "https://img.shields.io/badge/pronouns-they%2Fthem-6E40C9?style=for-the-badge": [
+  193,
+  28
+ ],
  "https://img.shields.io/badge/replies%20within-48%20hours-1F883D?style=for-the-badge": [
   218,
+  28
+ ],
+ "https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black": [
+  140,
+  28
+ ],
+ "https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white": [
+  140,
+  28
+ ],
+ "https://img.shields.io/badge/speaks-English%20%C2%B7%20Espa%C3%B1ol-0969DA?style=for-the-badge": [
+  229,
   28
  ],
  "https://img.shields.io/badge/status-heads%20down-BF8700?style=for-the-badge": [
@@ -719,6 +991,10 @@
   160,
   28
  ],
+ "https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white": [
+  81,
+  28
+ ],
  "https://img.shields.io/github/actions/workflow/status/TMHSDigital/Am-I-Hacked/ci.yml?style=for-the-badge&branch=main&label=ci&logo=githubactions": [
   138,
   28
@@ -727,8 +1003,16 @@
   232,
   28
  ],
+ "https://img.shields.io/github/commits-since/TMHSDigital/Am-I-Hacked/latest?style=for-the-badge": [
+  201,
+  28
+ ],
  "https://img.shields.io/github/contributors/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
   152,
+  28
+ ],
+ "https://img.shields.io/github/created-at/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
+  170,
   28
  ],
  "https://img.shields.io/github/followers/TMHSDigital?style=for-the-badge&label=followers&logo=github": [
@@ -739,12 +1023,20 @@
   114,
   28
  ],
+ "https://img.shields.io/github/issues-closed/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
+  166,
+  28
+ ],
  "https://img.shields.io/github/issues-pr/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
   195,
   28
  ],
  "https://img.shields.io/github/issues/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
   150,
+  28
+ ],
+ "https://img.shields.io/github/languages/code-size/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
+  183,
   28
  ],
  "https://img.shields.io/github/languages/top/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
@@ -775,8 +1067,16 @@
   102,
   20
  ],
+ "https://img.shields.io/github/release-date/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
+  211,
+  28
+ ],
  "https://img.shields.io/github/repo-size/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
   167,
+  28
+ ],
+ "https://img.shields.io/github/sponsors/TMHSDigital?style=for-the-badge&logo=githubsponsors": [
+  139,
   28
  ],
  "https://img.shields.io/github/stars/TMHSDigital/Am-I-Hacked?style=flat-square&logo=github": [

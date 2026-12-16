@@ -7,7 +7,7 @@ Frameworks, runtimes, engines and libraries.
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#frameworks)
 
 <details>
-<summary>All 36 at a glance</summary>
+<summary>All 48 at a glance</summary>
 <br>
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -46,12 +46,24 @@ Frameworks, runtimes, engines and libraries.
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=black)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=for-the-badge&logo=phoenixframework&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Phaser](https://img.shields.io/badge/Phaser-8A2BE2?style=for-the-badge)
+![Bevy](https://img.shields.io/badge/Bevy-232326?style=for-the-badge&logo=bevy&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 
 </details>
 
 ## Contents
 
-[React](#react) · [Next.js](#nextjs) · [Vue.js](#vuejs) · [Nuxt](#nuxt) · [Svelte](#svelte) · [Angular](#angular) · [Astro](#astro) · [SolidJS](#solidjs) · [htmx](#htmx) · [Node.js](#nodejs) · [Deno](#deno) · [Bun](#bun) · [Express](#express) · [NestJS](#nestjs) · [Fastify](#fastify) · [Django](#django) · [Flask](#flask) · [FastAPI](#fastapi) · [Rails](#rails) · [Laravel](#laravel) · [Spring](#spring) · [.NET](#net) · [Tailwind CSS](#tailwind-css) · [Bootstrap](#bootstrap) · [Electron](#electron) · [Tauri](#tauri) · [Flutter](#flutter) · [React Native](#react-native) · [Expo](#expo) · [Three.js](#threejs) · [PyTorch](#pytorch) · [TensorFlow](#tensorflow) · [Godot](#godot) · [Unity](#unity) · [Unreal Engine](#unreal-engine) · [Qt](#qt)
+[React](#react) · [Next.js](#nextjs) · [Vue.js](#vuejs) · [Nuxt](#nuxt) · [Svelte](#svelte) · [Angular](#angular) · [Astro](#astro) · [SolidJS](#solidjs) · [htmx](#htmx) · [Node.js](#nodejs) · [Deno](#deno) · [Bun](#bun) · [Express](#express) · [NestJS](#nestjs) · [Fastify](#fastify) · [Django](#django) · [Flask](#flask) · [FastAPI](#fastapi) · [Rails](#rails) · [Laravel](#laravel) · [Spring](#spring) · [.NET](#net) · [Tailwind CSS](#tailwind-css) · [Bootstrap](#bootstrap) · [Electron](#electron) · [Tauri](#tauri) · [Flutter](#flutter) · [React Native](#react-native) · [Expo](#expo) · [Three.js](#threejs) · [PyTorch](#pytorch) · [TensorFlow](#tensorflow) · [Godot](#godot) · [Unity](#unity) · [Unreal Engine](#unreal-engine) · [Qt](#qt) · [Hono](#hono) · [Phoenix](#phoenix) · [Gin](#gin) · [Prisma](#prisma) · [Jupyter](#jupyter) · [pandas](#pandas) · [NumPy](#numpy) · [scikit-learn](#scikit-learn) · [LangChain](#langchain) · [Phaser](#phaser) · [Bevy](#bevy) · [Ionic](#ionic)
 
 ## React
 
@@ -339,4 +351,102 @@ Frameworks, runtimes, engines and libraries.
 
 ```md
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=black)
+```
+
+## Hono
+
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+
+```md
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+```
+
+## Phoenix
+
+![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=for-the-badge&logo=phoenixframework&logoColor=white)
+
+```md
+![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=for-the-badge&logo=phoenixframework&logoColor=white)
+```
+
+## Gin
+
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white)
+
+```md
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white)
+```
+
+## Prisma
+
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+```md
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+```
+
+## Jupyter
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+```md
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+```
+
+## pandas
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+```md
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+```
+
+## NumPy
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+```md
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+```
+
+## scikit-learn
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black)
+
+```md
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black)
+```
+
+## LangChain
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+```md
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+```
+
+## Phaser
+
+![Phaser](https://img.shields.io/badge/Phaser-8A2BE2?style=for-the-badge)
+
+Simple Icons has no logo for this brand, so the badge is text only.
+
+```md
+![Phaser](https://img.shields.io/badge/Phaser-8A2BE2?style=for-the-badge)
+```
+
+## Bevy
+
+![Bevy](https://img.shields.io/badge/Bevy-232326?style=for-the-badge&logo=bevy&logoColor=white)
+
+```md
+![Bevy](https://img.shields.io/badge/Bevy-232326?style=for-the-badge&logo=bevy&logoColor=white)
+```
+
+## Ionic
+
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+
+```md
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 ```

@@ -7,7 +7,7 @@ Programming and markup languages. Brand colors from each project; logos from Sim
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#languages)
 
 <details>
-<summary>All 34 at a glance</summary>
+<summary>All 42 at a glance</summary>
 <br>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -44,12 +44,20 @@ Programming and markup languages. Brand colors from each project; logos from Sim
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Fortran](https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white)
+![Erlang](https://img.shields.io/badge/Erlang-A90533?style=for-the-badge&logo=erlang&logoColor=white)
+![F#](https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=white)
+![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+![Gleam](https://img.shields.io/badge/Gleam-FFAFF3?style=for-the-badge&logo=gleam&logoColor=black)
+![Crystal](https://img.shields.io/badge/Crystal-000000?style=for-the-badge&logo=crystal&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
 
 </details>
 
 ## Contents
 
-[JavaScript](#javascript) · [TypeScript](#typescript) · [Python](#python) · [Go](#go) · [Rust](#rust) · [C](#c) · [C++](#c-1) · [C#](#c-2) · [Java](#java) · [Kotlin](#kotlin) · [Swift](#swift) · [Dart](#dart) · [Ruby](#ruby) · [PHP](#php) · [Lua](#lua) · [R](#r) · [Julia](#julia) · [Scala](#scala) · [Elixir](#elixir) · [Haskell](#haskell) · [Zig](#zig) · [OCaml](#ocaml) · [Clojure](#clojure) · [Perl](#perl) · [Bash](#bash) · [PowerShell](#powershell) · [HTML5](#html5) · [CSS](#css) · [Sass](#sass) · [SQL](#sql) · [GDScript](#gdscript) · [Solidity](#solidity) · [Markdown](#markdown) · [LaTeX](#latex)
+[JavaScript](#javascript) · [TypeScript](#typescript) · [Python](#python) · [Go](#go) · [Rust](#rust) · [C](#c) · [C++](#c-1) · [C#](#c-2) · [Java](#java) · [Kotlin](#kotlin) · [Swift](#swift) · [Dart](#dart) · [Ruby](#ruby) · [PHP](#php) · [Lua](#lua) · [R](#r) · [Julia](#julia) · [Scala](#scala) · [Elixir](#elixir) · [Haskell](#haskell) · [Zig](#zig) · [OCaml](#ocaml) · [Clojure](#clojure) · [Perl](#perl) · [Bash](#bash) · [PowerShell](#powershell) · [HTML5](#html5) · [CSS](#css) · [Sass](#sass) · [SQL](#sql) · [GDScript](#gdscript) · [Solidity](#solidity) · [Markdown](#markdown) · [LaTeX](#latex) · [Fortran](#fortran) · [Erlang](#erlang) · [F#](#f) · [Nix](#nix) · [WebAssembly](#webassembly) · [Gleam](#gleam) · [Crystal](#crystal) · [Assembly](#assembly)
 
 ## JavaScript
 
@@ -323,4 +331,70 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+```
+
+## Fortran
+
+![Fortran](https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white)
+
+```md
+![Fortran](https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white)
+```
+
+## Erlang
+
+![Erlang](https://img.shields.io/badge/Erlang-A90533?style=for-the-badge&logo=erlang&logoColor=white)
+
+```md
+![Erlang](https://img.shields.io/badge/Erlang-A90533?style=for-the-badge&logo=erlang&logoColor=white)
+```
+
+## F#
+
+![F#](https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=white)
+
+```md
+![F#](https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=white)
+```
+
+## Nix
+
+![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+
+```md
+![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+```
+
+## WebAssembly
+
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+
+```md
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+```
+
+## Gleam
+
+![Gleam](https://img.shields.io/badge/Gleam-FFAFF3?style=for-the-badge&logo=gleam&logoColor=black)
+
+```md
+![Gleam](https://img.shields.io/badge/Gleam-FFAFF3?style=for-the-badge&logo=gleam&logoColor=black)
+```
+
+## Crystal
+
+![Crystal](https://img.shields.io/badge/Crystal-000000?style=for-the-badge&logo=crystal&logoColor=white)
+
+```md
+![Crystal](https://img.shields.io/badge/Crystal-000000?style=for-the-badge&logo=crystal&logoColor=white)
+```
+
+## Assembly
+
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
+
+Simple Icons has no logo for this brand, so the badge is text only.
+
+```md
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
 ```

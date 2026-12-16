@@ -7,7 +7,7 @@ Live counts read from GitHub by shields.io, plus static status labels. Previews 
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#status)
 
 <details>
-<summary>All 25 at a glance</summary>
+<summary>All 35 at a glance</summary>
 <br>
 
 ![Followers](https://img.shields.io/github/followers/TMHSDigital?style=for-the-badge&label=followers&logo=github)
@@ -25,6 +25,12 @@ Live counts read from GitHub by shields.io, plus static status labels. Previews 
 ![Repo size](https://img.shields.io/github/repo-size/TMHSDigital/Am-I-Hacked?style=for-the-badge)
 ![Contributors](https://img.shields.io/github/contributors/TMHSDigital/Am-I-Hacked?style=for-the-badge)
 ![Watchers](https://img.shields.io/github/watchers/TMHSDigital/Am-I-Hacked?style=for-the-badge&logo=github)
+![Release date](https://img.shields.io/github/release-date/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+![Commits since release](https://img.shields.io/github/commits-since/TMHSDigital/Am-I-Hacked/latest?style=for-the-badge)
+![Code size](https://img.shields.io/github/languages/code-size/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+![Closed issues](https://img.shields.io/github/issues-closed/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+![Created](https://img.shields.io/github/created-at/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+![Sponsors](https://img.shields.io/github/sponsors/TMHSDigital?style=for-the-badge&logo=githubsponsors)
 ![Open to work](https://img.shields.io/badge/status-open%20to%20work-2DA44E?style=for-the-badge)
 ![Currently busy](https://img.shields.io/badge/status-heads%20down-BF8700?style=for-the-badge)
 ![Not taking requests](https://img.shields.io/badge/status-not%20taking%20requests-8C959F?style=for-the-badge)
@@ -35,12 +41,16 @@ Live counts read from GitHub by shields.io, plus static status labels. Previews 
 ![Currently building](https://img.shields.io/badge/building-a%20home%20lab-0969DA?style=for-the-badge)
 ![Time zone](https://img.shields.io/badge/time%20zone-UTC%E2%88%925-57606A?style=for-the-badge)
 ![Response time](https://img.shields.io/badge/replies%20within-48%20hours-1F883D?style=for-the-badge)
+![Pronouns](https://img.shields.io/badge/pronouns-they%2Fthem-6E40C9?style=for-the-badge)
+![Speaks](https://img.shields.io/badge/speaks-English%20%C2%B7%20Espa%C3%B1ol-0969DA?style=for-the-badge)
+![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-2026%20contributor-FF8AE2?style=for-the-badge)
+![Mentoring](https://img.shields.io/badge/mentoring-open-2DA44E?style=for-the-badge)
 
 </details>
 
 ## Contents
 
-[Followers](#followers) · [Stars across repos](#stars-across-repos) · [Repo stars](#repo-stars) · [Forks](#forks) · [Open issues](#open-issues) · [Open pull requests](#open-pull-requests) · [Last commit](#last-commit) · [Commit activity](#commit-activity) · [Latest release](#latest-release) · [Workflow status](#workflow-status) · [License](#license) · [Top language](#top-language) · [Repo size](#repo-size) · [Contributors](#contributors) · [Watchers](#watchers) · [Open to work](#open-to-work) · [Currently busy](#currently-busy) · [Not taking requests](#not-taking-requests) · [Maintained](#maintained) · [Archived](#archived) · [PRs welcome](#prs-welcome) · [Currently learning](#currently-learning) · [Currently building](#currently-building) · [Time zone](#time-zone) · [Response time](#response-time)
+[Followers](#followers) · [Stars across repos](#stars-across-repos) · [Repo stars](#repo-stars) · [Forks](#forks) · [Open issues](#open-issues) · [Open pull requests](#open-pull-requests) · [Last commit](#last-commit) · [Commit activity](#commit-activity) · [Latest release](#latest-release) · [Workflow status](#workflow-status) · [License](#license) · [Top language](#top-language) · [Repo size](#repo-size) · [Contributors](#contributors) · [Watchers](#watchers) · [Release date](#release-date) · [Commits since release](#commits-since-release) · [Code size](#code-size) · [Closed issues](#closed-issues) · [Created](#created) · [Sponsors](#sponsors) · [Open to work](#open-to-work) · [Currently busy](#currently-busy) · [Not taking requests](#not-taking-requests) · [Maintained](#maintained) · [Archived](#archived) · [PRs welcome](#prs-welcome) · [Currently learning](#currently-learning) · [Currently building](#currently-building) · [Time zone](#time-zone) · [Response time](#response-time) · [Pronouns](#pronouns) · [Speaks](#speaks) · [Hacktoberfest](#hacktoberfest) · [Mentoring](#mentoring)
 
 ## Followers
 
@@ -164,6 +174,56 @@ Change ci.yml to the file name of your workflow.
 [![Watchers](https://img.shields.io/github/watchers/YOUR_HANDLE/YOUR_REPO?style=for-the-badge&logo=github)](https://github.com/YOUR_HANDLE/YOUR_REPO/watchers)
 ```
 
+## Release date
+
+![Release date](https://img.shields.io/github/release-date/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+
+```md
+[![Release date](https://img.shields.io/github/release-date/YOUR_HANDLE/YOUR_REPO?style=for-the-badge)](https://github.com/YOUR_HANDLE/YOUR_REPO/releases)
+```
+
+## Commits since release
+
+![Commits since release](https://img.shields.io/github/commits-since/TMHSDigital/Am-I-Hacked/latest?style=for-the-badge)
+
+```md
+[![Commits since release](https://img.shields.io/github/commits-since/YOUR_HANDLE/YOUR_REPO/latest?style=for-the-badge)](https://github.com/YOUR_HANDLE/YOUR_REPO/commits)
+```
+
+## Code size
+
+![Code size](https://img.shields.io/github/languages/code-size/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+
+```md
+[![Code size](https://img.shields.io/github/languages/code-size/YOUR_HANDLE/YOUR_REPO?style=for-the-badge)](https://github.com/YOUR_HANDLE/YOUR_REPO)
+```
+
+## Closed issues
+
+![Closed issues](https://img.shields.io/github/issues-closed/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+
+```md
+[![Closed issues](https://img.shields.io/github/issues-closed/YOUR_HANDLE/YOUR_REPO?style=for-the-badge)](https://github.com/YOUR_HANDLE/YOUR_REPO/issues?q=is%3Aclosed)
+```
+
+## Created
+
+![Created](https://img.shields.io/github/created-at/TMHSDigital/Am-I-Hacked?style=for-the-badge)
+
+```md
+[![Created](https://img.shields.io/github/created-at/YOUR_HANDLE/YOUR_REPO?style=for-the-badge)](https://github.com/YOUR_HANDLE/YOUR_REPO)
+```
+
+## Sponsors
+
+![Sponsors](https://img.shields.io/github/sponsors/TMHSDigital?style=for-the-badge&logo=githubsponsors)
+
+Shows 0 until you join GitHub Sponsors.
+
+```md
+[![Sponsors](https://img.shields.io/github/sponsors/YOUR_HANDLE?style=for-the-badge&logo=githubsponsors)](https://github.com/sponsors/YOUR_HANDLE)
+```
+
 ## Open to work
 
 ![Open to work](https://img.shields.io/badge/status-open%20to%20work-2DA44E?style=for-the-badge)
@@ -244,4 +304,38 @@ Change the message to whatever you are learning.
 
 ```md
 ![Response time](https://img.shields.io/badge/replies%20within-48%20hours-1F883D?style=for-the-badge)
+```
+
+## Pronouns
+
+![Pronouns](https://img.shields.io/badge/pronouns-they%2Fthem-6E40C9?style=for-the-badge)
+
+Set the message to your pronouns.
+
+```md
+![Pronouns](https://img.shields.io/badge/pronouns-they%2Fthem-6E40C9?style=for-the-badge)
+```
+
+## Speaks
+
+![Speaks](https://img.shields.io/badge/speaks-English%20%C2%B7%20Espa%C3%B1ol-0969DA?style=for-the-badge)
+
+```md
+![Speaks](https://img.shields.io/badge/speaks-English%20%C2%B7%20Espa%C3%B1ol-0969DA?style=for-the-badge)
+```
+
+## Hacktoberfest
+
+![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-2026%20contributor-FF8AE2?style=for-the-badge)
+
+```md
+![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-2026%20contributor-FF8AE2?style=for-the-badge)
+```
+
+## Mentoring
+
+![Mentoring](https://img.shields.io/badge/mentoring-open-2DA44E?style=for-the-badge)
+
+```md
+![Mentoring](https://img.shields.io/badge/mentoring-open-2DA44E?style=for-the-badge)
 ```
