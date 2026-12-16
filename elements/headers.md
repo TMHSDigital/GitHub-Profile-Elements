@@ -180,7 +180,7 @@ Contains placeholder text. Customize it on the [gallery site](https://tmhsdigita
 
 ## Diff
 
-A one-line change to about-me.md: what you used to say, struck out, and what you say now.
+A one-line change to about-me.md: what you used to say as the removed line, what you say now as the added one.
 
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg" width="100%" alt="Diff">
 

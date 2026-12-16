@@ -404,7 +404,7 @@ export const svgs = {
     { id: 'header-orbit', name: 'Orbit', blurb: 'Three moons circle a planet beside your name. Animated.', custom: true },
     { id: 'header-transit', name: 'Transit line', blurb: 'Your path drawn as a metro line, one station per tool, ending at “you are here”.', custom: true },
     { id: 'header-keycaps', name: 'Keycaps', blurb: 'Your name typed out on keycaps, one of them pressed, with your handle on the space bar.', custom: true },
-    { id: 'header-diff', name: 'Diff', blurb: 'A one-line change to about-me.md: what you used to say, struck out, and what you say now.', custom: true },
+    { id: 'header-diff', name: 'Diff', blurb: 'A one-line change to about-me.md: what you used to say as the removed line, what you say now as the added one.', custom: true },
     { id: 'header-postmark', name: 'Postmark', blurb: 'An airmail envelope addressed to you, stamped and postmarked from where you live.', custom: true },
   ],
   dividers: [
