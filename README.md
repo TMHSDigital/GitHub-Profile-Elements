@@ -75,7 +75,7 @@ Everything is generated from two files, so adding an element means editing data,
 | [`sections/`](sections/), [`layouts/*/template.md`](layouts/) | Hand-written markdown templates |
 | [`scripts/build.mjs`](scripts/build.mjs) | Writes `assets/`, `elements/`, the layout previews, the pre-rendered gallery page and the table above |
 | [`scripts/site.mjs`](scripts/site.mjs) | Renders the gallery and the assembler to static HTML from [`site/template.html`](site/template.html) and [`site/assemble-template.html`](site/assemble-template.html) |
-| [`scripts/check.mjs`](scripts/check.mjs) | Fetches every image URL and fails if one is broken, renders an error card, or lost its logo |
+| [`scripts/check.mjs`](scripts/check.mjs) | Fetches every image URL and fails if one is broken, renders an error card, or lost its logo; also fails if an animated SVG ignores reduced motion or an `<img>` of one of our SVGs has alt text that differs from the SVG's own label |
 | [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
 | [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |
 
