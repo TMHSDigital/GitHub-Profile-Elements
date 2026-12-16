@@ -20,7 +20,6 @@ export const DEFAULTS = {
   handle: 'your-handle',
   tagline: 'I build small tools that make other people faster.',
   theme: 'night',
-  facts: [['based in', 'Somewhere, Earth'], ['focus', 'Developer tools'], ['open to', 'Collaborations']],
   langs: [['TypeScript', '3178C6', 38], ['Python', '3776AB', 24], ['Go', '00ADD8', 18], ['Rust', 'DEA584', 12], ['Shell', '4EAA25', 8]],
   lines: ['Writing small tools that last', 'Reading other people’s code', 'Shipping on Fridays, carefully'],
   status: 'Available for freelance work',
@@ -81,6 +80,9 @@ function rng(seed) {
 function svgOpen(w, h, title, extra = '') {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"${extra}><title>${esc(title)}</title>`;
 }
+
+// The tagline as a sentence, for labels that carry on after it.
+const sentence = (s) => (/[.!?…]$/.test(String(s).trim()) ? String(s).trim() : `${String(s).trim()}.`);
 
 const theme = (o) => THEMES[o.theme] || THEMES.night;
 const opts = (o) => ({ ...DEFAULTS, ...o });
@@ -196,25 +198,6 @@ export function headerSignal(input = {}) {
 </svg>`;
 }
 
-export function headerLedger(input = {}) {
-  const o = opts(input); const t = theme(o);
-  const W = 1200, H = 300;
-  const facts = o.facts.slice(0, 3).map(([k, v], i) => {
-    const y = 104 + i * 58;
-    return `<text x="760" y="${y}" font-family="${MONO}" font-size="14" fill="${t.muted}">${esc(k)}</text>
-<text x="1136" y="${y}" text-anchor="end" font-family="${SANS}" font-size="20" fill="${t.ink}"${fit(v, 20, 250)}>${esc(v)}</text>
-<path d="M760 ${y + 20}H1136" stroke="${t.line}"/>`;
-  }).join('\n');
-  return `${svgOpen(W, H, `${o.name}: ${o.tagline}`)}
-<rect width="${W}" height="${H}" rx="10" fill="${t.bg}"/>
-<path d="M700 56V244" stroke="${t.line}" stroke-width="1.5"/>
-<rect x="64" y="64" width="40" height="6" fill="${t.accent}"/>
-<text x="64" y="146" font-family="${SANS}" font-size="58" font-weight="700" fill="${t.ink}"${fit(o.name, 58, 580, { bold: true })}>${esc(o.name)}</text>
-<text x="64" y="192" font-family="${SANS}" font-size="21" fill="${t.muted}"${fit(o.tagline, 21, 580)}>${esc(o.tagline)}</text>
-${facts}
-</svg>`;
-}
-
 export function headerSpectrum(input = {}) {
   const o = opts(input); const t = theme(o);
   const W = 1200, H = 300, x0 = 64, barW = 1072, y = 176;
@@ -223,7 +206,7 @@ export function headerSpectrum(input = {}) {
   const segs = o.langs.map(([name, color, pct], i) => {
     const w = (Number(pct) / total) * barW;
     const s = `<rect x="${x.toFixed(1)}" y="${y}" width="${Math.max(w - 3, 1).toFixed(1)}" height="22" fill="#${String(color).replace('#', '')}"/>`
-      + (w > 70 ? `<text x="${x.toFixed(1)}" y="${y + 50}" font-family="${MONO}" font-size="14" fill="${t.ink}">${esc(name)}</text><text x="${x.toFixed(1)}" y="${y + 70}" font-family="${MONO}" font-size="13" fill="${t.muted}">${Math.round((pct / total) * 100)}%</text>` : '');
+      + (w > 84 ? `<text x="${x.toFixed(1)}" y="${y + 54}" font-family="${MONO}" font-size="20" fill="${t.ink}"${fit(name, 20, w - 12, { mono: true })}>${esc(name)}</text><text x="${x.toFixed(1)}" y="${y + 80}" font-family="${MONO}" font-size="17" fill="${t.muted}">${Math.round((pct / total) * 100)}%</text>` : '');
     x += w;
     return s;
   }).join('');
@@ -246,40 +229,6 @@ export function dividerTrace() {
 <path d="${d}" fill="none" stroke="${c.line}" stroke-width="2" stroke-linejoin="round"/>
 <g fill="none" stroke="${c.accent}" stroke-width="2"><circle cx="18" cy="20" r="6"/><circle cx="1182" cy="20" r="6"/><circle cx="600" cy="20" r="4"/></g>
 <g fill="${c.accent}"><circle cx="418" cy="8" r="3"/><circle cx="778" cy="32" r="3"/></g>
-</svg>`;
-}
-
-export function dividerWave() {
-  const c = NEUTRAL;
-  const sine = (phase, amp) => {
-    const p = [];
-    for (let x = 0; x <= 1200; x += 6) p.push(`${x} ${(20 + Math.sin(x / 38 + phase) * amp).toFixed(1)}`);
-    return `M${p.join('L')}`;
-  };
-  return `${svgOpen(1200, 40, 'Divider: wave')}
-<path d="${sine(0, 7)}" fill="none" stroke="${c.accent}" stroke-width="2"/>
-<path d="${sine(1.4, 5)}" fill="none" stroke="${c.line}" stroke-width="1.5"/>
-</svg>`;
-}
-
-export function dividerDots() {
-  const c = NEUTRAL;
-  const dots = [];
-  for (let i = 0; i < 49; i++) {
-    const x = 24 + i * 23;
-    const k = 1 - Math.abs(i - 24) / 24;
-    dots.push(`<circle cx="${x.toFixed(1)}" cy="20" r="${(1.2 + k * 3.4).toFixed(2)}" fill="${i % 6 === 0 ? c.accent : c.line}"/>`);
-  }
-  return `${svgOpen(1200, 40, 'Divider: dots')}${dots.join('')}</svg>`;
-}
-
-export function dividerScan() {
-  const c = NEUTRAL;
-  return `${svgOpen(1200, 40, 'Divider: scan line')}
-<style>.s{animation:scan 3.6s cubic-bezier(.45,0,.55,1) infinite alternate}@keyframes scan{from{transform:translateX(0)}to{transform:translateX(1040px)}}${REDUCED}</style>
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="${c.accent}" stop-opacity="0"/><stop offset="0.5" stop-color="${c.accent}"/><stop offset="1" stop-color="${c.accent}" stop-opacity="0"/></linearGradient></defs>
-<path d="M0 20H1200" stroke="${c.line}" stroke-width="1.5"/>
-<rect class="s" x="0" y="18" width="160" height="4" rx="2" fill="url(#g)"/>
 </svg>`;
 }
 
@@ -339,7 +288,7 @@ export function animTyping(input = {}) {
     return `<g class="g${i}"><text x="${x0}" y="40" font-family="${MONO}" font-size="${size}" fill="${t.ink}" textLength="${w.toFixed(1)}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">${esc(line)}</text>
 <g class="k${i}"><rect x="${x0}" y="12" width="${(w + cw * 2).toFixed(1)}" height="40" fill="${t.panel}"/><rect class="cur" x="${x0 + 1}" y="20" width="${(cw * 0.9).toFixed(1)}" height="26" fill="${t.accent}"/></g></g>`;
   });
-  return `${svgOpen(W, H, `Typing: ${lines.join(' / ')}`)}
+  return `${svgOpen(W, H, lines.map(sentence).join(' '))}
 <style>${css.join('')}.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}${REDUCED}</style>
 <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.panel}" stroke="${t.line}"/>
 <text x="24" y="40" font-family="${MONO}" font-size="${size}" fill="${t.accent2}">›</text>
@@ -352,7 +301,7 @@ export function animAvailable(input = {}) {
   const main = o.status, sub = o.detail ? `  ${o.detail}` : '';
   const w1 = textWidth(main, 17, { bold: true }), w2 = textWidth(sub, 15);
   const W = Math.ceil(64 + w1 + w2 + 26), H = 48;
-  return `${svgOpen(W, H, `${main}${sub}`)}
+  return `${svgOpen(W, H, o.detail ? `${main}, ${o.detail}` : main)}
 <style>.ring{transform-box:fill-box;transform-origin:center;animation:ping 2s cubic-bezier(0,0,.2,1) infinite}@keyframes ping{0%{transform:scale(1);opacity:.7}80%,100%{transform:scale(2.6);opacity:0}}${REDUCED}</style>
 <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="24" fill="${t.panel}" stroke="${t.line}"/>
 <circle class="ring" cx="28" cy="24" r="6" fill="${t.accent2}"/>
@@ -385,7 +334,7 @@ export function animMarquee(input = {}) {
 }
 
 export function animEqualizer(input = {}) {
-  const o = opts(input); const t = theme(o);
+  const o = { ...DEFAULTS, playingLabel: 'on repeat while I work', playing: 'Music for Airports, Brian Eno', ...input }; const t = theme(o);
   const W = 560, H = 72;
   const durs = [0.9, 1.3, 0.7, 1.1, 0.8];
   const bars = durs.map((d, i) => `<rect class="b" x="${24 + i * 9}" y="20" width="6" height="32" rx="2" fill="${t.accent2}" style="animation-duration:${d}s;animation-delay:-${(i * 0.23).toFixed(2)}s"/>`).join('');
@@ -398,21 +347,32 @@ ${bars}
 </svg>`;
 }
 
+// Learning meter: a stepped track per subject that ticks up to where you are, named by
+// stage rather than a falsely precise percentage.
+export function learningStage(pct) {
+  const p = Number(pct);
+  return p < 30 ? 'just started' : p < 60 ? 'getting comfortable' : p < 85 ? 'use it daily' : 'could teach it';
+}
+
 export function animProgress(input = {}) {
   const o = opts(input); const t = theme(o);
   const rows = o.skills.slice(0, 6);
-  const W = 600, H = 28 + rows.length * 44;
+  const W = 640, H = 28 + rows.length * 44, N = 12, seg = 18, gap = 4, x0 = 190;
   const css = [];
   const body = rows.map(([name, pct], i) => {
-    const y = 24 + i * 44, w = Math.max(0, Math.min(100, Number(pct))) * 3.2;
-    css.push(`.p${i}{animation:fill 1.6s ${(0.3 + i * 0.25).toFixed(2)}s cubic-bezier(.2,.7,.2,1) both}`);
-    return `<text x="24" y="${y + 18}" font-family="${SANS}" font-size="17" fill="${t.ink}"${fit(name, 17, 170)}>${esc(name)}</text>
-<rect x="206" y="${y + 6}" width="320" height="14" rx="7" fill="${t.line}"/>
-<rect class="p${i}" x="206" y="${y + 6}" width="${w}" height="14" rx="7" fill="${t.accent}" style="transform-box:fill-box;transform-origin:left"/>
-<text x="576" y="${y + 18}" text-anchor="end" font-family="${MONO}" font-size="13" fill="${t.muted}">${pct}%</text>`;
+    const y = 24 + i * 44;
+    const lit = Math.max(0, Math.min(N, Math.round((Number(pct) / 100) * N)));
+    const cells = Array.from({ length: N }, (_, k) => {
+      const on = k < lit;
+      if (on) css.push(`.s${i}-${k}{animation:on .2s ${(0.3 + i * 0.35 + k * 0.08).toFixed(2)}s both}`);
+      return `<rect${on ? ` class="s${i}-${k}"` : ''} x="${x0 + k * (seg + gap)}" y="${y + 4}" width="${seg}" height="16" rx="3" fill="${on ? t.accent : t.line}"/>`;
+    }).join('');
+    return `<text x="24" y="${y + 18}" font-family="${SANS}" font-size="18" fill="${t.ink}"${fit(name, 18, 150)}>${esc(name)}</text>
+${cells}
+<text x="${x0 + N * (seg + gap) + 12}" y="${y + 17}" font-family="${MONO}" font-size="13" fill="${t.muted}">${learningStage(pct)}</text>`;
   }).join('\n');
-  return `${svgOpen(W, H, `Learning progress: ${rows.map(([n, p]) => `${n} ${p}%`).join(', ')}`)}
-<style>@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}${css.join('')}${REDUCED}</style>
+  return `${svgOpen(W, H, `Learning: ${rows.map(([n, p]) => `${n}, ${learningStage(p)}`).join('; ')}`)}
+<style>@keyframes on{from{opacity:.15}to{opacity:1}}${css.join('')}${REDUCED}</style>
 <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${t.panel}" stroke="${t.line}"/>
 ${body}
 </svg>`;
@@ -562,24 +522,6 @@ ${rows}
 </svg>`;
 }
 
-export function headerOrbit(input = {}) {
-  const o = opts(input); const t = theme(o);
-  const W = 1200, H = 300, cx = 930, cy = 150;
-  const orbits = [[90, 34, 9, t.accent2], [150, 56, 15, t.accent], [215, 82, 24, t.muted]];
-  const ell = (rx, ry) => `M${cx - rx} ${cy}a${rx} ${ry} 0 1 0 ${rx * 2} 0a${rx} ${ry} 0 1 0 -${rx * 2} 0`;
-  const css = orbits.map(([rx, ry, d], i) => `.o${i}{offset-path:path('${ell(rx, ry)}');offset-rotate:0deg;offset-distance:${(i * 31) % 100}%;animation:orb ${d}s linear infinite}`).join('');
-  return `${svgOpen(W, H, `${o.name}: ${o.tagline}`)}
-<style>${css}@keyframes orb{from{offset-distance:0%}to{offset-distance:100%}}${REDUCED}</style>
-<rect width="${W}" height="${H}" rx="10" fill="${t.bg}"/>
-${orbits.map(([rx, ry]) => `<path d="${ell(rx, ry)}" fill="none" stroke="${t.line}" stroke-width="1.2"/>`).join('')}
-<circle cx="${cx}" cy="${cy}" r="18" fill="${t.accent}"/><circle cx="${cx}" cy="${cy}" r="30" fill="none" stroke="${t.accent}" stroke-opacity="0.35"/>
-${orbits.map(([, , , c], i) => `<circle class="o${i}" r="${7 - i}" fill="${c}"/>`).join('')}
-<text x="64" y="132" font-family="${SANS}" font-size="60" font-weight="700" fill="${t.ink}"${fit(o.name, 60, 600, { bold: true })}>${esc(o.name)}</text>
-<text x="66" y="174" font-family="${SANS}" font-size="21" fill="${t.muted}"${fit(o.tagline, 21, 600)}>${esc(o.tagline)}</text>
-<text x="66" y="226" font-family="${MONO}" font-size="15" fill="${t.accent}">@${esc(o.handle)}</text>
-</svg>`;
-}
-
 /* ---------- more dividers ---------- */
 
 export function dividerContrib() {
@@ -607,16 +549,6 @@ export function dividerRuler() {
 <path d="${ticks}" stroke="${c.line}" stroke-width="1"/>
 <g font-family="${MONO}" font-size="10" fill="${c.line}">${labels}</g>
 <path d="M600.5 2v22" stroke="${c.accent}" stroke-width="2"/>
-</svg>`;
-}
-
-export function dividerZigzag() {
-  const c = NEUTRAL;
-  let d = 'M0 20';
-  for (let x = 0; x < 1200; x += 16) d += `L${x + 8} ${x % 32 === 0 ? 12 : 28}L${x + 16} 20`;
-  return `${svgOpen(1200, 40, 'Divider: zigzag')}
-<path d="${d}" fill="none" stroke="${c.line}" stroke-width="1.5" stroke-linejoin="round"/>
-<circle cx="600" cy="20" r="5" fill="${c.accent}"/>
 </svg>`;
 }
 
@@ -731,10 +663,10 @@ export function headerTransit(input = {}) {
     return `${last
       ? `<circle cx="${x}" cy="${y}" r="15" fill="${t.bg}" stroke="${t.accent}" stroke-width="5"/><circle cx="${x}" cy="${y}" r="5" fill="${t.accent2}"/>`
       : `<circle cx="${x}" cy="${y}" r="9" fill="${t.bg}" stroke="${t.accent}" stroke-width="4"/>`}
-<text x="${x}" y="${y + 42}" text-anchor="middle" font-family="${SANS}" font-size="16" font-weight="${last ? 700 : 400}" fill="${last ? t.ink : t.muted}"${fit(s, 16, labelMax, { bold: last })}>${esc(s)}</text>`;
+<text x="${x}" y="${y + 42}" text-anchor="middle" font-family="${SANS}" font-size="22" font-weight="${last ? 700 : 400}" fill="${last ? t.ink : t.muted}"${fit(s, 22, labelMax, { bold: last })}>${esc(s)}</text>`;
   }).join('\n');
   const end = sx(stops.length - 1);
-  return `${svgOpen(W, H, `${o.name}: ${o.tagline}. Stops so far: ${stops.join(', ')}`)}
+  return `${svgOpen(W, H, `${o.name}: ${sentence(o.tagline)} Stops so far: ${stops.join(', ')}.`)}
 <rect width="${W}" height="${H}" rx="10" fill="${t.bg}"/>
 <circle cx="96" cy="84" r="32" fill="${t.accent}"/>
 <text x="96" y="97" text-anchor="middle" font-family="${SANS}" font-size="36" font-weight="700" fill="${t.bg}">${esc(initial.toUpperCase())}</text>
@@ -743,8 +675,8 @@ export function headerTransit(input = {}) {
 <text x="${W - 60}" y="66" text-anchor="end" font-family="${MONO}" font-size="14" fill="${t.muted}">line @${esc(o.handle)}</text>
 <path d="M${x0} ${y}H${end}" stroke="${t.accent}" stroke-width="10" stroke-linecap="round"/>
 <path d="M${end + 24} ${y}H${W - 70}" stroke="${t.accent}" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 18" opacity="0.5"/>
-<text x="${end}" y="${y - 30}" text-anchor="middle" font-family="${MONO}" font-size="12" fill="${t.accent2}">you are here</text>
-<text x="${W - 70}" y="${y + 42}" text-anchor="end" font-family="${MONO}" font-size="13" fill="${t.muted}">next ›</text>
+<text x="${end}" y="${y - 30}" text-anchor="middle" font-family="${MONO}" font-size="16" fill="${t.accent2}">you are here</text>
+<text x="${W - 70}" y="${y + 42}" text-anchor="end" font-family="${MONO}" font-size="18" fill="${t.muted}">next ›</text>
 ${stations}
 </svg>`;
 }
@@ -836,7 +768,7 @@ export function headerPostmark(input = {}) {
   }).join('');
   const place = String(o.location).toUpperCase();
   const initial = [...String(o.name).trim()][0] || '@';
-  return `${svgOpen(W, H, `${o.name}: ${o.tagline}. Posted from ${o.location}.`)}
+  return `${svgOpen(W, H, `${o.name}: ${sentence(o.tagline)} Posted from ${o.location}.`)}
 <defs><clipPath id="c"><rect width="${W}" height="${H}" rx="10"/></clipPath>
 <path id="arcT" d="M${pcx - pr + 13} ${pcy}a${pr - 13} ${pr - 13} 0 0 1 ${2 * (pr - 13)} 0"/><path id="arcB" d="M${pcx - pr + 25} ${pcy}a${pr - 25} ${pr - 25} 0 0 0 ${2 * (pr - 25)} 0"/></defs>
 <g clip-path="url(#c)">
@@ -1014,30 +946,33 @@ export function animFocus(input = {}) {
 </svg>`;
 }
 
+// A hairline edge drawn over each header, so the light paper theme does not melt into
+// GitHub's white page and the dark themes keep a crisp outline on GitHub's dark page.
+function framed(fn, rx = 10) {
+  return (input = {}) => {
+    const t = theme(opts(input)), svg = fn(input), W = 1200, H = 300;
+    return svg.replace(/<\/svg>\s*$/, `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="${rx}" fill="none" stroke="${t.line}"/>\n</svg>`);
+  };
+}
+
 export const GENERATORS = {
-  'header-blueprint': headerBlueprint,
-  'header-contour': headerContour,
-  'header-shell': headerShell,
-  'header-signal': headerSignal,
-  'header-ledger': headerLedger,
-  'header-spectrum': headerSpectrum,
-  'header-punchcard': headerPunchcard,
-  'header-skyline': headerSkyline,
-  'header-receipt': headerReceipt,
-  'header-orbit': headerOrbit,
-  'header-transit': headerTransit,
-  'header-keycaps': headerKeycaps,
-  'header-diff': headerDiff,
-  'header-postmark': headerPostmark,
+  'header-blueprint': framed(headerBlueprint),
+  'header-contour': framed(headerContour),
+  'header-shell': framed(headerShell, 12),
+  'header-signal': framed(headerSignal),
+  'header-spectrum': framed(headerSpectrum),
+  'header-punchcard': framed(headerPunchcard),
+  'header-skyline': framed(headerSkyline),
+  'header-receipt': framed(headerReceipt),
+  'header-transit': framed(headerTransit),
+  'header-keycaps': framed(headerKeycaps),
+  'header-diff': framed(headerDiff),
+  'header-postmark': framed(headerPostmark),
   'divider-trace': dividerTrace,
-  'divider-wave': dividerWave,
-  'divider-dots': dividerDots,
-  'divider-scan': dividerScan,
   'divider-morse': dividerMorse,
   'divider-notch': dividerNotch,
   'divider-contrib': dividerContrib,
   'divider-ruler': dividerRuler,
-  'divider-zigzag': dividerZigzag,
   'divider-helix': dividerHelix,
   'divider-braille': dividerBraille,
   'divider-stitch': dividerStitch,

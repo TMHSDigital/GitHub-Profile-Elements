@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="Divider: scan line"><title>Divider: scan line</title>
-<style>.s{animation:scan 3.6s cubic-bezier(.45,0,.55,1) infinite alternate}@keyframes scan{from{transform:translateX(0)}to{transform:translateX(1040px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#4C7DF0" stop-opacity="0"/><stop offset="0.5" stop-color="#4C7DF0"/><stop offset="1" stop-color="#4C7DF0" stop-opacity="0"/></linearGradient></defs>
-<path d="M0 20H1200" stroke="#8C99AB" stroke-width="1.5"/>
-<rect class="s" x="0" y="18" width="160" height="4" rx="2" fill="url(#g)"/>
-</svg>

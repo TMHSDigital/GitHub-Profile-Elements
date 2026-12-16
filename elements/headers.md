@@ -8,200 +8,172 @@ Original 1200×300 SVG banners in three themes. They contain your name, so make 
 
 ## Contents
 
-[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Ledger](#ledger) · [Spectrum](#spectrum) · [Punch card](#punch-card) · [Skyline](#skyline) · [Receipt](#receipt) · [Orbit](#orbit) · [Transit line](#transit-line) · [Keycaps](#keycaps) · [Diff](#diff) · [Postmark](#postmark)
+[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Spectrum](#spectrum) · [Punch card](#punch-card) · [Skyline](#skyline) · [Receipt](#receipt) · [Transit line](#transit-line) · [Keycaps](#keycaps) · [Diff](#diff) · [Postmark](#postmark)
 
 ## Blueprint
 
 Your name drawn as a dimensioned part on grid paper.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-night.svg" width="100%" alt="Blueprint">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-blueprint) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-night.svg" width="100%" alt="Blueprint">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Contour
 
 Generated topographic lines behind a left-aligned name.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-contour-night.svg" width="100%" alt="Contour">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-contour-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-contour-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-contour-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-contour-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-contour) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-contour-night.svg" width="100%" alt="Contour">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-contour-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Shell session
 
 A prompt that answers whoami, with a blinking cursor.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-night.svg" width="100%" alt="Shell session">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-shell) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-night.svg" width="100%" alt="Shell session">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Signal
 
 A scope trace that spikes under your name.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-signal-night.svg" width="100%" alt="Signal">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-signal-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-signal-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-signal-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-signal-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-signal) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-signal-night.svg" width="100%" alt="Signal">
-```
-
-## Ledger
-
-Name, role and three facts set in a quiet two-column grid.
-
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-night.svg" width="100%" alt="Ledger">
-
-Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-ember.svg)
-
-Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-ledger) or edit a downloaded copy.
-
-```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-night.svg" width="100%" alt="Ledger">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-signal-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Spectrum
 
 Stacked bars in your language colors, like a repo language bar.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-night.svg" width="100%" alt="Spectrum">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-spectrum) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-night.svg" width="100%" alt="Spectrum">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Punch card
 
 Your name and handle punched into an 80-column card in real Hollerith code.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg" width="100%" alt="Punch card">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-punchcard) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg" width="100%" alt="Punch card">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Skyline
 
 A contribution graph turned isometric, so a busy year reads as a city.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg" width="100%" alt="Skyline">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-skyline) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg" width="100%" alt="Skyline">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Receipt
 
 A torn till receipt itemizing where your time goes, with a barcode from your handle.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg" width="100%" alt="Receipt">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-receipt) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg" width="100%" alt="Receipt">
-```
-
-## Orbit
-
-Three moons circle a planet beside your name. Animated.
-
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-night.svg" width="100%" alt="Orbit">
-
-Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-ember.svg)
-
-Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-orbit) or edit a downloaded copy.
-
-```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-night.svg" width="100%" alt="Orbit">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Transit line
 
 Your path drawn as a metro line, one station per tool, ending at “you are here”.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Transit line">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Stops so far: Bash, Python, Go, Kubernetes, Rust.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-transit) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Transit line">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Stops so far: Bash, Python, Go, Kubernetes, Rust.">
 ```
 
 ## Keycaps
 
 Your name typed out on keycaps, one of them pressed, with your handle on the space bar.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg" width="100%" alt="Keycaps">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-keycaps) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg" width="100%" alt="Keycaps">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Diff
 
 A one-line change to about-me.md: what you used to say as the removed line, what you say now as the added one.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg" width="100%" alt="Diff">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-diff) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg" width="100%" alt="Diff">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 ```
 
 ## Postmark
 
 An airmail envelope addressed to you, stamped and postmarked from where you live.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg" width="100%" alt="Postmark">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Posted from Somewhere, Earth.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-ember.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-postmark) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg" width="100%" alt="Postmark">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Posted from Somewhere, Earth.">
 ```

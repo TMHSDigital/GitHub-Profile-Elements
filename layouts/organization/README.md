@@ -4,7 +4,7 @@
 
 ---
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Stops so far: Bash, Python, Go, Kubernetes, Rust.">
 
 We build open-source tools for people who maintain other open-source tools. Everything here is MIT licensed and run by volunteers.
 

@@ -3,7 +3,7 @@
 Designer who codes. I make interfaces, type specimens, and generative sketches,
 and I like the parts of a project where design and engineering argue.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-night.svg" width="460" alt="Now working on: refactoring the build system">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-night.svg" width="460" alt="On repeat while I work: Music for Airports, Brian Eno">
 
 | Project | What it is |
 |---|---|

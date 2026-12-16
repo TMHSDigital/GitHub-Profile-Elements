@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-shell-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-night.svg" width="100%" alt="Writing small tools that last. Reading other people's code. Shipping on Fridays, carefully.">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-night.svg" width="100%" alt="Writing small tools that last. Reading other people’s code. Shipping on Fridays, carefully.">
 
 ```text
 $ ls ~/projects

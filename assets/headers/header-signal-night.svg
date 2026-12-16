@@ -7,4 +7,5 @@
 <text x="64" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="700" fill="#E8EEF7">Your Name</text>
 <text x="66" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#8A9BB4">I build small tools that make other people faster.</text>
 <text x="1136" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#3FD0B6">CH1 @your-handle</text>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="10" fill="none" stroke="#26364F"/>
 </svg>

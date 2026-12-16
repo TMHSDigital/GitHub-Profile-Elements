@@ -8,53 +8,23 @@ Thin 1200×40 rules in mid-tone colors that read on both light and dark GitHub t
 
 ## Contents
 
-[Circuit trace](#circuit-trace) · [Low wave](#low-wave) · [Dot run](#dot-run) · [Scan line](#scan-line) · [Morse](#morse) · [Notch](#notch) · [Contribution row](#contribution-row) · [Ruler](#ruler) · [Zigzag](#zigzag) · [Helix](#helix) · [Braille](#braille) · [Running stitch](#running-stitch) · [Rail](#rail) · [Waveform](#waveform)
+[Circuit trace](#circuit-trace) · [Morse](#morse) · [Notch](#notch) · [Contribution row](#contribution-row) · [Ruler](#ruler) · [Helix](#helix) · [Braille](#braille) · [Running stitch](#running-stitch) · [Rail](#rail) · [Waveform](#waveform)
 
 ## Circuit trace
 
 A routed PCB trace with vias.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-trace.svg" width="100%" alt="Circuit trace">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-trace.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-trace.svg" width="100%" alt="">
-```
-
-## Low wave
-
-Two offset sine lines.
-
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-wave.svg" width="100%" alt="Low wave">
-
-```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-wave.svg" width="100%" alt="">
-```
-
-## Dot run
-
-Dots that taper toward the edges.
-
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-dots.svg" width="100%" alt="Dot run">
-
-```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-dots.svg" width="100%" alt="">
-```
-
-## Scan line
-
-A highlight that travels along a hairline. Animated.
-
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-scan.svg" width="100%" alt="Scan line">
-
-```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-scan.svg" width="100%" alt="">
 ```
 
 ## Morse
 
 Spells “keep going” in Morse code.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-morse.svg" width="100%" alt="Morse">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-morse.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-morse.svg" width="100%" alt="">
@@ -64,7 +34,7 @@ Spells “keep going” in Morse code.
 
 A rule with a centered notch, for ending a section.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-notch.svg" width="100%" alt="Notch">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-notch.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-notch.svg" width="100%" alt="">
@@ -74,7 +44,7 @@ A rule with a centered notch, for ending a section.
 
 One week-row of contribution squares in GitHub’s greens.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-contrib.svg" width="100%" alt="Contribution row">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-contrib.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-contrib.svg" width="100%" alt="">
@@ -84,27 +54,17 @@ One week-row of contribution squares in GitHub’s greens.
 
 Millimetre-style ticks with labels every hundred.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-ruler.svg" width="100%" alt="Ruler">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-ruler.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-ruler.svg" width="100%" alt="">
-```
-
-## Zigzag
-
-A tight zigzag with a centered dot.
-
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-zigzag.svg" width="100%" alt="Zigzag">
-
-```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-zigzag.svg" width="100%" alt="">
 ```
 
 ## Helix
 
 Two strands and their rungs drifting sideways. Animated.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-helix.svg" width="100%" alt="Helix">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-helix.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-helix.svg" width="100%" alt="">
@@ -114,7 +74,7 @@ Two strands and their rungs drifting sideways. Animated.
 
 Spells “read me” in six-dot braille, with the unraised dots left faint.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-braille.svg" width="100%" alt="Braille">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-braille.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-braille.svg" width="100%" alt="">
@@ -124,7 +84,7 @@ Spells “read me” in six-dot braille, with the unraised dots left faint.
 
 A sewn dashed line with three cross-stitches in the middle.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-stitch.svg" width="100%" alt="Running stitch">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-stitch.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-stitch.svg" width="100%" alt="">
@@ -134,7 +94,7 @@ A sewn dashed line with three cross-stitches in the middle.
 
 Two rails on evenly spaced sleepers, seen from above.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-rail.svg" width="100%" alt="Rail">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-rail.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-rail.svg" width="100%" alt="">
@@ -144,7 +104,7 @@ Two rails on evenly spaced sleepers, seen from above.
 
 An audio waveform with a playhead that colors what it has played. Animated.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-waveform.svg" width="100%" alt="Waveform">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-waveform.svg" width="100%" alt="">
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-waveform.svg" width="100%" alt="">

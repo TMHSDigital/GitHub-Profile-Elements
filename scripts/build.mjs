@@ -5,7 +5,7 @@
 // and cached in site/render-cache.json, so the build only needs the network when a template changes.
 // Usage: node scripts/build.mjs [--offline]
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync, readdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -121,15 +121,19 @@ const assetFiles = [];
 for (const [kind, list] of Object.entries(C.svgs)) {
   groups[kind] = list.map((item) => {
     const themes = svgThemes[kind];
+    let label = '';
     const files = themes.map((th) => {
       const file = `assets/${kind}/${item.id}${th ? `-${th}` : ''}.svg`;
-      write(file, GENERATORS[item.id](th ? { theme: th } : {}));
+      const svg = GENERATORS[item.id](th ? { theme: th } : {});
+      label ||= (svg.match(/aria-label="([^"]*)"/) || [])[1] || item.name;
+      write(file, svg);
       assetFiles.push(file);
       return { theme: th, file, url: `${C.RAW}/${file}` };
     });
     const main = files[0];
     const width = kind === 'animated' ? '' : ' width="100%"';
-    const alt = kind === 'dividers' ? '' : item.name;
+    // Dividers are decoration; everything else gets the words the image itself shows.
+    const alt = kind === 'dividers' ? '' : label;
     return add({
       id: item.id, category: kind, group: 'Original SVGs', name: item.name, kind: 'svg', blurb: item.blurb,
       custom: !!item.custom, themes: files.map((f) => ({ theme: f.theme, url: f.url })),
@@ -138,6 +142,14 @@ for (const [kind, list] of Object.entries(C.svgs)) {
       html: `<img src="${main.url}"${width} alt="${alt}">`,
     });
   });
+}
+
+// Remove SVGs left behind by elements that were cut from the catalog.
+for (const kind of Object.keys(C.svgs)) {
+  for (const name of readdirSync(p(`assets/${kind}`))) {
+    const file = `assets/${kind}/${name}`;
+    if (name.endsWith('.svg') && !assetFiles.includes(file)) { rmSync(p(file)); console.log(`removed ${file}`); }
+  }
 }
 
 /* ---------- sections and layouts: render with GitHub's Markdown API ---------- */
@@ -227,7 +239,7 @@ for (const cat of CATS) {
       continue;
     }
     const w = e.kind === 'svg' && e.category !== 'animated' ? ' width="100%"' : e.width ? ` width="${e.width}"` : '';
-    out += e.kind === 'badge' ? `![${e.name}](${e.preview})\n\n` : `<img src="${e.preview}"${w} alt="${e.name}">\n\n`;
+    out += e.kind === 'badge' ? `![${e.name}](${e.preview})\n\n` : `<img src="${e.preview}"${w} alt="${e.kind === 'svg' ? (e.markdown.match(/alt="([^"]*)"/) || [])[1] : e.name}">\n\n`;
     if (e.themes && e.themes.length > 1) out += `Themes: ${e.themes.map((t) => `[${t.theme}](${t.url})`).join(' · ')}\n\n`;
     if (e.service) out += `Service: [${e.service}](${e.serviceUrl})\n\n`;
     if (e.custom) out += `Contains placeholder text. Customize it on the [gallery site](${C.PAGES}/#${e.id}) or edit a downloaded copy.\n\n`;

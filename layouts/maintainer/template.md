@@ -3,7 +3,7 @@
 I maintain a handful of open-source projects. Issues get a reply within a week;
 if something is urgent, say so in the title.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work from March">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work, from March">
 
 ### Projects
 

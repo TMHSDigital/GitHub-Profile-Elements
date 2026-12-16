@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster.. Posted from Somewhere, Earth."><title>Your Name: I build small tools that make other people faster.. Posted from Somewhere, Earth.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster. Posted from Somewhere, Earth."><title>Your Name: I build small tools that make other people faster. Posted from Somewhere, Earth.</title>
 <defs><clipPath id="c"><rect width="1200" height="300" rx="10"/></clipPath>
 <path id="arcT" d="M879 150a49 49 0 0 1 98 0"/><path id="arcB" d="M891 150a37 37 0 0 0 74 0"/></defs>
 <g clip-path="url(#c)">
@@ -21,5 +21,6 @@
 <path d="M72 222H640M72 252H460" stroke="#26364F" stroke-width="1.2"/>
 <text x="72" y="244" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#5B8CFF">github.com/your-handle</text>
 </g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="10" fill="none" stroke="#26364F"/>
 <rect x="0.5" y="0.5" width="1199" height="299" rx="10" fill="none" stroke="#26364F"/>
 </svg>

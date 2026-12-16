@@ -3,7 +3,7 @@
 Second-year computer science student. I learn by building small things and writing down what broke.
 
 ### Learning right now
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-paper.svg" width="520" alt="Learning progress: Rust 70%, Kubernetes 45%, Japanese 25%">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-paper.svg" width="520" alt="Learning: Rust, use it daily; Kubernetes, getting comfortable; Japanese, just started">
 
 | | |
 |---|---|

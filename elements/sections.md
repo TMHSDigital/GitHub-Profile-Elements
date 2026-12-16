@@ -250,9 +250,9 @@ Long lists tucked behind a details toggle.
 Serve a different SVG to light and dark mode viewers.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-paper.svg">
-  <img alt="Your Name: I build small tools that make other people faster." src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-paper.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-paper.svg">
+  <img alt="Your Name: I build small tools that make other people faster." src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-paper.svg" width="100%">
 </picture>
 
 <details>
@@ -260,9 +260,9 @@ Serve a different SVG to light and dark mode viewers.
 
 ```md
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-paper.svg">
-  <img alt="Your Name: I build small tools that make other people faster." src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-ledger-paper.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-paper.svg">
+  <img alt="Your Name: I build small tools that make other people faster." src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-paper.svg" width="100%">
 </picture>
 ```
 
@@ -410,8 +410,8 @@ Text on the left and status images on the right, using a table.
       <p><a href="https://example.com">Website</a> · <a href="mailto:you@example.com">Email</a></p>
     </td>
     <td width="42%" valign="top">
-      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC-5">
-      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work from March">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC−5">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work, from March">
     </td>
   </tr>
 </table>
@@ -429,8 +429,8 @@ Text on the left and status images on the right, using a table.
       <p><a href="https://example.com">Website</a> · <a href="mailto:you@example.com">Email</a></p>
     </td>
     <td width="42%" valign="top">
-      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC-5">
-      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work from March">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC−5">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work, from March">
     </td>
   </tr>
 </table>

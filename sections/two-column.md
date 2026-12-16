@@ -7,8 +7,8 @@
       <p><a href="https://example.com">Website</a> · <a href="mailto:you@example.com">Email</a></p>
     </td>
     <td width="42%" valign="top">
-      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC-5">
-      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work from March">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" width="100%" alt="Based in Somewhere, Earth, UTC−5">
+      <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work, from March">
     </td>
   </tr>
 </table>

@@ -177,7 +177,6 @@ $('#builder').addEventListener('focusin', svgLib, { once: true });
 const CUSTOM = JSON.parse($('#builder-data').textContent);
 const FIELDS = {
   base: [['name', 'Name', 'text'], ['handle', 'GitHub handle', 'text'], ['tagline', 'One line about you', 'text']],
-  'header-ledger': [['facts', 'Facts, one per line as label: value', 'pairs']],
   'header-spectrum': [['langs', 'Languages, one per line as name #color percent', 'langs']],
   'header-receipt': [['items', 'Line items, one per line as name percent', 'skills']],
   'header-transit': [['stops', 'Stations, oldest first, one per line (up to six)', 'lines']],
@@ -186,8 +185,8 @@ const FIELDS = {
   'anim-typing': [['lines', 'Lines to type, one per line (up to four)', 'lines']],
   'anim-available': [['status', 'Status', 'text'], ['detail', 'Detail', 'text']],
   'anim-marquee': [['stack', 'Tools, comma separated', 'list']],
-  'anim-equalizer': [['playingLabel', 'Label', 'text'], ['playing', 'What you are on', 'text']],
-  'anim-progress': [['skills', 'Skills, one per line as name percent', 'skills']],
+  'anim-equalizer': [['playingLabel', 'Label', 'text'], ['playing', 'What you are listening to', 'text']],
+  'anim-progress': [['skills', 'Subjects, one per line as name and how far along you are, 0 to 100', 'skills']],
   'anim-buildlog': [['steps', 'Build steps, one per line', 'lines'], ['handle', 'GitHub handle', 'text']],
   'anim-uptime': [['uptimeLabel', 'Label', 'text'], ['uptime', 'Figure', 'text']],
   'anim-radar': [['location', 'Where you are', 'text'], ['timezone', 'Time zone', 'text']],
@@ -202,7 +201,6 @@ const toText = {
   text: (v) => v,
   lines: (v) => v.join('\n'),
   list: (v) => v.join(', '),
-  pairs: (v) => v.map(([a, b]) => `${a}: ${b}`).join('\n'),
   langs: (v) => v.map(([n, c, p]) => `${n} #${c} ${p}`).join('\n'),
   skills: (v) => v.map(([n, p]) => `${n} ${p}`).join('\n'),
 };
@@ -210,7 +208,6 @@ const fromText = {
   text: (s) => s,
   lines: (s) => s.split('\n').map((x) => x.trim()).filter(Boolean),
   list: (s) => s.split(',').map((x) => x.trim()).filter(Boolean),
-  pairs: (s) => s.split('\n').map((l) => l.split(':')).filter((x) => x.length > 1).map(([a, ...b]) => [a.trim(), b.join(':').trim()]),
   langs: (s) => s.split('\n').map((l) => l.trim().match(/^(.+?)\s+#?([0-9a-f]{6})\s+(\d+(?:\.\d+)?)%?$/i)).filter(Boolean).map((m) => [m[1], m[2], Number(m[3])]),
   skills: (s) => s.split('\n').map((l) => l.trim().match(/^(.+?)\s+(\d+)%?$/)).filter(Boolean).map((m) => [m[1], Number(m[2])]),
 };
@@ -294,9 +291,10 @@ async function renderBuilder() {
 }
 const fileName = () => `${builder.id.replace(/^anim-/, '')}.svg`;
 function builderMarkdown() {
-  const alt = builder.id.startsWith('header-') ? `${builder.values.name}: ${builder.values.tagline}` : (svgText.match(/aria-label="([^"]*)"/) || [])[1] || '';
+  // The SVG's own label, already escaped, so the alt says exactly what the image says.
+  const alt = (svgText.match(/aria-label="([^"]*)"/) || [])[1] || '';
   const width = builder.id.startsWith('header-') ? ' width="100%"' : '';
-  return `<img src="./assets/${fileName()}"${width} alt="${alt.replace(/"/g, '&quot;')}">`;
+  return `<img src="./assets/${fileName()}"${width} alt="${alt}">`;
 }
 
 designSel.addEventListener('change', async () => { builder.id = designSel.value; await renderFields(); await renderBuilder(); });

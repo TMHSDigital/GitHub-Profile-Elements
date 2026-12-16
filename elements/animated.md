@@ -14,164 +14,164 @@ CSS and SMIL animations that GitHub plays inside an `<img>`. Each one stops movi
 
 Types and erases up to four lines in a terminal strip.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-night.svg" alt="Typed lines">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-night.svg" alt="Writing small tools that last. Reading other people’s code. Shipping on Fridays, carefully.">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-typing) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-night.svg" alt="Typed lines">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-typing-night.svg" alt="Writing small tools that last. Reading other people’s code. Shipping on Fridays, carefully.">
 ```
 
 ## Availability pill
 
 A pulsing dot next to your current status.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Availability pill">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work, from March">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-available) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Availability pill">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-available-night.svg" alt="Available for freelance work, from March">
 ```
 
 ## Stack marquee
 
 Your tools scroll past in a slow loop.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-marquee-night.svg" alt="Stack marquee">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-marquee-night.svg" alt="Stack: TypeScript, Go, PostgreSQL, Docker, Neovim, Linux, Grafana, Rust">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-marquee-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-marquee-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-marquee) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-marquee-night.svg" alt="Stack marquee">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-marquee-night.svg" alt="Stack: TypeScript, Go, PostgreSQL, Docker, Neovim, Linux, Grafana, Rust">
 ```
 
 ## Now playing
 
-Equalizer bars beside what you are listening to or working on.
+Equalizer bars beside the record you keep on while you work.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-night.svg" alt="Now playing">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-night.svg" alt="on repeat while I work: Music for Airports, Brian Eno">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-equalizer) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-night.svg" alt="Now playing">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-equalizer-night.svg" alt="on repeat while I work: Music for Airports, Brian Eno">
 ```
 
 ## Learning meter
 
-Bars that fill to show how far along you are.
+A stepped track per subject that ticks up to where you are, named by stage (just started, use it daily) instead of a falsely precise percentage.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-night.svg" alt="Learning meter">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-night.svg" alt="Learning: Rust, use it daily; Kubernetes, getting comfortable; Japanese, just started">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-progress) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-night.svg" alt="Learning meter">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-night.svg" alt="Learning: Rust, use it daily; Kubernetes, getting comfortable; Japanese, just started">
 ```
 
 ## Commit graph
 
 A branch graph that draws itself, then merges.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-commit-night.svg" alt="Commit graph">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-commit-night.svg" alt="A feature branch splits from main and merges back">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-commit-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-commit-paper.svg)
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-commit-night.svg" alt="Commit graph">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-commit-night.svg" alt="A feature branch splits from main and merges back">
 ```
 
 ## Build log
 
 Your steps tick off one by one and end in a passing build.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" alt="Build log">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" alt="Build log: install dependencies, lint 214 files, run 128 tests, build profile README, passed">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-buildlog) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" alt="Build log">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" alt="Build log: install dependencies, lint 214 files, run 128 tests, build profile README, passed">
 ```
 
 ## Uptime bars
 
 A status-page strip of 60 days with a live dot and your figure.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg" alt="Uptime bars">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg" alt="profile uptime, last 90 days: 99.98%">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-uptime) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg" alt="Uptime bars">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg" alt="profile uptime, last 90 days: 99.98%">
 ```
 
 ## Radar
 
 A sweeping scope that pings where you are and your time zone.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" alt="Radar">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" alt="Based in Somewhere, Earth, UTC−5">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-radar) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" alt="Radar">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" alt="Based in Somewhere, Earth, UTC−5">
 ```
 
 ## Split-flap board
 
 A departures board whose letters flap into place, once, on your schedule.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg" alt="Split-flap board">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg" alt="Departures: 09:30 CODE REVIEW; 11:00 RELEASE V2.1; 14:15 PAIRING; 16:40 WRITE THE DOCS">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-splitflap) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg" alt="Split-flap board">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg" alt="Departures: 09:30 CODE REVIEW; 11:00 RELEASE V2.1; 14:15 PAIRING; 16:40 WRITE THE DOCS">
 ```
 
 ## Kanban
 
 Your tasks slide from To do to Done, then the board resets.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg" alt="Kanban">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg" alt="Board: Fix the flaky test (done), Write the changelog (doing), Ship v2.1 (to do)">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-kanban) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg" alt="Kanban">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg" alt="Board: Fix the flaky test (done), Write the changelog (doing), Ship v2.1 (to do)">
 ```
 
 ## Focus timer
 
 A 25-minute timer, sped up, that drains a ring while you work on one thing.
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg" alt="Focus timer">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg" alt="Focus timer: Refactoring the build system">
 
 Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-paper.svg)
 
 Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-focus) or edit a downloaded copy.
 
 ```html
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg" alt="Focus timer">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg" alt="Focus timer: Refactoring the build system">
 ```

@@ -14,7 +14,7 @@ Data scientist. I turn messy tables into decisions, and I write the notebook so 
 | [transit-delays](https://github.com/YOUR_HANDLE/transit-delays) | Which bus routes are late, and is it the weather? |
 | [open-data-audit](https://github.com/YOUR_HANDLE/open-data-audit) | How much of my city's open data is actually up to date? |
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-paper.svg" width="480" alt="Learning progress: Rust 70%, Kubernetes 45%, Japanese 25%">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-paper.svg" width="480" alt="Learning: Rust, use it daily; Kubernetes, getting comfortable; Japanese, just started">
 
 <a href="https://kaggle.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
 <a href="https://huggingface.co/YOUR_HANDLE"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>

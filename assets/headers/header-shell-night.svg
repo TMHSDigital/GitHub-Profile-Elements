@@ -10,4 +10,5 @@
 <text x="64" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#8A9BB4">I build small tools that make other people faster.</text>
 <text x="64" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20"><tspan fill="#3FD0B6">your-handle</tspan><tspan fill="#8A9BB4">:~$ </tspan></text>
 <rect class="cur" x="246" y="251" width="11" height="22" fill="#5B8CFF"/>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="12" fill="none" stroke="#26364F"/>
 </svg>

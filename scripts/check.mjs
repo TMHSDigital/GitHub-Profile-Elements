@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 // Verifies that every image in the library renders.
+//  - Also: animated SVGs honour prefers-reduced-motion, and alt text on this repo's own SVGs
+//    matches each SVG's aria-label.
 //  - Collects image URLs from site/data.json (previews), every markdown file and the site's HTML.
 //  - Remote URLs: must answer 200 with an image content type, and must not be an error image:
 //    shields.io badges are rejected when their text says "invalid", "not found" and so on, or when a
@@ -65,6 +67,32 @@ function walk(dir) {
 const local = [];
 walk(ROOT);
 
+/* ---------- alt text matches the image ---------- */
+// An <img> of one of this repo's own SVGs must either be decorative (alt="") or say what the
+// SVG's own aria-label says, so screen-reader users hear the same thing everywhere it is used.
+
+const norm = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/[.\s]+$/, '').toLowerCase();
+function altWalk(dir) {
+  for (const name of readdirSync(dir)) {
+    if (name.startsWith('.') || name === 'node_modules') continue;
+    const full = join(dir, name);
+    if (statSync(full).isDirectory()) { altWalk(full); continue; }
+    if (!/\.md$/.test(name)) continue;
+    const text = readFileSync(full, 'utf8');
+    for (const m of text.matchAll(/<img\b[^>]*>/g)) {
+      const src = (m[0].match(/\ssrc="([^"]+)"/) || [])[1] || '';
+      const alt = (m[0].match(/\salt="([^"]*)"/) || [])[1];
+      const own = src.startsWith(`${OWN_RAW}/assets/`) && src.endsWith('.svg') && src.slice(OWN_RAW.length + 1);
+      if (!own || !existsSync(join(ROOT, own))) continue;
+      if (alt === undefined) { local.push(`${relative(ROOT, full)}: <img> of ${own} has no alt`); continue; }
+      if (alt === '') continue;
+      const label = (readFileSync(join(ROOT, own), 'utf8').match(/aria-label="([^"]*)"/) || [])[1];
+      if (label && norm(alt) !== norm(label)) local.push(`${relative(ROOT, full)}: alt "${alt}" does not match ${own} ("${label}")`);
+    }
+  }
+}
+altWalk(ROOT);
+
 /* ---------- local SVG checks ---------- */
 
 function wellFormed(svg) {
@@ -94,8 +122,11 @@ for (const dir of ['assets']) {
       const full = join(d, name);
       if (statSync(full).isDirectory()) svgWalk(full);
       else if (name.endsWith('.svg')) {
-        const err = wellFormed(readFileSync(full, 'utf8'));
+        const text = readFileSync(full, 'utf8');
+        const err = wellFormed(text);
         if (err) local.push(`${relative(ROOT, full)}: ${err}`);
+        // Every animation must stop for viewers who ask for reduced motion.
+        if (/animation\s*:/.test(text) && !/prefers-reduced-motion:\s*reduce/.test(text)) local.push(`${relative(ROOT, full)}: animates without a prefers-reduced-motion rule`);
       }
     }
   })(join(ROOT, dir));
