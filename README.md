@@ -14,7 +14,8 @@ Every element has a rendered preview next to the snippet you paste, and every im
 in the library is checked on a schedule so you don't paste a broken one.
 
 **[Open the gallery](https://tmhsdigital.github.io/GitHub-Profile-Elements/)** to switch badge styles,
-preview on GitHub's light and dark themes, and build a header with your own name.
+preview on GitHub's light and dark themes, build a header with your own name, or make a custom
+badge with the badge maker.
 
 <img src="assets/dividers/divider-trace.svg" width="100%" alt="">
 
@@ -55,8 +56,8 @@ graph have no text and are fine to link straight from this repository.
   your own instance in a few minutes. Services that were failing when this library was last
   checked (profile trophies, the activity graph, the visitor counter) are left out.
 - **Animations in an `<img>` work, scripts don't.** GitHub serves images through a proxy and
-  browsers render SVG images without JavaScript or web fonts. Everything here uses CSS or SMIL
-  animation and system font stacks, and stops moving when a visitor's OS asks for reduced motion.
+  browsers render SVG images without JavaScript or web fonts. Everything here uses CSS animation
+  and system font stacks, and stops moving when a visitor's OS asks for reduced motion.
 - **Light and dark readers.** Use `<picture>` with `prefers-color-scheme` to send each reader a
   matching image. The [theme-aware image](elements/sections.md#theme-aware-image) section shows how.
 
@@ -69,14 +70,23 @@ Everything is generated from two files, so adding an element means editing data,
 | [`src/catalog.mjs`](src/catalog.mjs) | Every badge, card, SVG, section and layout, with its colors and links |
 | [`src/svg.mjs`](src/svg.mjs) | The SVG generators, shared by the build and the gallery's builder |
 | [`sections/`](sections/), [`layouts/*/template.md`](layouts/) | Hand-written markdown templates |
-| [`scripts/build.mjs`](scripts/build.mjs) | Writes `assets/`, `elements/`, the layout previews, `site/data.json` and the table above |
+| [`scripts/build.mjs`](scripts/build.mjs) | Writes `assets/`, `elements/`, the layout previews, the pre-rendered gallery page and the table above |
+| [`scripts/site.mjs`](scripts/site.mjs) | Renders the gallery to static HTML from [`site/template.html`](site/template.html) |
 | [`scripts/check.mjs`](scripts/check.mjs) | Fetches every image URL and fails if one is broken, renders an error card, or lost its logo |
+| [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
 | [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |
 
+The whole catalog is also published as [`data.json`](https://tmhsdigital.github.io/GitHub-Profile-Elements/data.json)
+if you want to build your own tool on top of it.
+
 ```sh
-node scripts/build.mjs   # regenerate (needs the gh CLI only when a template changed)
+node scripts/build.mjs   # regenerate (needs network and the gh CLI only for new templates or images)
 node scripts/check.mjs   # verify every image URL and SVG
+node scripts/serve.mjs   # preview the gallery at http://127.0.0.1:8080/
 ```
+
+The social preview image (`site/og.png`, `assets/social-preview.png`) is a 1280×640 screenshot of
+[`scripts/social-preview.html`](scripts/social-preview.html), served by `serve.mjs` at `/social-preview.html`.
 
 Node 20 or newer, no npm dependencies.
 
