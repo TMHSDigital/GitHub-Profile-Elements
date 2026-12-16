@@ -26,6 +26,8 @@ export function makeRewriter({ raw, sizes }) {
     return d ? ` width="${d[0]}" height="${d[1]}"` : '';
   };
   return (html) => html
+    // GitHub wraps each heading with a hidden permalink; the gallery hides those, so drop them from the DOM.
+    .replace(/<div class="markdown-heading"[^>]*>(<h(\d)[^>]*>[^]*?<\/h\2>)<a [^>]*class="anchor"[^>]*>(?:<span[^>]*><\/span>)?<\/a><\/div>/g, '$1')
     .replace(/<img ([^>]*?)src="([^"]+)"([^>]*)>/g, (m, pre, src, post) => {
       const url = src.replace(/&amp;/g, '&');
       // Size badges that carry no size of their own, so they don't shift the page as they load.
@@ -68,9 +70,9 @@ export function renderSite({ template, raw, elements, categories, sizes }) {
   const badgeTile = (e) => {
     const link = e.markdown.match(/\]\((https?:[^)]+|mailto:[^)]+)\)$/);
     const snippetSrc = e.markdown.match(/!\[[^\]]*\]\(([^)]+)\)/)[1];
-    return `<article class="tile tile-badge" id="${e.id}" data-name="${esc(e.name.toLowerCase())}" data-alt="${esc(e.name)}" data-src="${esc(snippetSrc)}"${link ? ` data-link="${esc(link[1])}"` : ''}>
+    return `<article class="tile tile-badge${e.note ? ' tile-noted' : ''}" id="${e.id}" data-name="${esc(e.name.toLowerCase())}" data-alt="${esc(e.name)}" data-src="${esc(snippetSrc)}"${link ? ` data-link="${esc(link[1])}"` : ''}>
 <div class="stage"><img src="${esc(e.preview)}" alt=""${dims(e.preview)} loading="lazy" decoding="async" data-shields></div>
-<div class="tile-foot"><h3>${esc(e.name)}</h3>${e.live ? '<span class="tag" title="Reads live data from GitHub">live</span>' : ''}<div class="actions"><button type="button" class="btn btn-sm" data-copy="md" aria-label="Copy Markdown for ${esc(e.name)}">Markdown</button><button type="button" class="btn btn-sm btn-quiet" data-copy="html" aria-label="Copy HTML for ${esc(e.name)}">HTML</button></div></div>
+<div class="tile-foot"><h3>${esc(e.name)}</h3>${e.live ? '<span class="tag" title="Reads live data from GitHub">live</span>' : ''}<button type="button" class="btn btn-sm" data-copy="md" aria-label="Copy Markdown for ${esc(e.name)}">Markdown</button><button type="button" class="btn btn-sm btn-quiet" data-copy="html" aria-label="Copy HTML for ${esc(e.name)}">HTML</button></div>
 ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
   };
 

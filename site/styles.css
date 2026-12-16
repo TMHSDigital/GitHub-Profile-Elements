@@ -138,7 +138,7 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #8FB0FF; }
 .tile-dividers .stage img, .tile-headers .stage img { width: 100%; }
 .tile-foot { display: flex; align-items: center; gap: 8px; padding: 10px 12px; flex-wrap: wrap; }
 .tile-foot h3 { flex: 1 1 100%; min-width: 0; }
-.tile-foot .actions { display: flex; gap: 6px; }
+.tile-badge .tile-foot { gap: 8px 6px; }
 .tag { font: 500 0.6875rem/1 var(--mono); color: #0B6E4F; background: #D8F3E7; border-radius: 4px; padding: 4px 6px; }
 .note { margin: 0; padding: 0 12px 10px; font-size: 0.8125rem; color: var(--muted); }
 .tile-body { padding: 14px 16px; display: grid; gap: 10px; }
@@ -201,7 +201,7 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
 .tile-layout .stage-doc { content-visibility: auto; contain-intrinsic-size: auto 760px; }
 /* Badge tiles are most of the rest. Their height is fixed by the layout (155px, 205px with a note). */
 .tile-badge { content-visibility: auto; contain-intrinsic-size: auto 155px; }
-.tile-badge:has(.note) { contain-intrinsic-size: auto 205px; }
+.tile-noted { contain-intrinsic-size: auto 205px; }
 
 /* ---------- toast, footer ---------- */
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s; border-left: 4px solid var(--amber); }
@@ -224,7 +224,6 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
 @media (max-width: 640px) {
   :root { --bench-h: 0px; }
   .bench { position: static; }
-  .tile-badge .actions { flex-wrap: nowrap; }
   .tile-badge .btn-sm { padding: 6px 8px; font-size: 0.75rem; }
   .masthead-inner, .builder, .bench-inner, .catalog { padding-left: 16px; padding-right: 16px; }
   .masthead-links .wide-only { display: none; }
