@@ -8,7 +8,7 @@ Thin 1200×40 rules in mid-tone colors that read on both light and dark GitHub t
 
 ## Contents
 
-[Circuit trace](#circuit-trace) · [Low wave](#low-wave) · [Dot run](#dot-run) · [Scan line](#scan-line) · [Morse](#morse) · [Notch](#notch) · [Contribution row](#contribution-row) · [Ruler](#ruler) · [Zigzag](#zigzag) · [Helix](#helix)
+[Circuit trace](#circuit-trace) · [Low wave](#low-wave) · [Dot run](#dot-run) · [Scan line](#scan-line) · [Morse](#morse) · [Notch](#notch) · [Contribution row](#contribution-row) · [Ruler](#ruler) · [Zigzag](#zigzag) · [Helix](#helix) · [Braille](#braille) · [Running stitch](#running-stitch) · [Rail](#rail) · [Waveform](#waveform)
 
 ## Circuit trace
 
@@ -108,4 +108,44 @@ Two strands and their rungs drifting sideways. Animated.
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-helix.svg" width="100%" alt="">
+```
+
+## Braille
+
+Spells “read me” in six-dot braille, with the unraised dots left faint.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-braille.svg" width="100%" alt="Braille">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-braille.svg" width="100%" alt="">
+```
+
+## Running stitch
+
+A sewn dashed line with three cross-stitches in the middle.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-stitch.svg" width="100%" alt="Running stitch">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-stitch.svg" width="100%" alt="">
+```
+
+## Rail
+
+Two rails on evenly spaced sleepers, seen from above.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-rail.svg" width="100%" alt="Rail">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-rail.svg" width="100%" alt="">
+```
+
+## Waveform
+
+An audio waveform with a playhead that colors what it has played. Animated.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-waveform.svg" width="100%" alt="Waveform">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-waveform.svg" width="100%" alt="">
 ```

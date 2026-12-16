@@ -8,7 +8,7 @@ CSS and SMIL animations that GitHub plays inside an `<img>`. Each one stops movi
 
 ## Contents
 
-[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph) · [Build log](#build-log) · [Uptime bars](#uptime-bars) · [Radar](#radar)
+[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph) · [Build log](#build-log) · [Uptime bars](#uptime-bars) · [Radar](#radar) · [Split-flap board](#split-flap-board) · [Kanban](#kanban) · [Focus timer](#focus-timer)
 
 ## Typed lines
 
@@ -132,4 +132,46 @@ Contains placeholder text. Customize it on the [gallery site](https://tmhsdigita
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" alt="Radar">
+```
+
+## Split-flap board
+
+A departures board whose letters flap into place, once, on your schedule.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg" alt="Split-flap board">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-splitflap) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-splitflap-night.svg" alt="Split-flap board">
+```
+
+## Kanban
+
+Your tasks slide from To do to Done, then the board resets.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg" alt="Kanban">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-kanban) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-night.svg" alt="Kanban">
+```
+
+## Focus timer
+
+A 25-minute timer, sped up, that drains a ring while you work on one thing.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg" alt="Focus timer">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-focus) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg" alt="Focus timer">
 ```

@@ -338,6 +338,10 @@ export const svgs = {
     { id: 'header-skyline', name: 'Skyline', blurb: 'A contribution graph turned isometric, so a busy year reads as a city.', custom: true },
     { id: 'header-receipt', name: 'Receipt', blurb: 'A torn till receipt itemizing where your time goes, with a barcode from your handle.', custom: true },
     { id: 'header-orbit', name: 'Orbit', blurb: 'Three moons circle a planet beside your name. Animated.', custom: true },
+    { id: 'header-transit', name: 'Transit line', blurb: 'Your path drawn as a metro line, one station per tool, ending at “you are here”.', custom: true },
+    { id: 'header-keycaps', name: 'Keycaps', blurb: 'Your name typed out on keycaps, one of them pressed, with your handle on the space bar.', custom: true },
+    { id: 'header-diff', name: 'Diff', blurb: 'A one-line change to about-me.md: what you used to say, struck out, and what you say now.', custom: true },
+    { id: 'header-postmark', name: 'Postmark', blurb: 'An airmail envelope addressed to you, stamped and postmarked from where you live.', custom: true },
   ],
   dividers: [
     { id: 'divider-trace', name: 'Circuit trace', blurb: 'A routed PCB trace with vias.' },
@@ -350,6 +354,10 @@ export const svgs = {
     { id: 'divider-ruler', name: 'Ruler', blurb: 'Millimetre-style ticks with labels every hundred.' },
     { id: 'divider-zigzag', name: 'Zigzag', blurb: 'A tight zigzag with a centered dot.' },
     { id: 'divider-helix', name: 'Helix', blurb: 'Two strands and their rungs drifting sideways. Animated.' },
+    { id: 'divider-braille', name: 'Braille', blurb: 'Spells “read me” in six-dot braille, with the unraised dots left faint.' },
+    { id: 'divider-stitch', name: 'Running stitch', blurb: 'A sewn dashed line with three cross-stitches in the middle.' },
+    { id: 'divider-rail', name: 'Rail', blurb: 'Two rails on evenly spaced sleepers, seen from above.' },
+    { id: 'divider-waveform', name: 'Waveform', blurb: 'An audio waveform with a playhead that colors what it has played. Animated.' },
   ],
   animated: [
     { id: 'anim-typing', name: 'Typed lines', blurb: 'Types and erases up to four lines in a terminal strip.', custom: true },
@@ -361,6 +369,9 @@ export const svgs = {
     { id: 'anim-buildlog', name: 'Build log', blurb: 'Your steps tick off one by one and end in a passing build.', custom: true },
     { id: 'anim-uptime', name: 'Uptime bars', blurb: 'A status-page strip of 60 days with a live dot and your figure.', custom: true },
     { id: 'anim-radar', name: 'Radar', blurb: 'A sweeping scope that pings where you are and your time zone.', custom: true },
+    { id: 'anim-splitflap', name: 'Split-flap board', blurb: 'A departures board whose letters flap into place, once, on your schedule.', custom: true },
+    { id: 'anim-kanban', name: 'Kanban', blurb: 'Your tasks slide from To do to Done, then the board resets.', custom: true },
+    { id: 'anim-focus', name: 'Focus timer', blurb: 'A 25-minute timer, sped up, that drains a ring while you work on one thing.', custom: true },
   ],
 };
 

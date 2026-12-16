@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster."><title>Your Name: I build small tools that make other people faster.</title>
+<rect width="1200" height="300" rx="10" fill="#1E1512"/>
+<g transform="translate(60.0 48)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#453934"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#342824" stroke="#3A2A23"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#F6E9DF">Y</text></g>
+<g transform="translate(160.0 48)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#453934"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#342824" stroke="#3A2A23"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#F6E9DF">O</text></g>
+<g transform="translate(260.0 48)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#453934"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#342824" stroke="#3A2A23"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#F6E9DF">U</text></g>
+<g transform="translate(360.0 48)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#453934"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#342824" stroke="#3A2A23"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#F6E9DF">R</text></g>
+
+<g transform="translate(510.0 48)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#453934"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#342824" stroke="#3A2A23"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#F6E9DF">N</text></g>
+<g transform="translate(610.0 52)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#FF8A4C"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#ff9f6c" stroke="none"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#FFFFFF">A</text></g>
+<g transform="translate(710.0 48)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#453934"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#342824" stroke="#3A2A23"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#F6E9DF">M</text></g>
+<g transform="translate(810.0 48)">
+<rect width="88.0" height="88.0" rx="12.3" fill="#453934"/>
+<rect x="8.8" y="5.3" width="70.4" height="65.1" rx="8.8" fill="#342824" stroke="#3A2A23"/>
+<text x="44.0" y="49.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35.2" font-weight="600" fill="#F6E9DF">E</text></g>
+<text x="62" y="226" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#B49A88">I build small tools that make other people faster.</text>
+<g transform="translate(900 190)"><rect width="240" height="58" rx="9" fill="#453934"/><rect x="8" y="4" width="224" height="42" rx="7" fill="#342824" stroke="#3A2A23"/>
+<text x="120" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" fill="#FF8A4C">@your-handle</text></g>
+</svg>

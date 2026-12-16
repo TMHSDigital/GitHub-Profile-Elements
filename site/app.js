@@ -180,6 +180,9 @@ const FIELDS = {
   'header-ledger': [['facts', 'Facts, one per line as label: value', 'pairs']],
   'header-spectrum': [['langs', 'Languages, one per line as name #color percent', 'langs']],
   'header-receipt': [['items', 'Line items, one per line as name percent', 'skills']],
+  'header-transit': [['stops', 'Stations, oldest first, one per line (up to six)', 'lines']],
+  'header-diff': [['was', 'What you used to say', 'text']],
+  'header-postmark': [['location', 'Posted from', 'text'], ['timezone', 'Time zone', 'text']],
   'anim-typing': [['lines', 'Lines to type, one per line (up to four)', 'lines']],
   'anim-available': [['status', 'Status', 'text'], ['detail', 'Detail', 'text']],
   'anim-marquee': [['stack', 'Tools, comma separated', 'list']],
@@ -188,6 +191,9 @@ const FIELDS = {
   'anim-buildlog': [['steps', 'Build steps, one per line', 'lines'], ['handle', 'GitHub handle', 'text']],
   'anim-uptime': [['uptimeLabel', 'Label', 'text'], ['uptime', 'Figure', 'text']],
   'anim-radar': [['location', 'Where you are', 'text'], ['timezone', 'Time zone', 'text']],
+  'anim-splitflap': [['board', 'Board lines, up to five, 24 characters each', 'lines'], ['handle', 'GitHub handle', 'text']],
+  'anim-kanban': [['tasks', 'Tasks, one per line (up to four). The first is done, the second in progress.', 'lines']],
+  'anim-focus': [['playing', 'Focusing on', 'text']],
 };
 const builder = { id: 'header-blueprint', theme: 'night', values: null };
 const designSel = $('#f-design');

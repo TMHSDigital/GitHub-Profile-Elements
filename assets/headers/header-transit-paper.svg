@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster.. Stops so far: Bash, Python, Go, Kubernetes, Rust"><title>Your Name: I build small tools that make other people faster.. Stops so far: Bash, Python, Go, Kubernetes, Rust</title>
+<rect width="1200" height="300" rx="10" fill="#F6F8FB"/>
+<circle cx="96" cy="84" r="32" fill="#2F5BEA"/>
+<text x="96" y="97" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" fill="#F6F8FB">Y</text>
+<text x="148" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="700" fill="#18212F">Your Name</text>
+<text x="150" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#5A6B82">I build small tools that make other people faster.</text>
+<text x="1140" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#5A6B82">line @your-handle</text>
+<path d="M110 212H1010" stroke="#2F5BEA" stroke-width="10" stroke-linecap="round"/>
+<path d="M1034 212H1130" stroke="#2F5BEA" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 18" opacity="0.5"/>
+<text x="1010" y="182" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#0E9F8A">you are here</text>
+<text x="1130" y="254" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#5A6B82">next ›</text>
+<circle cx="110" cy="212" r="9" fill="#F6F8FB" stroke="#2F5BEA" stroke-width="4"/>
+<text x="110" y="254" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6B82">Bash</text>
+<circle cx="335" cy="212" r="9" fill="#F6F8FB" stroke="#2F5BEA" stroke-width="4"/>
+<text x="335" y="254" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6B82">Python</text>
+<circle cx="560" cy="212" r="9" fill="#F6F8FB" stroke="#2F5BEA" stroke-width="4"/>
+<text x="560" y="254" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6B82">Go</text>
+<circle cx="785" cy="212" r="9" fill="#F6F8FB" stroke="#2F5BEA" stroke-width="4"/>
+<text x="785" y="254" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6B82">Kubernetes</text>
+<circle cx="1010" cy="212" r="15" fill="#F6F8FB" stroke="#2F5BEA" stroke-width="5"/><circle cx="1010" cy="212" r="5" fill="#0E9F8A"/>
+<text x="1010" y="254" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#18212F">Rust</text>
+</svg>

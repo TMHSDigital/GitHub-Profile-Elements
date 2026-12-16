@@ -35,6 +35,10 @@ export const DEFAULTS = {
   uptime: '99.98%',
   location: 'Somewhere, Earth',
   timezone: 'UTC−5',
+  stops: ['Bash', 'Python', 'Go', 'Kubernetes', 'Rust'],
+  was: 'I’m still working out what I want to build.',
+  board: ['09:30 CODE REVIEW', '11:00 RELEASE V2.1', '14:15 PAIRING', '16:40 WRITE THE DOCS'],
+  tasks: ['Fix the flaky test', 'Write the changelog', 'Ship v2.1'],
 };
 
 const REDUCED = '@media (prefers-reduced-motion: reduce){*{animation:none!important}}';
@@ -710,6 +714,306 @@ export function animRadar(input = {}) {
 </svg>`;
 }
 
+/* ---------- round three: headers ---------- */
+
+export function headerTransit(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const W = 1200, H = 300, y = 212, x0 = 110, x1 = 1010;
+  const stops = (o.stops || []).filter(Boolean).slice(0, 6);
+  const n = Math.max(stops.length, 1);
+  const gap = n > 1 ? (x1 - x0) / (n - 1) : 0;
+  const sx = (i) => (n > 1 ? x0 + i * gap : (x0 + x1) / 2);
+  const labelMax = n > 1 ? gap - 16 : 300;
+  const initial = [...String(o.name).trim()][0] || '?';
+  const stations = stops.map((s, i) => {
+    const last = i === stops.length - 1;
+    const x = sx(i);
+    return `${last
+      ? `<circle cx="${x}" cy="${y}" r="15" fill="${t.bg}" stroke="${t.accent}" stroke-width="5"/><circle cx="${x}" cy="${y}" r="5" fill="${t.accent2}"/>`
+      : `<circle cx="${x}" cy="${y}" r="9" fill="${t.bg}" stroke="${t.accent}" stroke-width="4"/>`}
+<text x="${x}" y="${y + 42}" text-anchor="middle" font-family="${SANS}" font-size="16" font-weight="${last ? 700 : 400}" fill="${last ? t.ink : t.muted}"${fit(s, 16, labelMax, { bold: last })}>${esc(s)}</text>`;
+  }).join('\n');
+  const end = sx(stops.length - 1);
+  return `${svgOpen(W, H, `${o.name}: ${o.tagline}. Stops so far: ${stops.join(', ')}`)}
+<rect width="${W}" height="${H}" rx="10" fill="${t.bg}"/>
+<circle cx="96" cy="84" r="32" fill="${t.accent}"/>
+<text x="96" y="97" text-anchor="middle" font-family="${SANS}" font-size="36" font-weight="700" fill="${t.bg}">${esc(initial.toUpperCase())}</text>
+<text x="148" y="98" font-family="${SANS}" font-size="50" font-weight="700" fill="${t.ink}"${fit(o.name, 50, 640, { bold: true })}>${esc(o.name)}</text>
+<text x="150" y="136" font-family="${SANS}" font-size="20" fill="${t.muted}"${fit(o.tagline, 20, 640)}>${esc(o.tagline)}</text>
+<text x="${W - 60}" y="66" text-anchor="end" font-family="${MONO}" font-size="14" fill="${t.muted}">line @${esc(o.handle)}</text>
+<path d="M${x0} ${y}H${end}" stroke="${t.accent}" stroke-width="10" stroke-linecap="round"/>
+<path d="M${end + 24} ${y}H${W - 70}" stroke="${t.accent}" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 18" opacity="0.5"/>
+<text x="${end}" y="${y - 30}" text-anchor="middle" font-family="${MONO}" font-size="12" fill="${t.accent2}">you are here</text>
+<text x="${W - 70}" y="${y + 42}" text-anchor="end" font-family="${MONO}" font-size="13" fill="${t.muted}">next ›</text>
+${stations}
+</svg>`;
+}
+
+export function headerKeycaps(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const W = 1200, H = 300;
+  const chars = [...String(o.name).toUpperCase()].slice(0, 22);
+  const units = chars.reduce((n, c) => n + (c === ' ' ? 0.5 : 1), 0) || 1;
+  const pitch = Math.min(100, 1080 / units), s = pitch - 12;
+  const paper = t === THEMES.paper;
+  const skirt = paper ? mix(t.line, t.ink, 0.12) : mix(t.panel, t.ink, 0.14);
+  const top = paper ? t.panel : mix(t.panel, t.ink, 0.06);
+  const pressed = chars.length ? hash(o.name) % chars.length : -1;
+  let x = 60;
+  const caps = chars.map((c, i) => {
+    if (c === ' ') { x += pitch / 2; return ''; }
+    const down = i === pressed ? 4 : 0;
+    const g = `<g transform="translate(${x.toFixed(1)} ${48 + down})">
+<rect width="${s.toFixed(1)}" height="${s.toFixed(1)}" rx="${(s * 0.14).toFixed(1)}" fill="${down ? t.accent : skirt}"/>
+<rect x="${(s * 0.1).toFixed(1)}" y="${(s * 0.06).toFixed(1)}" width="${(s * 0.8).toFixed(1)}" height="${(s * 0.74).toFixed(1)}" rx="${(s * 0.1).toFixed(1)}" fill="${down ? mix(t.accent, '#FFFFFF', 0.18) : top}" stroke="${down ? 'none' : t.line}"/>
+<text x="${(s / 2).toFixed(1)}" y="${(s * 0.56).toFixed(1)}" text-anchor="middle" font-family="${SANS}" font-size="${(s * 0.4).toFixed(1)}" font-weight="600" fill="${down ? '#FFFFFF' : t.ink}">${esc(c)}</text></g>`;
+    x += pitch;
+    return g;
+  }).join('\n');
+  const handle = `@${o.handle}`;
+  const hw = Math.max(240, textWidth(handle, 18, { mono: true }) + 60);
+  const hx = W - 60 - hw;
+  return `${svgOpen(W, H, `${o.name}: ${o.tagline}`)}
+<rect width="${W}" height="${H}" rx="10" fill="${t.bg}"/>
+${caps}
+<text x="62" y="226" font-family="${SANS}" font-size="22" fill="${t.muted}"${fit(o.tagline, 22, hx - 100)}>${esc(o.tagline)}</text>
+<g transform="translate(${hx} 190)"><rect width="${hw}" height="58" rx="9" fill="${skirt}"/><rect x="8" y="4" width="${hw - 16}" height="42" rx="7" fill="${top}" stroke="${t.line}"/>
+<text x="${hw / 2}" y="31" text-anchor="middle" font-family="${MONO}" font-size="18" fill="${t.accent}">${esc(handle)}</text></g>
+</svg>`;
+}
+
+export function headerDiff(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const W = 1200, H = 300, gut = 112;
+  const red = '#F85149', green = '#2EA043';
+  const row = (y, h, fill, op) => `<rect x="1" y="${y}" width="${W - 2}" height="${h}" fill="${fill}" fill-opacity="${op}"/>`;
+  return `${svgOpen(W, H, `${o.name}: ${o.tagline}`)}
+<defs><clipPath id="c"><rect width="${W}" height="${H}" rx="10"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="${W}" height="${H}" fill="${t.panel}"/>
+<rect width="${W}" height="44" fill="${t.bg}"/><path d="M0 44.5H${W}" stroke="${t.line}"/>
+<g font-family="${MONO}" font-size="14">
+<text x="24" y="28" fill="${t.ink}">about-me.md</text>
+<text x="${W - 24}" y="28" text-anchor="end"><tspan fill="${green}">+1</tspan><tspan fill="${t.muted}">  </tspan><tspan fill="${red}">−1</tspan></text>
+${row(45, 30, t.accent, 0.1)}<text x="24" y="65" fill="${t.muted}">@@ -1,3 +1,3 @@</text>
+${row(75, 74, t.bg, 0)}
+${row(149, 46, red, 0.14)}${row(195, 46, green, 0.16)}
+<rect x="${gut}" y="149" width="4" height="46" fill="${red}"/><rect x="${gut}" y="195" width="4" height="46" fill="${green}"/>
+<g fill="${t.muted}" text-anchor="end"><text x="44" y="122">1</text><text x="88" y="122">1</text><text x="44" y="177">2</text><text x="88" y="223">2</text><text x="44" y="272">3</text><text x="88" y="272">3</text></g>
+<path d="M${gut - 8} 45V${H}" stroke="${t.line}"/>
+</g>
+<text x="${gut + 24}" y="128" font-family="${SANS}" font-size="50" font-weight="700" fill="${t.ink}"${fit(o.name, 50, W - gut - 80, { bold: true })}>${esc(o.name)}</text>
+<g font-family="${MONO}" font-size="19">
+<text x="${gut + 24}" y="179" fill="${t.muted}"${fit(`- ${o.was}`, 19, W - gut - 80, { mono: true })}>- ${esc(o.was)}</text>
+<text x="${gut + 24}" y="225" fill="${t.ink}"${fit(`+ ${o.tagline}`, 19, W - gut - 80, { mono: true })}>+ ${esc(o.tagline)}</text>
+<text x="${gut + 24}" y="273" font-size="15" fill="${t.accent}">  github.com/${esc(o.handle)}</text>
+</g>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="none" stroke="${t.line}"/>
+</g>
+</svg>`;
+}
+
+export function headerPostmark(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const W = 1200, H = 300;
+  const env = t === THEMES.paper ? '#FFFFFF' : t.panel;
+  // airmail border: alternating parallelograms along the top and bottom edges
+  let stripes = '';
+  for (let i = -1, x = -20; x < W + 20; i++, x += 36) {
+    const c = i % 2 ? t.accent : t.accent2;
+    stripes += `<path d="M${x} 0h22l-14 14h-22zM${x + 14} ${H}h22l-14 -14h-22z" fill="${c}"/>`;
+  }
+  const sx = 1006, sy = 46, sw = 128, sh = 152;
+  let perf = '';
+  for (let x = sx + 8; x < sx + sw; x += 12) perf += `<circle cx="${x}" cy="${sy}" r="4"/><circle cx="${x}" cy="${sy + sh}" r="4"/>`;
+  for (let y = sy + 8; y < sy + sh; y += 12) perf += `<circle cx="${sx}" cy="${y}" r="4"/><circle cx="${sx + sw}" cy="${y}" r="4"/>`;
+  const pcx = 928, pcy = 150, pr = 62;
+  const wavy = [0, 1, 2, 3, 4].map((k) => {
+    const yy = pcy - 36 + k * 18;
+    let d = `M${pcx - pr - 250} ${yy}`;
+    for (let x = pcx - pr - 250; x < pcx - pr + 4; x += 20) d += `q5 -7 10 0t10 0`;
+    return d;
+  }).join('');
+  const place = String(o.location).toUpperCase();
+  const initial = [...String(o.name).trim()][0] || '@';
+  return `${svgOpen(W, H, `${o.name}: ${o.tagline}. Posted from ${o.location}.`)}
+<defs><clipPath id="c"><rect width="${W}" height="${H}" rx="10"/></clipPath>
+<path id="arcT" d="M${pcx - pr + 13} ${pcy}a${pr - 13} ${pr - 13} 0 0 1 ${2 * (pr - 13)} 0"/><path id="arcB" d="M${pcx - pr + 25} ${pcy}a${pr - 25} ${pr - 25} 0 0 0 ${2 * (pr - 25)} 0"/></defs>
+<g clip-path="url(#c)">
+<rect width="${W}" height="${H}" fill="${env}"/>${stripes}
+<g fill="${env}"><rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" fill="${t.accent}"/>${perf}</g>
+<rect x="${sx + 10}" y="${sy + 10}" width="${sw - 20}" height="${sh - 20}" fill="none" stroke="${env}" stroke-width="1.5"/>
+<text x="${sx + sw / 2}" y="${sy + 98}" text-anchor="middle" font-family="${SANS}" font-size="68" font-weight="700" fill="${env}">${esc(initial.toUpperCase())}</text>
+<text x="${sx + sw / 2}" y="${sy + 130}" text-anchor="middle" font-family="${MONO}" font-size="12" fill="${env}">README POST</text>
+<g fill="none" stroke="${t.ink}" stroke-opacity="0.55" stroke-width="2"><path d="${wavy}"/>
+<circle cx="${pcx}" cy="${pcy}" r="${pr}"/><circle cx="${pcx}" cy="${pcy}" r="${pr - 26}"/></g>
+<g font-family="${MONO}" font-size="11" fill="${t.ink}" fill-opacity="0.7" letter-spacing="1">
+<text text-anchor="middle"><textPath href="#arcT" startOffset="50%"${fit(place, 11, 150, { mono: true })}>${esc(place)}</textPath></text>
+<text text-anchor="middle"><textPath href="#arcB" startOffset="50%">${esc(String(o.timezone).toUpperCase())}</textPath></text>
+<text x="${pcx}" y="${pcy + 5}" text-anchor="middle" font-size="13" font-weight="700">@</text></g>
+</g>
+<g font-family="${SANS}">
+<text x="72" y="96" font-family="${MONO}" font-size="14" fill="${t.muted}">to</text>
+<text x="70" y="150" font-size="52" font-weight="700" fill="${t.ink}"${fit(o.name, 52, 560, { bold: true })}>${esc(o.name)}</text>
+<text x="72" y="190" font-size="20" fill="${t.muted}"${fit(o.tagline, 20, 560)}>${esc(o.tagline)}</text>
+<path d="M72 222H640M72 252H460" stroke="${t.line}" stroke-width="1.2"/>
+<text x="72" y="244" font-family="${MONO}" font-size="15" fill="${t.accent}">github.com/${esc(o.handle)}</text>
+</g>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="none" stroke="${t.line}"/>
+</svg>`;
+}
+
+/* ---------- round three: dividers ---------- */
+
+const BRAILLE = { a: '1', b: '12', c: '14', d: '145', e: '15', f: '124', g: '1245', h: '125', i: '24', j: '245', k: '13', l: '123', m: '134', n: '1345', o: '135', p: '1234', q: '12345', r: '1235', s: '234', t: '2345', u: '136', v: '1236', w: '2456', x: '1346', y: '13456', z: '1356' };
+
+export function dividerBraille(input = {}) {
+  const c = NEUTRAL;
+  const phrase = (input.phrase || 'read me').toLowerCase();
+  const cell = 26, space = 30, dot = 8;
+  let x = 0, dots = '';
+  for (const ch of phrase) {
+    if (!BRAILLE[ch]) { x += space; continue; }
+    for (let d = 1; d <= 6; d++) {
+      const cx = x + (d > 3 ? dot : 0), cy = 12 + ((d - 1) % 3) * dot;
+      dots += BRAILLE[ch].includes(String(d)) ? `<circle cx="${cx}" cy="${cy}" r="2.8" fill="${c.accent}"/>` : `<circle cx="${cx}" cy="${cy}" r="1.1" fill="${c.line}"/>`;
+    }
+    x += cell;
+  }
+  const w = x - cell + dot, off = (1200 - w) / 2;
+  return `${svgOpen(1200, 40, `Divider: “${phrase}” in braille`)}
+<path d="M0 20H${(off - 28).toFixed(1)}M${(off + w + 28).toFixed(1)} 20H1200" stroke="${c.line}" stroke-width="1"/>
+<g transform="translate(${off.toFixed(1)} 0)">${dots}</g></svg>`;
+}
+
+export function dividerStitch() {
+  const c = NEUTRAL;
+  const x = (cx) => `M${cx - 6} 14l12 12M${cx + 6} 14l-12 12`;
+  return `${svgOpen(1200, 40, 'Divider: running stitch')}
+<path d="M8 20H560M640 20H1192" stroke="${c.line}" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="14 9"/>
+<path d="${x(578)}${x(600)}${x(622)}" stroke="${c.accent}" stroke-width="2.2" stroke-linecap="round"/>
+</svg>`;
+}
+
+export function dividerRail() {
+  const c = NEUTRAL;
+  let ties = '';
+  for (let x = 4; x < 1200; x += 15) ties += `M${x} 9v22`;
+  return `${svgOpen(1200, 40, 'Divider: railway track')}
+<path d="${ties}" stroke="${c.line}" stroke-width="5" opacity="0.45"/>
+<path d="M0 14.5H1200M0 25.5H1200" stroke="${c.line}" stroke-width="2"/>
+<path d="M589 9v22M604 9v22" stroke="${c.accent}" stroke-width="5"/>
+</svg>`;
+}
+
+export function dividerWaveform() {
+  const c = NEUTRAL;
+  const r = rng(424242);
+  const n = 200, pitch = 6, x0 = 0;
+  let bars = '';
+  for (let i = 0; i < n; i++) {
+    const env = 0.35 + 0.65 * Math.abs(Math.sin(i / 13)) * (0.6 + 0.4 * Math.sin(i / 41));
+    const h = Math.max(2, Math.round(env * (6 + r() * 26)));
+    bars += `M${x0 + i * pitch + 2} ${20 - h / 2}v${h}`;
+  }
+  return `${svgOpen(1200, 40, 'Divider: audio waveform with a moving playhead. Animated.')}
+<style>.ph{transform:translateX(480px);animation:play 12s linear infinite}@keyframes play{from{transform:translateX(0)}to{transform:translateX(1200px)}}${REDUCED}</style>
+<defs><clipPath id="played"><rect class="ph" x="-1200" width="1200" height="40"/></clipPath></defs>
+<path d="${bars}" stroke="${c.line}" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+<path d="${bars}" stroke="${c.accent}" stroke-width="3" stroke-linecap="round" clip-path="url(#played)"/>
+<path class="ph" d="M0 2V38" stroke="${c.accent2}" stroke-width="2"/>
+</svg>`;
+}
+
+/* ---------- round three: animated ---------- */
+
+const FLAP_GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+
+export function animSplitflap(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const rows = (o.board || []).filter(Boolean).slice(0, 5).map((l) => String(l).toUpperCase().slice(0, 24).padEnd(24));
+  const cols = 24, cw = 23, ch = 34, pitch = 26, k = 5;
+  const W = 28 * 2 + cols * pitch - 3, top = 58, rowH = ch + 10;
+  const H = top + rows.length * rowH + 14;
+  const cellBg = t === THEMES.paper ? '#1F2630' : mix(t.bg, '#000000', 0.45);
+  const glyph = '#F3F1EA';
+  const defs = [], cells = [];
+  rows.forEach((line, r) => {
+    const y = top + r * rowH;
+    defs.push(`<clipPath id="row${r}">${Array.from({ length: cols }, (_, i) => `<rect x="${28 + i * pitch}" y="${y}" width="${cw}" height="${ch}" rx="3"/>`).join('')}</clipPath>`);
+    let g = '';
+    [...line].forEach((chr, i) => {
+      const x = 28 + i * pitch;
+      g += `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="3" fill="${cellBg}"/>`;
+      if (chr === ' ') return;
+      const seed = hash(`${line}${i}${r}`);
+      const stack = [chr, ...Array.from({ length: k }, (_, j) => FLAP_GLYPHS[(seed >>> (j * 3)) % FLAP_GLYPHS.length])];
+      const delay = (0.4 + i * 0.045 + r * 0.3).toFixed(2);
+      g += `<g class="f" style="animation-delay:${delay}s">${stack.map((s, j) => `<text x="${x + cw / 2}" y="${y + 24 + j * ch}">${esc(s)}</text>`).join('')}</g>`;
+    });
+    cells.push(`<g clip-path="url(#row${r})">${g}<path d="M28 ${y + ch / 2}H${W - 28}" stroke="#000000" stroke-width="1.2" opacity="0.55"/></g>`);
+  });
+  return `${svgOpen(W, H, `Departures: ${rows.map((x) => x.trim()).join('; ')}`)}
+<style>.f{animation:flap ${(k * 0.08).toFixed(2)}s steps(${k}) both}@keyframes flap{from{transform:translateY(-${k * ch}px)}to{transform:translateY(0)}}${REDUCED}</style>
+<defs>${defs.join('')}</defs>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.panel}" stroke="${t.line}"/>
+<text x="28" y="36" font-family="${SANS}" font-size="16" font-weight="700" fill="${t.ink}" letter-spacing="2">DEPARTURES</text>
+<text x="${W - 28}" y="36" text-anchor="end" font-family="${MONO}" font-size="13" fill="${t.muted}">@${esc(o.handle)}</text>
+<g font-family="${MONO}" font-size="21" font-weight="700" fill="${glyph}" text-anchor="middle">
+${cells.join('\n')}
+</g>
+</svg>`;
+}
+
+export function animKanban(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const tasks = (o.tasks || []).filter(Boolean).slice(0, 4);
+  const n = tasks.length;
+  const W = 720, colW = 224, gapC = 12, x0 = 18, cardH = 36, y0 = 58, rowH = 44;
+  const H = y0 + Math.max(n, 1) * rowH + 12;
+  const colX = (c) => x0 + c * (colW + gapC);
+  const base = (i) => (i === 0 ? 2 : i === 1 ? 1 : 0);
+  const step = 1.6, T = 1.2 + n * step + step + 2.4;
+  const pc = (s) => ((s / T) * 100).toFixed(1);
+  const css = [], cards = [];
+  tasks.forEach((task, i) => {
+    const dx = (c) => (c - base(i)) * (colW + gapC);
+    const a = 1.2 + i * step, b = a + step;
+    css.push(`.c${i}{animation:c${i} ${T.toFixed(1)}s ease-in-out infinite}@keyframes c${i}{0%{transform:translateX(${dx(0)}px);opacity:0}3%,${pc(a)}%{transform:translateX(${dx(0)}px);opacity:1}${pc(a + 0.45)}%,${pc(b)}%{transform:translateX(${dx(1)}px)}${pc(b + 0.45)}%,94%{transform:translateX(${dx(2)}px);opacity:1}99%,100%{transform:translateX(${dx(2)}px);opacity:0}}`);
+    css.push(`.k${i}{opacity:${base(i) === 2 ? 1 : 0};animation:k${i} ${T.toFixed(1)}s infinite}@keyframes k${i}{0%,${pc(b + 0.45)}%{opacity:0}${pc(b + 0.5)}%,94%{opacity:1}99%,100%{opacity:0}}`);
+    const x = colX(base(i)), y = y0 + i * rowH;
+    cards.push(`<g class="c${i}"><rect x="${x}" y="${y}" width="${colW}" height="${cardH}" rx="6" fill="${t.panel}" stroke="${t.line}"/><rect x="${x}" y="${y + 8}" width="3" height="${cardH - 16}" rx="1.5" fill="${t.accent}"/>
+<text x="${x + 16}" y="${y + 23}"${fit(task, 14, colW - 52)}>${esc(task)}</text><text class="k${i}" x="${x + colW - 14}" y="${y + 23}" text-anchor="end" fill="${t.accent2}" font-weight="700">✓</text></g>`);
+  });
+  return `${svgOpen(W, H, `Board: ${tasks.map((x, i) => `${x} (${['to do', 'doing', 'done'][base(i)]})`).join(', ')}`)}
+<style>${css.join('')}${REDUCED}</style>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.bg}" stroke="${t.line}"/>
+${[0, 1, 2].map((c) => `<rect x="${colX(c) - 6}" y="12" width="${colW + 12}" height="${H - 24}" rx="8" fill="${mix(t.bg, t.ink, 0.04)}"/>`).join('')}
+<g font-family="${SANS}" font-size="13" font-weight="600" fill="${t.muted}">${['To do', 'Doing', 'Done'].map((l, c) => `<text x="${colX(c) + 4}" y="40">${l}</text>`).join('')}</g>
+<g font-family="${SANS}" font-size="14" fill="${t.ink}">
+${cards.join('\n')}
+</g>
+</svg>`;
+}
+
+export function animFocus(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const W = 520, H = 120, cx = 62, cy = 60, R = 40, C = 2 * Math.PI * R;
+  const nums = Array.from({ length: 26 }, (_, i) => `<text x="${cx}" y="${cy + 7 + i * 24}">${String(25 - i).padStart(2, '0')}</text>`).join('');
+  return `${svgOpen(W, H, `Focus timer: ${o.playing}`)}
+<style>.ring{stroke-dasharray:${C.toFixed(1)};animation:drain 26s linear infinite}@keyframes drain{from{stroke-dashoffset:0}96%,to{stroke-dashoffset:${C.toFixed(1)}}}.n{animation:count 26s steps(25) infinite}@keyframes count{from{transform:translateY(0)}96%,to{transform:translateY(-600px)}}.dot{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}${REDUCED}</style>
+<defs><clipPath id="digits"><rect x="${cx - 24}" y="${cy - 14}" width="48" height="27"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${t.panel}" stroke="${t.line}"/>
+<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${t.line}" stroke-width="7"/>
+<circle class="ring" cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${t.accent}" stroke-width="7" stroke-linecap="round" transform="rotate(-90 ${cx} ${cy})"/>
+<g clip-path="url(#digits)"><g class="n" font-family="${MONO}" font-size="21" font-weight="700" fill="${t.ink}" text-anchor="middle">${nums}</g></g>
+<text x="${cx}" y="${cy + 24}" text-anchor="middle" font-family="${MONO}" font-size="9" fill="${t.muted}">MIN</text>
+<circle class="dot" cx="136" cy="45" r="4" fill="${t.accent2}"/>
+<text x="148" y="50" font-family="${MONO}" font-size="13" fill="${t.muted}">focus session, do not disturb</text>
+<text x="132" y="80" font-family="${SANS}" font-size="21" font-weight="600" fill="${t.ink}"${fit(o.playing, 21, W - 160, { bold: true })}>${esc(o.playing)}</text>
+</svg>`;
+}
+
 export const GENERATORS = {
   'header-blueprint': headerBlueprint,
   'header-contour': headerContour,
@@ -721,6 +1025,10 @@ export const GENERATORS = {
   'header-skyline': headerSkyline,
   'header-receipt': headerReceipt,
   'header-orbit': headerOrbit,
+  'header-transit': headerTransit,
+  'header-keycaps': headerKeycaps,
+  'header-diff': headerDiff,
+  'header-postmark': headerPostmark,
   'divider-trace': dividerTrace,
   'divider-wave': dividerWave,
   'divider-dots': dividerDots,
@@ -731,6 +1039,10 @@ export const GENERATORS = {
   'divider-ruler': dividerRuler,
   'divider-zigzag': dividerZigzag,
   'divider-helix': dividerHelix,
+  'divider-braille': dividerBraille,
+  'divider-stitch': dividerStitch,
+  'divider-rail': dividerRail,
+  'divider-waveform': dividerWaveform,
   'anim-typing': animTyping,
   'anim-available': animAvailable,
   'anim-marquee': animMarquee,
@@ -740,4 +1052,7 @@ export const GENERATORS = {
   'anim-buildlog': animBuildlog,
   'anim-uptime': animUptime,
   'anim-radar': animRadar,
+  'anim-splitflap': animSplitflap,
+  'anim-kanban': animKanban,
+  'anim-focus': animFocus,
 };

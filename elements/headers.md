@@ -8,7 +8,7 @@ Original 1200×300 SVG banners in three themes. They contain your name, so make 
 
 ## Contents
 
-[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Ledger](#ledger) · [Spectrum](#spectrum) · [Punch card](#punch-card) · [Skyline](#skyline) · [Receipt](#receipt) · [Orbit](#orbit)
+[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Ledger](#ledger) · [Spectrum](#spectrum) · [Punch card](#punch-card) · [Skyline](#skyline) · [Receipt](#receipt) · [Orbit](#orbit) · [Transit line](#transit-line) · [Keycaps](#keycaps) · [Diff](#diff) · [Postmark](#postmark)
 
 ## Blueprint
 
@@ -148,4 +148,60 @@ Contains placeholder text. Customize it on the [gallery site](https://tmhsdigita
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-night.svg" width="100%" alt="Orbit">
+```
+
+## Transit line
+
+Your path drawn as a metro line, one station per tool, ending at “you are here”.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Transit line">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-transit) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-night.svg" width="100%" alt="Transit line">
+```
+
+## Keycaps
+
+Your name typed out on keycaps, one of them pressed, with your handle on the space bar.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg" width="100%" alt="Keycaps">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-keycaps) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-keycaps-night.svg" width="100%" alt="Keycaps">
+```
+
+## Diff
+
+A one-line change to about-me.md: what you used to say, struck out, and what you say now.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg" width="100%" alt="Diff">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-diff) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-diff-night.svg" width="100%" alt="Diff">
+```
+
+## Postmark
+
+An airmail envelope addressed to you, stamped and postmarked from where you live.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg" width="100%" alt="Postmark">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-postmark) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg" width="100%" alt="Postmark">
 ```
