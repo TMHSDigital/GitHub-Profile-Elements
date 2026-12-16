@@ -7,7 +7,7 @@ Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#socials)
 
 <details>
-<summary>All 53 at a glance</summary>
+<summary>All 56 at a glance</summary>
 <br>
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -63,12 +63,15 @@ Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR
 ![Patreon](https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white)
 ![Hackaday.io](https://img.shields.io/badge/Hackaday.io-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white)
 ![Printables](https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white)
+![SourceHut](https://img.shields.io/badge/SourceHut-000000?style=for-the-badge&logo=sourcehut&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
 
 </details>
 
 ## Contents
 
-[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website) · [Codeberg](#codeberg) · [itch.io](#itchio) · [Steam](#steam) · [Spotify](#spotify) · [Product Hunt](#product-hunt) · [Hacker News](#hacker-news) · [npm](#npm) · [PyPI](#pypi) · [Docker Hub](#docker-hub) · [Hugging Face](#hugging-face) · [ORCID](#orcid) · [Google Scholar](#google-scholar) · [Exercism](#exercism) · [Codewars](#codewars) · [Codeforces](#codeforces) · [Matrix](#matrix) · [Google Play](#google-play) · [App Store](#app-store) · [ResearchGate](#researchgate) · [arXiv](#arxiv) · [Open Collective](#open-collective) · [Liberapay](#liberapay) · [Patreon](#patreon) · [Hackaday.io](#hackadayio) · [Printables](#printables)
+[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website) · [Codeberg](#codeberg) · [itch.io](#itchio) · [Steam](#steam) · [Spotify](#spotify) · [Product Hunt](#product-hunt) · [Hacker News](#hacker-news) · [npm](#npm) · [PyPI](#pypi) · [Docker Hub](#docker-hub) · [Hugging Face](#hugging-face) · [ORCID](#orcid) · [Google Scholar](#google-scholar) · [Exercism](#exercism) · [Codewars](#codewars) · [Codeforces](#codeforces) · [Matrix](#matrix) · [Google Play](#google-play) · [App Store](#app-store) · [ResearchGate](#researchgate) · [arXiv](#arxiv) · [Open Collective](#open-collective) · [Liberapay](#liberapay) · [Patreon](#patreon) · [Hackaday.io](#hackadayio) · [Printables](#printables) · [SourceHut](#sourcehut) · [Bitbucket](#bitbucket) · [HackerRank](#hackerrank)
 
 ## GitHub
 
@@ -494,4 +497,28 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 [![Printables](https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white)](https://www.printables.com/@YOUR_HANDLE)
+```
+
+## SourceHut
+
+![SourceHut](https://img.shields.io/badge/SourceHut-000000?style=for-the-badge&logo=sourcehut&logoColor=white)
+
+```md
+[![SourceHut](https://img.shields.io/badge/SourceHut-000000?style=for-the-badge&logo=sourcehut&logoColor=white)](https://sr.ht/~YOUR_HANDLE)
+```
+
+## Bitbucket
+
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+
+```md
+[![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)](https://bitbucket.org/YOUR_HANDLE)
+```
+
+## HackerRank
+
+![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
+
+```md
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/YOUR_HANDLE)
 ```

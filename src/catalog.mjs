@@ -125,6 +125,20 @@ export const frameworks = [
   ['Streamlit', 'FF4B4B', 'streamlit'],
   ['Apache Spark', 'E25A1C', 'apachespark'],
   ['Quarto', '39729E', 'quarto'],
+  // Docs sites, data viz and typed APIs
+  ['Qwik', 'AC7EF4', 'qwik'],
+  ['tRPC', '2596BE', 'trpc'],
+  ['Drizzle', 'C5F74F', 'drizzle'],
+  ['Blazor', '512BD4', 'blazor'],
+  ['ONNX', '005CED', 'onnx'],
+  ['Docusaurus', '3ECC5F', 'docusaurus'],
+  ['Hugo', 'FF4088', 'hugo'],
+  ['Jekyll', 'CC0000', 'jekyll'],
+  ['Material for MkDocs', '526CFE', 'materialformkdocs'],
+  ['Sphinx', '000000', 'sphinx'],
+  ['Plotly', '7A76FF', 'plotly'],
+  ['SciPy', '8CAAE6', 'scipy'],
+  ['Storybook', 'FF4785', 'storybook'],
 ];
 
 export const tools = [
@@ -231,6 +245,59 @@ export const tools = [
   ['Mermaid', 'FF3670', 'mermaid'],
   ['Zotero', 'CC2936', 'zotero'],
   ['Overleaf', '47A141', 'overleaf'],
+  // Build, test and quality
+  ['GraphQL', 'E10098', 'graphql'],
+  ['Turborepo', 'FF1E56', 'turborepo'],
+  ['Yarn', '2C8EBB', 'yarn'],
+  ['Biome', '60A5FA', 'biome'],
+  ['Cypress', '69D3A7', 'cypress'],
+  ['CircleCI', '343434', 'circleci'],
+  ['Codecov', 'F01F7A', 'codecov'],
+  ['SonarQube', '126ED3', 'sonarqubeserver'],
+  ['Snyk', '4C4A73', 'snyk'],
+  // Self-hosting and networking
+  ['Caddy', '1F88C0', 'caddy'],
+  ['Traefik', '24A1C1', 'traefikproxy'],
+  ['WireGuard', '88171A', 'wireguard'],
+  ['OpenWrt', '00B5E2', 'openwrt'],
+  ['TrueNAS', '0095D5', 'truenas'],
+  ['FreeBSD', 'AB2B28', 'freebsd'],
+  ['Gitea', '609926', 'gitea'],
+  ['Forgejo', 'FB923C', 'forgejo'],
+  ['Packer', '02A8EF', 'packer'],
+  ['Vagrant', '1868F2', 'vagrant'],
+  ['Railway', '0B0D0E', 'railway'],
+  ['Render', '000000', 'render'],
+  // Editors and terminals
+  ['IntelliJ IDEA', '000000', 'intellijidea'],
+  ['PyCharm', '000000', 'pycharm'],
+  ['Helix', '281733', 'helix'],
+  ['WezTerm', '4E49EE', 'wezterm'],
+  ['Alacritty', 'F46D01', 'alacritty'],
+  ['Fish', '34C534', 'fishshell'],
+  ['Nushell', '4E9A06', 'nushell'],
+  // Data and ML
+  ['Neo4j', '4581C3', 'neo4j'],
+  ['Kibana', '005571', 'kibana'],
+  ['Apache Flink', 'E6526F', 'apacheflink'],
+  ['Databricks', 'FF3621', 'databricks'],
+  ['BigQuery', '669DF6', 'googlebigquery'],
+  ['Airbyte', '615EFF', 'airbyte'],
+  ['Prefect', '070E10', 'prefect'],
+  ['MLflow', '0194E2', 'mlflow'],
+  ['Weights & Biases', 'FFBE00', 'weightsandbiases'],
+  // Security
+  ['Metasploit', '2596CD', 'metasploit'],
+  ['Parrot Security', '15E0ED', 'parrotsecurity'],
+  ['OWASP', '000000', 'owasp'],
+  // Design, writing and planning
+  ['Inkscape', '000000', 'inkscape'],
+  ['GIMP', '8C8073', 'gimp'],
+  ['Krita', '3BABFF', 'krita'],
+  ['Excalidraw', '6965DB', 'excalidraw'],
+  ['Logseq', '85C8C8', 'logseq'],
+  ['Read the Docs', '000000', 'readthedocs'],
+  ['Linear', '5E6AD2', 'linear'],
 ];
 
 // [label, color, logo, profile URL pattern]. YOUR_HANDLE is the placeholder to replace.
@@ -288,6 +355,9 @@ export const socials = [
   ['Patreon', '000000', 'patreon', 'https://www.patreon.com/YOUR_HANDLE'],
   ['Hackaday.io', '1A1A1A', 'hackaday', 'https://hackaday.io/YOUR_HANDLE'],
   ['Printables', 'FA6831', 'printables', 'https://www.printables.com/@YOUR_HANDLE'],
+  ['SourceHut', '000000', 'sourcehut', 'https://sr.ht/~YOUR_HANDLE'],
+  ['Bitbucket', '0052CC', 'bitbucket', 'https://bitbucket.org/YOUR_HANDLE'],
+  ['HackerRank', '00EA64', 'hackerrank', 'https://www.hackerrank.com/profile/YOUR_HANDLE'],
 ];
 
 // Status badges. `live` ones read GitHub data through shields.io and use DEMO_USER / DEMO_REPO in previews.

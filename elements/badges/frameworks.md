@@ -7,7 +7,7 @@ Frameworks, runtimes, engines and libraries.
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#frameworks)
 
 <details>
-<summary>All 56 at a glance</summary>
+<summary>All 69 at a glance</summary>
 <br>
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -66,12 +66,25 @@ Frameworks, runtimes, engines and libraries.
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Quarto](https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white)
+![Qwik](https://img.shields.io/badge/Qwik-AC7EF4?style=for-the-badge&logo=qwik&logoColor=white)
+![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?style=for-the-badge&logo=docusaurus&logoColor=black)
+![Hugo](https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&logo=hugo&logoColor=white)
+![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
+![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?style=for-the-badge&logo=materialformkdocs&logoColor=white)
+![Sphinx](https://img.shields.io/badge/Sphinx-000000?style=for-the-badge&logo=sphinx&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-7A76FF?style=for-the-badge&logo=plotly&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=black)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
 
 </details>
 
 ## Contents
 
-[React](#react) · [Next.js](#nextjs) · [Vue.js](#vuejs) · [Nuxt](#nuxt) · [Svelte](#svelte) · [Angular](#angular) · [Astro](#astro) · [SolidJS](#solidjs) · [htmx](#htmx) · [Node.js](#nodejs) · [Deno](#deno) · [Bun](#bun) · [Express](#express) · [NestJS](#nestjs) · [Fastify](#fastify) · [Django](#django) · [Flask](#flask) · [FastAPI](#fastapi) · [Rails](#rails) · [Laravel](#laravel) · [Spring](#spring) · [.NET](#net) · [Tailwind CSS](#tailwind-css) · [Bootstrap](#bootstrap) · [Electron](#electron) · [Tauri](#tauri) · [Flutter](#flutter) · [React Native](#react-native) · [Expo](#expo) · [Three.js](#threejs) · [PyTorch](#pytorch) · [TensorFlow](#tensorflow) · [Godot](#godot) · [Unity](#unity) · [Unreal Engine](#unreal-engine) · [Qt](#qt) · [Hono](#hono) · [Phoenix](#phoenix) · [Gin](#gin) · [Prisma](#prisma) · [Jupyter](#jupyter) · [pandas](#pandas) · [NumPy](#numpy) · [scikit-learn](#scikit-learn) · [LangChain](#langchain) · [Phaser](#phaser) · [Bevy](#bevy) · [Ionic](#ionic) · [Jetpack Compose](#jetpack-compose) · [Remix](#remix) · [raylib](#raylib) · [ROS](#ros) · [Polars](#polars) · [Streamlit](#streamlit) · [Apache Spark](#apache-spark) · [Quarto](#quarto)
+[React](#react) · [Next.js](#nextjs) · [Vue.js](#vuejs) · [Nuxt](#nuxt) · [Svelte](#svelte) · [Angular](#angular) · [Astro](#astro) · [SolidJS](#solidjs) · [htmx](#htmx) · [Node.js](#nodejs) · [Deno](#deno) · [Bun](#bun) · [Express](#express) · [NestJS](#nestjs) · [Fastify](#fastify) · [Django](#django) · [Flask](#flask) · [FastAPI](#fastapi) · [Rails](#rails) · [Laravel](#laravel) · [Spring](#spring) · [.NET](#net) · [Tailwind CSS](#tailwind-css) · [Bootstrap](#bootstrap) · [Electron](#electron) · [Tauri](#tauri) · [Flutter](#flutter) · [React Native](#react-native) · [Expo](#expo) · [Three.js](#threejs) · [PyTorch](#pytorch) · [TensorFlow](#tensorflow) · [Godot](#godot) · [Unity](#unity) · [Unreal Engine](#unreal-engine) · [Qt](#qt) · [Hono](#hono) · [Phoenix](#phoenix) · [Gin](#gin) · [Prisma](#prisma) · [Jupyter](#jupyter) · [pandas](#pandas) · [NumPy](#numpy) · [scikit-learn](#scikit-learn) · [LangChain](#langchain) · [Phaser](#phaser) · [Bevy](#bevy) · [Ionic](#ionic) · [Jetpack Compose](#jetpack-compose) · [Remix](#remix) · [raylib](#raylib) · [ROS](#ros) · [Polars](#polars) · [Streamlit](#streamlit) · [Apache Spark](#apache-spark) · [Quarto](#quarto) · [Qwik](#qwik) · [tRPC](#trpc) · [Drizzle](#drizzle) · [Blazor](#blazor) · [ONNX](#onnx) · [Docusaurus](#docusaurus) · [Hugo](#hugo) · [Jekyll](#jekyll) · [Material for MkDocs](#material-for-mkdocs) · [Sphinx](#sphinx) · [Plotly](#plotly) · [SciPy](#scipy) · [Storybook](#storybook)
 
 ## React
 
@@ -521,4 +534,108 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 ![Quarto](https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white)
+```
+
+## Qwik
+
+![Qwik](https://img.shields.io/badge/Qwik-AC7EF4?style=for-the-badge&logo=qwik&logoColor=white)
+
+```md
+![Qwik](https://img.shields.io/badge/Qwik-AC7EF4?style=for-the-badge&logo=qwik&logoColor=white)
+```
+
+## tRPC
+
+![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
+
+```md
+![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
+```
+
+## Drizzle
+
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+
+```md
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+```
+
+## Blazor
+
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+
+```md
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+```
+
+## ONNX
+
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+
+```md
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+```
+
+## Docusaurus
+
+![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?style=for-the-badge&logo=docusaurus&logoColor=black)
+
+```md
+![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?style=for-the-badge&logo=docusaurus&logoColor=black)
+```
+
+## Hugo
+
+![Hugo](https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&logo=hugo&logoColor=white)
+
+```md
+![Hugo](https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&logo=hugo&logoColor=white)
+```
+
+## Jekyll
+
+![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
+
+```md
+![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
+```
+
+## Material for MkDocs
+
+![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?style=for-the-badge&logo=materialformkdocs&logoColor=white)
+
+```md
+![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?style=for-the-badge&logo=materialformkdocs&logoColor=white)
+```
+
+## Sphinx
+
+![Sphinx](https://img.shields.io/badge/Sphinx-000000?style=for-the-badge&logo=sphinx&logoColor=white)
+
+```md
+![Sphinx](https://img.shields.io/badge/Sphinx-000000?style=for-the-badge&logo=sphinx&logoColor=white)
+```
+
+## Plotly
+
+![Plotly](https://img.shields.io/badge/Plotly-7A76FF?style=for-the-badge&logo=plotly&logoColor=white)
+
+```md
+![Plotly](https://img.shields.io/badge/Plotly-7A76FF?style=for-the-badge&logo=plotly&logoColor=white)
+```
+
+## SciPy
+
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=black)
+
+```md
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=black)
+```
+
+## Storybook
+
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
+
+```md
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
 ```
