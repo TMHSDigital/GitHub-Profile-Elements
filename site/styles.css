@@ -185,6 +185,10 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
 .markdown-body sub { font-size: 75%; }
 .markdown-body .markdown-heading .anchor, .markdown-body .octicon { display: none; }
 .tile-layout .stage-doc { max-height: 760px; overflow: auto; }
+/* Template previews are most of the page's DOM; skip rendering them until they are near the viewport.
+   Layout previews are capped at 760px, so that estimate is close and anchors land where expected. */
+.tile-block .stage-doc { content-visibility: auto; contain-intrinsic-size: auto 320px; }
+.tile-layout .stage-doc { content-visibility: auto; contain-intrinsic-size: auto 760px; }
 
 /* ---------- toast, footer ---------- */
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 14px; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s; border-left: 4px solid var(--amber); }
