@@ -8,7 +8,7 @@ Thin 1200×40 rules in mid-tone colors that read on both light and dark GitHub t
 
 ## Contents
 
-[Circuit trace](#circuit-trace) · [Low wave](#low-wave) · [Dot run](#dot-run) · [Scan line](#scan-line) · [Morse](#morse) · [Notch](#notch)
+[Circuit trace](#circuit-trace) · [Low wave](#low-wave) · [Dot run](#dot-run) · [Scan line](#scan-line) · [Morse](#morse) · [Notch](#notch) · [Contribution row](#contribution-row) · [Ruler](#ruler) · [Zigzag](#zigzag) · [Helix](#helix)
 
 ## Circuit trace
 
@@ -68,4 +68,44 @@ A rule with a centered notch, for ending a section.
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-notch.svg" width="100%" alt="">
+```
+
+## Contribution row
+
+One week-row of contribution squares in GitHub’s greens.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-contrib.svg" width="100%" alt="Contribution row">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-contrib.svg" width="100%" alt="">
+```
+
+## Ruler
+
+Millimetre-style ticks with labels every hundred.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-ruler.svg" width="100%" alt="Ruler">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-ruler.svg" width="100%" alt="">
+```
+
+## Zigzag
+
+A tight zigzag with a centered dot.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-zigzag.svg" width="100%" alt="Zigzag">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-zigzag.svg" width="100%" alt="">
+```
+
+## Helix
+
+Two strands and their rungs drifting sideways. Animated.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-helix.svg" width="100%" alt="Helix">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-helix.svg" width="100%" alt="">
 ```

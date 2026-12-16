@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster."><title>Your Name: I build small tools that make other people faster.</title>
+<style>.o0{offset-path:path('M840 150a90 34 0 1 0 180 0a90 34 0 1 0 -180 0');offset-rotate:0deg;offset-distance:0%;animation:orb 9s linear infinite}.o1{offset-path:path('M780 150a150 56 0 1 0 300 0a150 56 0 1 0 -300 0');offset-rotate:0deg;offset-distance:31%;animation:orb 15s linear infinite}.o2{offset-path:path('M715 150a215 82 0 1 0 430 0a215 82 0 1 0 -430 0');offset-rotate:0deg;offset-distance:62%;animation:orb 24s linear infinite}@keyframes orb{from{offset-distance:0%}to{offset-distance:100%}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1200" height="300" rx="10" fill="#0F1A2B"/>
+<path d="M840 150a90 34 0 1 0 180 0a90 34 0 1 0 -180 0" fill="none" stroke="#26364F" stroke-width="1.2"/><path d="M780 150a150 56 0 1 0 300 0a150 56 0 1 0 -300 0" fill="none" stroke="#26364F" stroke-width="1.2"/><path d="M715 150a215 82 0 1 0 430 0a215 82 0 1 0 -430 0" fill="none" stroke="#26364F" stroke-width="1.2"/>
+<circle cx="930" cy="150" r="18" fill="#5B8CFF"/><circle cx="930" cy="150" r="30" fill="none" stroke="#5B8CFF" stroke-opacity="0.35"/>
+<circle class="o0" r="7" fill="#3FD0B6"/><circle class="o1" r="6" fill="#5B8CFF"/><circle class="o2" r="5" fill="#8A9BB4"/>
+<text x="64" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="700" fill="#E8EEF7">Your Name</text>
+<text x="66" y="174" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#8A9BB4">I build small tools that make other people faster.</text>
+<text x="66" y="226" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#5B8CFF">@your-handle</text>
+</svg>

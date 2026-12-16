@@ -264,6 +264,10 @@ export const svgs = {
     { id: 'header-signal', name: 'Signal', blurb: 'A scope trace that spikes under your name.', custom: true },
     { id: 'header-ledger', name: 'Ledger', blurb: 'Name, role and three facts set in a quiet two-column grid.', custom: true },
     { id: 'header-spectrum', name: 'Spectrum', blurb: 'Stacked bars in your language colors, like a repo language bar.', custom: true },
+    { id: 'header-punchcard', name: 'Punch card', blurb: 'Your name and handle punched into an 80-column card in real Hollerith code.', custom: true },
+    { id: 'header-skyline', name: 'Skyline', blurb: 'A contribution graph turned isometric, so a busy year reads as a city.', custom: true },
+    { id: 'header-receipt', name: 'Receipt', blurb: 'A torn till receipt itemizing where your time goes, with a barcode from your handle.', custom: true },
+    { id: 'header-orbit', name: 'Orbit', blurb: 'Three moons circle a planet beside your name. Animated.', custom: true },
   ],
   dividers: [
     { id: 'divider-trace', name: 'Circuit trace', blurb: 'A routed PCB trace with vias.' },
@@ -272,6 +276,10 @@ export const svgs = {
     { id: 'divider-scan', name: 'Scan line', blurb: 'A highlight that travels along a hairline. Animated.' },
     { id: 'divider-morse', name: 'Morse', blurb: 'Spells “keep going” in Morse code.' },
     { id: 'divider-notch', name: 'Notch', blurb: 'A rule with a centered notch, for ending a section.' },
+    { id: 'divider-contrib', name: 'Contribution row', blurb: 'One week-row of contribution squares in GitHub’s greens.' },
+    { id: 'divider-ruler', name: 'Ruler', blurb: 'Millimetre-style ticks with labels every hundred.' },
+    { id: 'divider-zigzag', name: 'Zigzag', blurb: 'A tight zigzag with a centered dot.' },
+    { id: 'divider-helix', name: 'Helix', blurb: 'Two strands and their rungs drifting sideways. Animated.' },
   ],
   animated: [
     { id: 'anim-typing', name: 'Typed lines', blurb: 'Types and erases up to four lines in a terminal strip.', custom: true },
@@ -280,6 +288,9 @@ export const svgs = {
     { id: 'anim-equalizer', name: 'Now playing', blurb: 'Equalizer bars beside what you are listening to or working on.', custom: true },
     { id: 'anim-progress', name: 'Learning meter', blurb: 'Bars that fill to show how far along you are.', custom: true },
     { id: 'anim-commit', name: 'Commit graph', blurb: 'A branch graph that draws itself, then merges.' },
+    { id: 'anim-buildlog', name: 'Build log', blurb: 'Your steps tick off one by one and end in a passing build.', custom: true },
+    { id: 'anim-uptime', name: 'Uptime bars', blurb: 'A status-page strip of 60 days with a live dot and your figure.', custom: true },
+    { id: 'anim-radar', name: 'Radar', blurb: 'A sweeping scope that pings where you are and your time zone.', custom: true },
   ],
 };
 

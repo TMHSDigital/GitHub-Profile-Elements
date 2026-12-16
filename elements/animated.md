@@ -8,7 +8,7 @@ CSS and SMIL animations that GitHub plays inside an `<img>`. Each one stops movi
 
 ## Contents
 
-[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph)
+[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph) · [Build log](#build-log) · [Uptime bars](#uptime-bars) · [Radar](#radar)
 
 ## Typed lines
 
@@ -90,4 +90,46 @@ Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Ele
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-commit-night.svg" alt="Commit graph">
+```
+
+## Build log
+
+Your steps tick off one by one and end in a passing build.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" alt="Build log">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-buildlog) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" alt="Build log">
+```
+
+## Uptime bars
+
+A status-page strip of 60 days with a live dot and your figure.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg" alt="Uptime bars">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-uptime) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-uptime-night.svg" alt="Uptime bars">
+```
+
+## Radar
+
+A sweeping scope that pings where you are and your time zone.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" alt="Radar">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-radar) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-radar-night.svg" alt="Radar">
 ```

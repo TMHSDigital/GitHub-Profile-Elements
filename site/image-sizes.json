@@ -23,9 +23,21 @@
   400,
   150
  ],
+ "https://github-readme-stats.vercel.app/api/pin/?username=TMHSDigital&repo=subenum&hide_border=true&theme=github_dark": [
+  400,
+  150
+ ],
+ "https://github-readme-stats.vercel.app/api/top-langs/?username=TMHSDigital&layout=compact&hide_border=true&theme=default": [
+  300,
+  165
+ ],
  "https://github-readme-stats.vercel.app/api/top-langs/?username=TMHSDigital&layout=compact&hide_border=true&theme=github_dark": [
   300,
   165
+ ],
+ "https://github-readme-stats.vercel.app/api?username=TMHSDigital&show_icons=true&hide_border=true&theme=default": [
+  467,
+  195
  ],
  "https://github-readme-stats.vercel.app/api?username=TMHSDigital&show_icons=true&hide_border=true&theme=github_dark": [
   467,

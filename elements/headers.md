@@ -8,7 +8,7 @@ Original 1200×300 SVG banners in three themes. They contain your name, so make 
 
 ## Contents
 
-[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Ledger](#ledger) · [Spectrum](#spectrum)
+[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Ledger](#ledger) · [Spectrum](#spectrum) · [Punch card](#punch-card) · [Skyline](#skyline) · [Receipt](#receipt) · [Orbit](#orbit)
 
 ## Blueprint
 
@@ -92,4 +92,60 @@ Contains placeholder text. Customize it on the [gallery site](https://tmhsdigita
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-spectrum-night.svg" width="100%" alt="Spectrum">
+```
+
+## Punch card
+
+Your name and handle punched into an 80-column card in real Hollerith code.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg" width="100%" alt="Punch card">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-punchcard) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-punchcard-night.svg" width="100%" alt="Punch card">
+```
+
+## Skyline
+
+A contribution graph turned isometric, so a busy year reads as a city.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg" width="100%" alt="Skyline">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-skyline) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-night.svg" width="100%" alt="Skyline">
+```
+
+## Receipt
+
+A torn till receipt itemizing where your time goes, with a barcode from your handle.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg" width="100%" alt="Receipt">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-receipt) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-receipt-night.svg" width="100%" alt="Receipt">
+```
+
+## Orbit
+
+Three moons circle a planet beside your name. Animated.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-night.svg" width="100%" alt="Orbit">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-orbit) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-orbit-night.svg" width="100%" alt="Orbit">
 ```

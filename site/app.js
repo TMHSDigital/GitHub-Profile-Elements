@@ -179,7 +179,7 @@ const FIELDS = {
   base: [['name', 'Name', 'text'], ['handle', 'GitHub handle', 'text'], ['tagline', 'One line about you', 'text']],
   'header-ledger': [['facts', 'Facts, one per line as label: value', 'pairs']],
   'header-spectrum': [['langs', 'Languages, one per line as name #color percent', 'langs']],
-  'header-receipt': [['skills', 'Line items, one per line as name percent', 'skills']],
+  'header-receipt': [['items', 'Line items, one per line as name percent', 'skills']],
   'anim-typing': [['lines', 'Lines to type, one per line (up to four)', 'lines']],
   'anim-available': [['status', 'Status', 'text'], ['detail', 'Detail', 'text']],
   'anim-marquee': [['stack', 'Tools, comma separated', 'list']],

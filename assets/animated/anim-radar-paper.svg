@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="120" viewBox="0 0 520 120" role="img" aria-label="Based in Somewhere, Earth, UTC−5"><title>Based in Somewhere, Earth, UTC−5</title>
+<style>.sw{transform-origin:62px 60px;animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.bl{animation:blip 4s ease-out infinite}@keyframes blip{0%,8%{opacity:0}12%{opacity:1}60%,100%{opacity:.15}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E9F8A" stop-opacity="0"/><stop offset="1" stop-color="#0E9F8A" stop-opacity="0.55"/></linearGradient>
+<clipPath id="disc"><circle cx="62" cy="60" r="44"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="519" height="119" rx="12" fill="#FFFFFF" stroke="#D5DDE8"/>
+<g fill="none" stroke="#D5DDE8"><circle cx="62" cy="60" r="44"/><circle cx="62" cy="60" r="27.28"/><circle cx="62" cy="60" r="11.440000000000001"/><path d="M18 60H106M62 16V104"/></g>
+<g clip-path="url(#disc)"><path class="sw" d="M62 60L106 60A44 44 0 0 0 89.4 25.5Z" fill="url(#w)"/></g>
+<circle class="bl" cx="82" cy="44" r="4" fill="#2F5BEA"/>
+<text x="130" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#5A6B82">based in</text>
+<text x="130" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#18212F">Somewhere, Earth</text>
+<text x="130" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#0E9F8A">UTC−5</text>
+</svg>
