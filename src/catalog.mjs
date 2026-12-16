@@ -556,4 +556,8 @@ export const layouts = [
   { id: 'researcher', name: 'Researcher', blurb: 'Postmark header, ORCID, Scholar and arXiv links, papers with code, and teaching.' },
   { id: 'embedded', name: 'Embedded and hardware', blurb: 'Transit header, boards on the bench, a firmware toolchain and maker-site links.' },
   { id: 'organization', name: 'Organization', blurb: 'For an organization’s .github/profile/README.md: projects with live releases and how to get involved.' },
+  { id: 'frontend', name: 'Frontend developer', blurb: 'Paint-chip header, the standards you hold your work to, a component stack and a counter.' },
+  { id: 'devrel', name: 'Developer advocate and writer', blurb: 'Crossword header, writing and talks, the docs tools you run, a merged pull request and office hours.' },
+  { id: 'freelancer', name: 'Freelancer', blurb: 'Receipt header, an availability pill, services with typical lengths, a client quote and booking badges.' },
+  { id: 'educator', name: 'Educator', blurb: 'Label-tape header, free courses with live stars, what you are learning alongside them, and good first issues for students.' },
 ];
