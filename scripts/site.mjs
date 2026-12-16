@@ -1,0 +1,132 @@
+// Renders the gallery page to static HTML at build time, so the catalog is in the document
+// before any script runs: faster first paint, no layout shift, readable without JavaScript.
+// site/app.js only adds behaviour (copy, style switch, filter, builder) to this markup.
+
+import { THEMES } from '../src/svg.mjs';
+
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+const SHORT = { languages: 'Languages', frameworks: 'Frameworks', tools: 'Tools', socials: 'Socials', status: 'Status', cards: 'Stats cards', headers: 'Headers', dividers: 'Dividers', animated: 'Animated', sections: 'Sections', layouts: 'Layouts' };
+const BADGE_CATS = new Set(['languages', 'frameworks', 'tools', 'socials', 'status']);
+
+// Inline markdown used in intros: `code` and [text](url).
+function inlineMd(text) {
+  return esc(text)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
+}
+
+export function renderSite({ template, raw, elements, categories, sizes }) {
+  const local = (url) => (url && url.startsWith(`${raw}/assets/`) ? url.slice(raw.length + 1) : url);
+  const dims = (url) => {
+    const d = sizes[url];
+    return d ? ` width="${d[0]}" height="${d[1]}"` : '';
+  };
+  const byCat = {};
+  for (const e of elements) (byCat[e.category] ||= []).push(e);
+
+  /* ---------- index ---------- */
+  let index = '';
+  let inBadges = false;
+  for (const cat of categories) {
+    const n = (byCat[cat.key] || []).length;
+    const badge = BADGE_CATS.has(cat.key);
+    if (badge && !inBadges) index += '<li class="index-group" aria-hidden="true">Badges</li>';
+    inBadges = badge;
+    index += `<li${badge ? ' class="index-sub"' : ''}><a href="#${cat.key}"><span>${badge ? `<span class="visually-hidden">Badges: </span>` : ''}${SHORT[cat.key] || esc(cat.title)}</span><span class="count">${n}</span></a></li>`;
+  }
+
+  /* ---------- tiles ---------- */
+  const badgeTile = (e) => {
+    const link = e.markdown.match(/\]\((https?:[^)]+|mailto:[^)]+)\)$/);
+    const snippetSrc = e.markdown.match(/!\[[^\]]*\]\(([^)]+)\)/)[1];
+    return `<article class="tile tile-badge" id="${e.id}" data-name="${esc(e.name.toLowerCase())}" data-src="${esc(snippetSrc)}"${link ? ` data-link="${esc(link[1])}"` : ''}>
+<div class="stage"><img src="${esc(e.preview)}" alt="${esc(e.name)}"${dims(e.preview)} loading="lazy" decoding="async" data-shields></div>
+<div class="tile-foot"><h3>${esc(e.name)}</h3>${e.live ? '<span class="tag" title="Reads live data from GitHub">live</span>' : ''}<div class="actions"><button type="button" class="btn btn-sm" data-copy="md" aria-label="Copy Markdown for ${esc(e.name)}">Markdown</button><button type="button" class="btn btn-sm btn-quiet" data-copy="html" aria-label="Copy HTML for ${esc(e.name)}">HTML</button></div></div>
+${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
+  };
+
+  const imageTile = (e) => {
+    const themes = e.themes || [];
+    const chips = themes.length > 1
+      ? `<div class="chips" role="group" aria-label="${esc(e.name)} theme">${themes.map((t, i) => `<button type="button" class="chip" aria-pressed="${i === 0}" data-theme-url="${esc(t.url)}"><span class="swatch" style="--a:${THEMES[t.theme].bg};--b:${THEMES[t.theme].accent}" aria-hidden="true"></span>${t.theme}</button>`).join('')}</div>`
+      : '';
+    const actions = [
+      `<button type="button" class="btn btn-sm" data-copy="snippet" aria-label="Copy snippet for ${esc(e.name)}">Copy snippet</button>`,
+      e.custom ? `<button type="button" class="btn btn-sm btn-quiet" data-customize="${e.id}">Put my text in it</button>` : '',
+      !e.custom && themes.length ? `<a class="btn btn-sm btn-quiet" href="${esc(local(themes[0].url))}" download="${e.id}.svg" data-download>Download</a>` : '',
+    ].join('');
+    const service = e.service ? `<p class="blurb">Served by <a href="${esc(e.serviceUrl)}">${esc(e.service)}</a>. Public instance; you can deploy your own.</p>` : '';
+    return `<article class="tile tile-image tile-${e.category}" id="${e.id}" data-name="${esc(`${e.name} ${e.service || ''} ${e.blurb || ''}`.toLowerCase())}" data-first="${esc(themes[0]?.url || '')}">
+<div class="stage"><img src="${esc(local(e.preview))}" alt="${esc(e.name)}"${dims(e.preview)} loading="lazy" decoding="async"${e.width ? ` style="--w:${e.width}px"` : ''}></div>
+<div class="tile-body"><div class="tile-title"><h3>${esc(e.name)}</h3>${chips}</div>
+${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
+<pre class="snippet"><code>${esc(e.markdown)}</code></pre>
+<div class="actions">${actions}</div></div></article>`;
+  };
+
+  const rewriteRendered = (html) => html
+    .replace(/<img ([^>]*?)src="([^"]+)"([^>]*)>/g, (m, pre, src, post) => {
+      const url = src.replace(/&amp;/g, '&');
+      // Size badges that carry no size of their own, so they don't shift the page as they load.
+      const size = /\b(width|height)=/.test(pre + post) ? '' : dims(url);
+      return `<img ${pre}src="${esc(local(url))}"${post}${size} loading="lazy" decoding="async">`;
+    })
+    .replace(/<source ([^>]*?)media="([^"]*prefers-color-scheme:\s*(dark|light)[^"]*)"([^>]*?)srcset="([^"]+)"/g,
+      (m, a, media, scheme, b, srcset) => `<source ${a}media="${scheme === 'light' ? 'all' : 'not all'}" data-scheme="${scheme}"${b}srcset="${esc(local(srcset.replace(/&amp;/g, '&')))}"`)
+    .replace(/ lang="[^"]*"/g, '') // GitHub tags fenced code with lang="text", which is not a language code
+    .replace(/<a ([^>]*?)href="#[^"]*"/g, '<a $1')
+    .replace(/<themed-picture[^>]*>|<\/themed-picture>/g, '');
+
+  const blockTile = (e) => `<article class="tile tile-block tile-${e.kind}" id="${e.id}" data-name="${esc(`${e.name} ${e.blurb}`.toLowerCase())}">
+<div class="tile-body tile-body-top"><div class="tile-title"><h3>${esc(e.name)}</h3><button type="button" class="btn btn-sm" data-copy="source" aria-label="Copy Markdown for ${esc(e.name)}">Copy Markdown</button></div>
+<p class="blurb">${esc(e.blurb)}</p></div>
+<div class="stage stage-doc"><div class="markdown-body">${rewriteRendered(e.rendered)}</div></div>
+<div class="tile-body"><details class="source"><summary>Show source</summary><pre class="snippet"><code>${esc(e.markdown)}</code></pre></details></div></article>`;
+
+  const tile = (e) => (e.kind === 'badge' ? badgeTile(e) : e.kind === 'block' || e.kind === 'layout' ? blockTile(e) : imageTile(e));
+
+  let shelves = '';
+  for (const cat of categories) {
+    const list = byCat[cat.key] || [];
+    const kind = list[0]?.kind || 'misc';
+    shelves += `<section class="shelf shelf-${kind}" id="${cat.key}" aria-labelledby="${cat.key}-h">
+<header class="shelf-head"><h2 id="${cat.key}-h">${esc(cat.title)}</h2><p>${inlineMd(cat.intro)}</p></header>
+<div class="grid">${list.map(tile).join('\n')}</div>
+<p class="empty" hidden>Nothing on this shelf matches the filter.</p></section>\n`;
+  }
+
+  /* ---------- builder data ---------- */
+  const custom = elements.filter((e) => e.custom).map((e) => ({ id: e.id, name: e.name, category: e.category, themes: e.themes.map((t) => t.theme) }));
+  const options = ['headers', 'animated'].map((c) => `<optgroup label="${c === 'headers' ? 'Headers' : 'Animated'}">${custom.filter((x) => x.category === c).map((x) => `<option value="${x.id}"${x.id === 'header-blueprint' ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</optgroup>`).join('');
+  const firstUrl = `${raw}/assets/headers/header-blueprint-night.svg`;
+
+  /* ---------- badge maker ---------- */
+  const slugs = [...new Set(elements.map((e) => (e.preview || '').match(/[?&]logo=([a-z0-9]+)/)?.[1]).filter(Boolean))].sort();
+  const maker = `<section class="shelf shelf-maker" id="badge-maker" aria-labelledby="badge-maker-h">
+<header class="shelf-head"><h2 id="badge-maker-h">Badge maker</h2><p>Make a static badge for anything that isn't in the catalog. Logos are <a href="https://simpleicons.org">Simple Icons</a> slugs; the list suggests the ${slugs.length} used in this library.</p></header>
+<form class="maker" id="maker" autocomplete="off">
+<div class="maker-fields">
+<label class="field"><span>Label</span><input name="label" type="text" value="currently" spellcheck="false"></label>
+<label class="field"><span>Message</span><input name="message" type="text" value="shipping v2" spellcheck="false"></label>
+<label class="field"><span>Color</span><span class="color-pair"><input name="colorPick" type="color" value="#2f5bea" aria-label="Pick a color"><input name="color" type="text" value="2F5BEA" spellcheck="false" aria-label="Color as hex" maxlength="7" pattern="#?[0-9a-fA-F]{6}"></span></label>
+<label class="field"><span>Logo (optional)</span><input name="logo" type="text" value="githubactions" list="logo-slugs" spellcheck="false"></label>
+<label class="field"><span>Logo color</span><input name="logoColor" type="text" value="white" spellcheck="false"></label>
+<label class="field"><span>Style</span><select name="style"><option>for-the-badge</option><option>flat</option><option>flat-square</option><option>plastic</option><option>social</option></select></label>
+<label class="field field-wide"><span>Link (optional)</span><input name="link" type="url" placeholder="https://github.com/YOUR_HANDLE" spellcheck="false"></label>
+</div>
+<div class="maker-out"><div class="stage stage-maker"><img id="maker-img" alt="Your badge preview" src="https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"${dims('https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&logo=githubactions&logoColor=white')} loading="lazy"></div>
+<pre class="snippet"><code id="maker-code">![currently: shipping v2](https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white)</code></pre>
+<div class="actions"><button type="button" class="btn btn-sm" id="maker-copy-md">Copy Markdown</button><button type="button" class="btn btn-sm btn-quiet" id="maker-copy-html">Copy HTML</button></div></div>
+<datalist id="logo-slugs">${slugs.map((x) => `<option value="${x}">`).join('')}</datalist>
+</form></section>`;
+
+  return template
+    .replace('<!--BADGE-MAKER-->', maker)
+    .replace('<!--INDEX-->', index)
+    .replace('<!--SHELVES-->', shelves)
+    .replace('<!--DESIGNS-->', options)
+    .replace('<!--BUILDER-IMG-->', `<img src="${local(firstUrl)}" alt="Live preview of your header"${dims(firstUrl)} fetchpriority="high">`)
+    .replace('<!--BUILDER-DATA-->', `<script type="application/json" id="builder-data">${JSON.stringify(custom).replace(/</g, '\\u003c')}</script>`)
+    .replace(/<!--COUNT-->/g, String(elements.length));
+}

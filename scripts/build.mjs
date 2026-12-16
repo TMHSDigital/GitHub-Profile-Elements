@@ -148,10 +148,11 @@ const used = {};
 let rendered = 0;
 
 function renderGfm(md) {
-  const key = createHash('sha1').update(md).digest('hex');
+  // mode "markdown" renders the way a README does; "gfm" would turn line breaks into <br> like a comment.
+  const key = createHash('sha1').update(`markdown\n${md}`).digest('hex');
   if (!cache[key]) {
     if (OFFLINE) throw new Error('Template changed but --offline was given; run without it to render.');
-    const html = execFileSync('gh', ['api', 'markdown', '--input', '-'], { input: JSON.stringify({ text: md, mode: 'gfm' }), encoding: 'utf8' });
+    const html = execFileSync('gh', ['api', 'markdown', '--input', '-'], { input: JSON.stringify({ text: md, mode: 'markdown' }), encoding: 'utf8' });
     cache[key] = uncamo(html);
     rendered++;
   }
@@ -240,13 +241,50 @@ for (const cat of CATS) {
 
 write('assets/repo-header.svg', GENERATORS['header-blueprint']({ name: 'GitHub Profile Elements', handle: 'TMHSDigital', tagline: 'Badges, cards, banners and templates for your profile README.', theme: 'night' }));
 
-/* ---------- site data ---------- */
+/* ---------- site ---------- */
 
 mkdirSync(p('site'), { recursive: true });
 copyFileSync(p('src/svg.mjs'), p('site/svg.js'));
 const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('the [gallery site](PAGES)', 'the [builder at the top of this page](#builder)').replace('on the gallery site', 'with the builder at the top of this page') })),
   { key: 'layouts', title: 'Complete profile layouts', intro: 'Whole profile READMEs to start from. Copy one into the README of the repository named after your username.' }];
-write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.DEMO_USER, categories, elements }, null, 1));
+write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.DEMO_USER, categories, elements }));
+
+// Intrinsic sizes for every preview image, so the page can reserve space before images load.
+// Remote sizes are cached in site/image-sizes.json; --offline uses the cache only.
+const SIZES_FILE = 'site/image-sizes.json';
+const sizeCache = existsSync(p(SIZES_FILE)) ? JSON.parse(read(SIZES_FILE)) : {};
+const svgSize = (text) => {
+  const tag = (text.match(/<svg\b[^>]*>/) || [''])[0];
+  const num = (name) => Number((tag.match(new RegExp(`\\s${name}="([\\d.]+)(?:px)?"`)) || [])[1]);
+  let w = num('width'), h = num('height');
+  const vb = tag.match(/viewBox="[\d.-]+[\s,]+[\d.-]+[\s,]+([\d.]+)[\s,]+([\d.]+)"/);
+  if ((!w || !h) && vb) { w = w || Number(vb[1]); h = h || Number(vb[2]); }
+  return w && h ? [Math.round(w), Math.round(h)] : null;
+};
+const MAKER_DEFAULT = 'https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&logo=githubactions&logoColor=white';
+const renderedImgs = elements.flatMap((e) => [...(e.rendered || '').matchAll(/<img [^>]*?src="(https:\/\/img\.shields\.io\/[^"]+)"/g)].map((m) => m[1].replace(/&amp;/g, '&')));
+const wanted = [...new Set([...elements.flatMap((e) => [e.preview, ...(e.themes || []).map((t) => t.url)]), ...renderedImgs, MAKER_DEFAULT, `${C.RAW}/assets/headers/header-blueprint-night.svg`].filter(Boolean))];
+const sizes = {};
+const missing = [];
+for (const url of wanted) {
+  if (url.startsWith(`${C.RAW}/`)) sizes[url] = svgSize(read(url.slice(C.RAW.length + 1)));
+  else if (sizeCache[url]) sizes[url] = sizeCache[url];
+  else missing.push(url);
+}
+if (missing.length && !OFFLINE) {
+  await Promise.all(missing.map(async (url) => {
+    try {
+      const res = await fetch(url, { headers: { 'user-agent': 'profile-elements-build' }, signal: AbortSignal.timeout(30000) });
+      const d = svgSize(await res.text());
+      if (d) sizes[url] = d;
+    } catch { /* leave unsized; the check script reports broken URLs */ }
+  }));
+}
+const remoteSizes = Object.fromEntries(Object.entries(sizes).filter(([u, d]) => d && !u.startsWith(`${C.RAW}/`)).sort());
+write(SIZES_FILE, JSON.stringify(remoteSizes, null, 1));
+
+const { renderSite } = await import('./site.mjs');
+write('site/index.html', renderSite({ template: read('site/template.html'), raw: C.RAW, elements, categories, sizes }));
 
 /* ---------- README index ---------- */
 

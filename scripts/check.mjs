@@ -52,7 +52,11 @@ function walk(dir) {
       for (const m of text.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)) note(m[1], where);
       // relative images in markdown must exist
       for (const m of text.matchAll(/(?:<img[^>]*?\ssrc=|!\[[^\]]*\]\()"?((?!https?:|data:|#)[^")\s]+\.(?:svg|png|jpe?g|gif))/g)) {
-        const target = join(dirname(full), m[1]);
+        // site/ is deployed with assets/ beside it, and scripts/social-preview.html is served the same way
+        // Absolute paths on the Pages site (/GitHub-Profile-Elements/...) map to site/ and assets/ too.
+        const rel = m[1].replace(/^\/GitHub-Profile-Elements\//, '');
+        const deployed = /^(site|scripts)$/.test(relative(ROOT, dirname(full)).replace(/\\/g, '/'));
+        const target = deployed ? join(ROOT, rel.startsWith('assets/') ? '' : 'site', rel) : join(dirname(full), rel);
         if (!existsSync(target)) local.push(`${where}: missing relative image ${m[1]}`);
       }
     }

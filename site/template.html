@@ -4,28 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GitHub Profile Elements: badges, cards and banners for your profile README</title>
-<meta name="description" content="Badges, stats cards, header banners, dividers, animated SVGs and README templates for your GitHub profile, each with a live preview and a snippet to copy.">
+<meta name="description" content="<!--COUNT--> elements for your GitHub profile README: badges, stats cards, header banners, dividers, animated SVGs and templates, each with a live preview and a snippet to copy.">
+<link rel="canonical" href="https://tmhsdigital.github.io/GitHub-Profile-Elements/">
+<meta name="theme-color" content="#E9EDF2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GitHub Profile Elements">
 <meta property="og:title" content="GitHub Profile Elements">
 <meta property="og:description" content="Badges, cards, banners and templates for your GitHub profile README, with live previews and copy-paste snippets.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/repo-header.svg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23172033'/%3E%3Crect x='7' y='9' width='18' height='5' rx='2' fill='%232F5BEA'/%3E%3Crect x='7' y='18' width='11' height='5' rx='2' fill='%23F0A43A'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta property="og:url" content="https://tmhsdigital.github.io/GitHub-Profile-Elements/">
+<meta property="og:image" content="https://tmhsdigital.github.io/GitHub-Profile-Elements/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="GitHub Profile Elements: a header banner, badges and a divider from the library on a grid background.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<script>try{var s=localStorage.getItem('gpe-stage');if(s==='dark')document.documentElement.dataset.stage='dark'}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#catalog">Skip to the catalog</a>
 
 <header class="masthead">
   <div class="masthead-inner">
-    <div class="brand">
+    <a class="brand" href="./" aria-label="GitHub Profile Elements, home">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><rect x="7" y="9" width="18" height="5" rx="2" fill="#2F5BEA"/><rect x="7" y="18" width="11" height="5" rx="2" fill="#F0A43A"/></svg>
       <span>GitHub Profile Elements</span>
-    </div>
-    <nav class="masthead-links" aria-label="Project">
-      <a href="#catalog">Catalog</a>
+    </a>
+    <nav class="masthead-links" aria-label="Site">
+      <a href="#catalog" class="wide-only">Catalog</a>
+      <a href="#badge-maker" class="wide-only">Badge maker</a>
       <a href="https://github.com/TMHSDigital/GitHub-Profile-Elements">Source on GitHub</a>
     </nav>
   </div>
@@ -35,36 +45,40 @@
   <section class="builder" id="builder" aria-labelledby="builder-title">
     <div class="builder-copy">
       <h1 id="builder-title">Parts for the README on your GitHub profile.</h1>
-      <p class="lede">Badges, stats cards, banners, dividers, animations and whole layouts. Each one has a live preview and a snippet to paste. Start with a header that has your name on it.</p>
+      <p class="lede"><!--COUNT--> elements: badges, stats cards, banners, dividers, animations and whole layouts, each with a live preview and a snippet to paste. Start with a header that has your name on it.</p>
 
-      <form class="builder-form" id="builder-form" autocomplete="off">
+      <form class="builder-form" id="builder-form" autocomplete="off" aria-label="Customize an SVG">
         <label class="field field-design">
           <span>Design</span>
-          <select id="f-design"></select>
+          <select id="f-design"><!--DESIGNS--></select>
         </label>
-        <div class="field-row" id="theme-row" role="radiogroup" aria-label="Color theme"></div>
-        <div id="fields"></div>
+        <div class="field-row" id="theme-row" role="group" aria-label="Color theme"><span class="field-label" aria-hidden="true">Theme</span><button type="button" class="chip" aria-pressed="true"><span class="swatch" style="--a:#0F1A2B;--b:#5B8CFF" aria-hidden="true"></span>night</button><button type="button" class="chip" aria-pressed="false"><span class="swatch" style="--a:#F6F8FB;--b:#2F5BEA" aria-hidden="true"></span>paper</button><button type="button" class="chip" aria-pressed="false"><span class="swatch" style="--a:#1E1512;--b:#FF8A4C" aria-hidden="true"></span>ember</button></div>
+        <div id="fields">
+          <label class="field"><span>Name</span><input type="text" spellcheck="false" value="Your Name" data-key="name" data-type="text"></label>
+          <label class="field"><span>GitHub handle</span><input type="text" spellcheck="false" value="your-handle" data-key="handle" data-type="text"></label>
+          <label class="field"><span>One line about you</span><input type="text" spellcheck="false" value="I build small tools that make other people faster." data-key="tagline" data-type="text"></label>
+        </div>
       </form>
     </div>
 
     <div class="builder-stage">
-      <div class="stage stage-lg" id="builder-stage" data-stage>
-        <div class="builder-preview" id="builder-preview" aria-live="polite"></div>
+      <div class="stage stage-lg" id="builder-stage">
+        <div class="builder-preview is-header" id="builder-preview"><!--BUILDER-IMG--></div>
       </div>
       <div class="builder-actions">
         <button type="button" class="btn btn-primary" id="b-download">Download SVG</button>
         <button type="button" class="btn" id="b-copy">Copy Markdown</button>
-        <p class="hint" id="b-hint">Save the file in your profile repository as <code id="b-path">assets/header-blueprint.svg</code>, then paste the Markdown.</p>
+        <p class="hint">Save the file in your profile repository as <code id="b-path">assets/header-blueprint.svg</code>, then paste the Markdown.</p>
       </div>
     </div>
   </section>
 
   <div class="bench" id="bench">
     <div class="bench-inner">
-      <div class="seg" role="radiogroup" aria-label="Preview background">
+      <div class="seg" role="group" aria-labelledby="stage-label">
         <span class="seg-label" id="stage-label">Preview on</span>
-        <button type="button" role="radio" aria-checked="true" data-stage-set="light">GitHub light</button>
-        <button type="button" role="radio" aria-checked="false" data-stage-set="dark">GitHub dark</button>
+        <button type="button" aria-pressed="true" data-stage-set="light">GitHub light</button>
+        <button type="button" aria-pressed="false" data-stage-set="dark">GitHub dark</button>
       </div>
       <label class="bench-style">
         <span>Badge style</span>
@@ -77,25 +91,30 @@
         </select>
       </label>
       <label class="bench-search">
-        <span class="visually-hidden">Filter elements</span>
-        <input type="search" id="filter" placeholder="Filter: rust, docker, streak…" spellcheck="false">
+        <span class="visually-hidden">Filter elements by name</span>
+        <input type="search" id="filter" placeholder="Filter: rust, docker, streak…" spellcheck="false" aria-describedby="filter-status">
       </label>
+      <p class="visually-hidden" id="filter-status" role="status" aria-live="polite"></p>
     </div>
   </div>
 
-  <div class="catalog" id="catalog">
+  <div class="catalog" id="catalog" tabindex="-1">
     <nav class="index" aria-label="Categories">
-      <ol id="index-list"></ol>
+      <ol id="index-list"><!--INDEX--><li><a href="#badge-maker"><span>Badge maker</span></a></li></ol>
     </nav>
-    <div class="shelves" id="shelves"></div>
+    <div class="shelves" id="shelves">
+<!--SHELVES-->
+<!--BADGE-MAKER-->
+    </div>
   </div>
 </main>
 
 <footer class="foot">
-  <p>Made by <a href="https://github.com/TMHSDigital">TMHSDigital</a>. MIT licensed. Brand logos come from <a href="https://simpleicons.org">Simple Icons</a> through <a href="https://shields.io">shields.io</a>; stats cards are served by the open-source projects linked on each card.</p>
+  <p>Made by <a href="https://github.com/TMHSDigital">TMHSDigital</a>. MIT licensed. Brand logos come from <a href="https://simpleicons.org">Simple Icons</a> through <a href="https://shields.io">shields.io</a>; stats cards are served by the open-source projects linked on each card. The whole catalog is also available as <a href="data.json">data.json</a>.</p>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<!--BUILDER-DATA-->
 <script type="module" src="app.js"></script>
 </body>
 </html>
