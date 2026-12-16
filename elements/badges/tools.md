@@ -7,12 +7,10 @@ Editors, databases, clouds, build tools and hardware.
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#tools)
 
 <details>
-<summary>All 107 at a glance</summary>
+<summary>All 103 at a glance</summary>
 <br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -40,7 +38,6 @@ Editors, databases, clouds, build tools and hardware.
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=black)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
@@ -55,7 +52,6 @@ Editors, databases, clouds, build tools and hardware.
 ![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?style=for-the-badge&logo=homebrew&logoColor=black)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Zed](https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=zedindustries&logoColor=white)
@@ -122,7 +118,7 @@ Editors, databases, clouds, build tools and hardware.
 
 ## Contents
 
-[Git](#git) · [GitHub](#github) · [GitLab](#gitlab) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [npm](#npm) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Hugging Face](#hugging-face) · [Ollama](#ollama) · [Claude](#claude) · [Zed](#zed) · [tmux](#tmux) · [Zsh](#zsh) · [Podman](#podman) · [Helm](#helm) · [Argo](#argo) · [Jenkins](#jenkins) · [Sentry](#sentry) · [Proxmox](#proxmox) · [Home Assistant](#home-assistant) · [DuckDB](#duckdb) · [ClickHouse](#clickhouse) · [Kafka](#kafka) · [RabbitMQ](#rabbitmq) · [Elasticsearch](#elasticsearch) · [DigitalOcean](#digitalocean) · [Hetzner](#hetzner) · [Fly.io](#flyio) · [Kali Linux](#kali-linux) · [Wireshark](#wireshark) · [Burp Suite](#burp-suite) · [Aseprite](#aseprite) · [GitHub Copilot](#github-copilot) · [Cursor](#cursor) · [Android](#android) · [Xcode](#xcode) · [Android Studio](#android-studio) · [Fastlane](#fastlane) · [Gradle](#gradle) · [CMake](#cmake) · [Bazel](#bazel) · [PlatformIO](#platformio) · [ESP32](#esp32) · [STM32](#stm32) · [KiCad](#kicad) · [FreeCAD](#freecad) · [Fedora](#fedora) · [NixOS](#nixos) · [Vim](#vim) · [GNU Emacs](#gnu-emacs) · [Pulumi](#pulumi) · [OpenTofu](#opentofu) · [Vault](#vault) · [OpenTelemetry](#opentelemetry) · [Datadog](#datadog) · [PagerDuty](#pagerduty) · [Istio](#istio) · [K3s](#k3s) · [Flux](#flux) · [Trivy](#trivy) · [Dependabot](#dependabot) · [Renovate](#renovate) · [Cloudflare Workers](#cloudflare-workers) · [Apache Airflow](#apache-airflow) · [Snowflake](#snowflake) · [Jira](#jira) · [Mermaid](#mermaid) · [Zotero](#zotero) · [Overleaf](#overleaf)
+[Git](#git) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Ollama](#ollama) · [Claude](#claude) · [Zed](#zed) · [tmux](#tmux) · [Zsh](#zsh) · [Podman](#podman) · [Helm](#helm) · [Argo](#argo) · [Jenkins](#jenkins) · [Sentry](#sentry) · [Proxmox](#proxmox) · [Home Assistant](#home-assistant) · [DuckDB](#duckdb) · [ClickHouse](#clickhouse) · [Kafka](#kafka) · [RabbitMQ](#rabbitmq) · [Elasticsearch](#elasticsearch) · [DigitalOcean](#digitalocean) · [Hetzner](#hetzner) · [Fly.io](#flyio) · [Kali Linux](#kali-linux) · [Wireshark](#wireshark) · [Burp Suite](#burp-suite) · [Aseprite](#aseprite) · [GitHub Copilot](#github-copilot) · [Cursor](#cursor) · [Android](#android) · [Xcode](#xcode) · [Android Studio](#android-studio) · [Fastlane](#fastlane) · [Gradle](#gradle) · [CMake](#cmake) · [Bazel](#bazel) · [PlatformIO](#platformio) · [ESP32](#esp32) · [STM32](#stm32) · [KiCad](#kicad) · [FreeCAD](#freecad) · [Fedora](#fedora) · [NixOS](#nixos) · [Vim](#vim) · [GNU Emacs](#gnu-emacs) · [Pulumi](#pulumi) · [OpenTofu](#opentofu) · [Vault](#vault) · [OpenTelemetry](#opentelemetry) · [Datadog](#datadog) · [PagerDuty](#pagerduty) · [Istio](#istio) · [K3s](#k3s) · [Flux](#flux) · [Trivy](#trivy) · [Dependabot](#dependabot) · [Renovate](#renovate) · [Cloudflare Workers](#cloudflare-workers) · [Apache Airflow](#apache-airflow) · [Snowflake](#snowflake) · [Jira](#jira) · [Mermaid](#mermaid) · [Zotero](#zotero) · [Overleaf](#overleaf)
 
 ## Git
 
@@ -130,22 +126,6 @@ Editors, databases, clouds, build tools and hardware.
 
 ```md
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-```
-
-## GitHub
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-```md
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-```
-
-## GitLab
-
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-
-```md
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ```
 
 ## GitHub Actions
@@ -364,14 +344,6 @@ Editors, databases, clouds, build tools and hardware.
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
 ```
 
-## npm
-
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-
-```md
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-```
-
 ## pnpm
 
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=black)
@@ -482,14 +454,6 @@ Editors, databases, clouds, build tools and hardware.
 
 ```md
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-```
-
-## Hugging Face
-
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-```md
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ```
 
 ## Ollama

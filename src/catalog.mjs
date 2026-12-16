@@ -129,8 +129,6 @@ export const frameworks = [
 
 export const tools = [
   ['Git', 'F05032', 'git'],
-  ['GitHub', '181717', 'github'],
-  ['GitLab', 'FC6D26', 'gitlab'],
   ['GitHub Actions', '2088FF', 'githubactions'],
   ['Docker', '2496ED', 'docker'],
   ['Kubernetes', '326CE5', 'kubernetes'],
@@ -158,7 +156,6 @@ export const tools = [
   ['Google Cloud', '4285F4', 'googlecloud'],
   ['Vite', '646CFF', 'vite'],
   ['Webpack', '8DD6F9', 'webpack'],
-  ['npm', 'CB3837', 'npm'],
   ['pnpm', 'F69220', 'pnpm'],
   ['ESLint', '4B32C3', 'eslint'],
   ['Prettier', 'F7B93E', 'prettier'],
@@ -173,7 +170,6 @@ export const tools = [
   ['Homebrew', 'FBB040', 'homebrew'],
   ['Obsidian', '7C3AED', 'obsidian'],
   ['Notion', '000000', 'notion'],
-  ['Hugging Face', 'FFD21E', 'huggingface'],
   ['Ollama', '000000', 'ollama'],
   ['Claude', 'D97757', 'claude'],
   ['Zed', '084CCF', 'zedindustries'],
