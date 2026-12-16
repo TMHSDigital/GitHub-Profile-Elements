@@ -1,5 +1,5 @@
 #### Work with me
-| | |
+| Service | What you get |
 |---|---|
 | **Code review** | A second pair of eyes on a pull request or a whole codebase, written up within a week. |
 | **CI and build speed** | Find out why your pipeline takes 30 minutes and make it take 5. |

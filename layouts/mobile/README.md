@@ -9,7 +9,7 @@
 I build mobile apps that work on a slow train with one bar of signal. Native when it matters, shared code when it doesn't.
 
 #### In the stores
-| | |
+| App | What it does |
 |---|---|
 | [**Tidewatch**](https://example.com/tidewatch) | Tide times for 4,000 harbours, offline first. 4.8 stars on both stores. |
 | [**Quiet Hours**](https://example.com/quiet-hours) | Silences your phone by calendar, not by schedule. Open source: [Am-I-Hacked](https://github.com/TMHSDigital/Am-I-Hacked). |

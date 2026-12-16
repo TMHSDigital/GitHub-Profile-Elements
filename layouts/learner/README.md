@@ -11,7 +11,7 @@ Second-year computer science student. I learn by building small things and writi
 ### Learning right now
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-progress-paper.svg" width="520" alt="Learning: Rust, use it daily; Kubernetes, getting comfortable; Japanese, just started">
 
-| | |
+| What | Right now |
 |---|---|
 | **Course** | Operating systems |
 | **Side project** | A chess engine in Rust |

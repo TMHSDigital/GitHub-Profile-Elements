@@ -8,7 +8,7 @@ Building blocks for a profile README. Each preview below is the template rendere
 
 ## Contents
 
-[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq) · [Upstream contributions](#upstream-contributions) · [Publications](#publications) · [What I use](#what-i-use) · [Certifications](#certifications) · [Support my work](#support-my-work) · [Bookshelf](#bookshelf)
+[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq) · [Upstream contributions](#upstream-contributions) · [Publications](#publications) · [What I use](#what-i-use) · [Certifications](#certifications) · [Support my work](#support-my-work) · [Bookshelf](#bookshelf) · [Away notice](#away-notice) · [Office hours](#office-hours) · [Good first issues](#good-first-issues) · [Hackathons and awards](#hackathons-and-awards) · [Languages I speak](#languages-i-speak)
 
 ## Intro
 
@@ -84,7 +84,7 @@ Badges grouped by what you use them for.
 
 What you are building, learning and reading right now.
 
-| | |
+| What | Right now |
 |---|---|
 | **Building** | A CLI that explains failing CI runs |
 | **Learning** | Rust, one exercise a day |
@@ -97,7 +97,7 @@ What you are building, learning and reading right now.
 <summary>Source</summary>
 
 ```md
-| | |
+| What | Right now |
 |---|---|
 | **Building** | A CLI that explains failing CI runs |
 | **Learning** | Rust, one exercise a day |
@@ -443,7 +443,7 @@ Text on the left and status images on the right, using a table.
 What people can hire you for, with a call-to-action badge.
 
 #### Work with me
-| | |
+| Service | What you get |
 |---|---|
 | **Code review** | A second pair of eyes on a pull request or a whole codebase, written up within a week. |
 | **CI and build speed** | Find out why your pipeline takes 30 minutes and make it take 5. |
@@ -456,7 +456,7 @@ What people can hire you for, with a call-to-action badge.
 
 ```md
 #### Work with me
-| | |
+| Service | What you get |
 |---|---|
 | **Code review** | A second pair of eyes on a pull request or a whole codebase, written up within a week. |
 | **CI and build speed** | Find out why your pipeline takes 30 minutes and make it take 5. |
@@ -607,7 +607,7 @@ Papers with DOI, PDF and code badges, and a BibTeX entry behind a toggle.
 Editor, terminal, machine and keyboard in a two-column table, linked to your dotfiles.
 
 #### What I use
-| | |
+| Tool | What I use |
 |---|---|
 | **Editor** | Neovim with a config small enough to read in one sitting ([dotfiles](https://github.com/TMHSDigital/dotfiles)) |
 | **Terminal** | WezTerm, tmux, zsh |
@@ -620,7 +620,7 @@ Editor, terminal, machine and keyboard in a two-column table, linked to your dot
 
 ```md
 #### What I use
-| | |
+| Tool | What I use |
 |---|---|
 | **Editor** | Neovim with a config small enough to read in one sitting ([dotfiles](https://github.com/YOUR_HANDLE/dotfiles)) |
 | **Terminal** | WezTerm, tmux, zsh |
@@ -720,6 +720,139 @@ What you are reading now and lately, one line of opinion on each.
 - *The Mythical Man-Month*, Fred Brooks. Still right about adding people to a late project.
 
 <sub>Notes on everything I read go in [YOUR_HANDLE/notes](https://github.com/YOUR_HANDLE/notes).</sub>
+```
+
+</details>
+
+## Away notice
+
+A GitHub alert box saying when you are back and where to go meanwhile. It renders as a colored callout on github.com.
+
+> [!IMPORTANT]
+> **Away until 3 March.** Issues and pull requests will wait for me. For anything urgent on [Am-I-Hacked](https://github.com/TMHSDigital/Am-I-Hacked), ask in its [discussions](https://github.com/TMHSDigital/Am-I-Hacked/discussions), where the other maintainers can answer.
+
+<details>
+<summary>Source</summary>
+
+```md
+> [!IMPORTANT]
+> **Away until 3 March.** Issues and pull requests will wait for me. For anything urgent on [REPO_ONE](https://github.com/YOUR_HANDLE/REPO_ONE), ask in its [discussions](https://github.com/YOUR_HANDLE/REPO_ONE/discussions), where the other maintainers can answer.
+```
+
+</details>
+
+## Office hours
+
+A weekly slot for free help, with a booking badge and a fallback for other time zones.
+
+#### Office hours
+Thursdays, 16:00 to 18:00 UTC. Bring a bug, a design question or your first pull request and we will look at it together.
+
+<a href="https://cal.com/TMHSDigital"><img src="https://img.shields.io/badge/Book%20a%20slot-292929?style=for-the-badge&logo=caldotcom&logoColor=white" alt="Book a slot"></a>
+<a href="https://github.com/TMHSDigital/Am-I-Hacked/discussions"><img src="https://img.shields.io/badge/Ask%20in%20discussions-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ask in discussions"></a>
+
+<sub>Twenty minutes each, three a week, free. If none of the times suit your time zone, start a discussion and I will answer there.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Office hours
+Thursdays, 16:00 to 18:00 UTC. Bring a bug, a design question or your first pull request and we will look at it together.
+
+<a href="https://cal.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Book%20a%20slot-292929?style=for-the-badge&logo=caldotcom&logoColor=white" alt="Book a slot"></a>
+<a href="https://github.com/YOUR_HANDLE/REPO_ONE/discussions"><img src="https://img.shields.io/badge/Ask%20in%20discussions-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ask in discussions"></a>
+
+<sub>Twenty minutes each, three a week, free. If none of the times suit your time zone, start a discussion and I will answer there.</sub>
+```
+
+</details>
+
+## Good first issues
+
+A live count of good first issues across your repositories, then one row per project with where to start.
+
+#### Good first issues
+Small, well-described and waiting for someone new. The count is live across all my repositories:
+
+[![Good first issues open](https://img.shields.io/github/issues-search?query=user%3ATMHSDigital%20label%3A%22good%20first%20issue%22%20is%3Aopen&style=for-the-badge&label=good%20first%20issues%20open&color=7057FF&logo=github)](https://github.com/issues?q=user%3ATMHSDigital+label%3A%22good+first+issue%22+is%3Aopen)
+
+| Project | Open for newcomers | Where to start |
+|---|---|---|
+| [Am-I-Hacked](https://github.com/TMHSDigital/Am-I-Hacked) | ![Good first issues in Am-I-Hacked](https://img.shields.io/github/issues/TMHSDigital/Am-I-Hacked/good%20first%20issue?style=flat-square&label=good%20first%20issues&color=7057FF) | [CONTRIBUTING.md](https://github.com/TMHSDigital/Am-I-Hacked/blob/main/CONTRIBUTING.md) |
+| [subenum](https://github.com/TMHSDigital/subenum) | ![Good first issues in subenum](https://img.shields.io/github/issues/TMHSDigital/subenum/good%20first%20issue?style=flat-square&label=good%20first%20issues&color=7057FF) | [CONTRIBUTING.md](https://github.com/TMHSDigital/subenum/blob/main/CONTRIBUTING.md) |
+
+<sub>Comment on an issue before you start, so two people do not fix the same thing.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Good first issues
+Small, well-described and waiting for someone new. The count is live across all my repositories:
+
+[![Good first issues open](https://img.shields.io/github/issues-search?query=user%3AYOUR_HANDLE%20label%3A%22good%20first%20issue%22%20is%3Aopen&style=for-the-badge&label=good%20first%20issues%20open&color=7057FF&logo=github)](https://github.com/issues?q=user%3AYOUR_HANDLE+label%3A%22good+first+issue%22+is%3Aopen)
+
+| Project | Open for newcomers | Where to start |
+|---|---|---|
+| [REPO_ONE](https://github.com/YOUR_HANDLE/REPO_ONE) | ![Good first issues in REPO_ONE](https://img.shields.io/github/issues/YOUR_HANDLE/REPO_ONE/good%20first%20issue?style=flat-square&label=good%20first%20issues&color=7057FF) | [CONTRIBUTING.md](https://github.com/YOUR_HANDLE/REPO_ONE/blob/main/CONTRIBUTING.md) |
+| [REPO_TWO](https://github.com/YOUR_HANDLE/REPO_TWO) | ![Good first issues in REPO_TWO](https://img.shields.io/github/issues/YOUR_HANDLE/REPO_TWO/good%20first%20issue?style=flat-square&label=good%20first%20issues&color=7057FF) | [CONTRIBUTING.md](https://github.com/YOUR_HANDLE/REPO_TWO/blob/main/CONTRIBUTING.md) |
+
+<sub>Comment on an issue before you start, so two people do not fix the same thing.</sub>
+```
+
+</details>
+
+## Hackathons and awards
+
+Year, event, result and project, with the placing as a small badge.
+
+#### Hackathons and awards
+| Year | Event | Result | Project |
+|---|---|---|---|
+| 2026 | City open-data hackathon | ![1st place](https://img.shields.io/badge/1st%20place-F2C14E?style=flat-square) tooling track | [Am-I-Hacked](https://github.com/TMHSDigital/Am-I-Hacked) |
+| 2025 | 48-hour game jam | ![People's choice](https://img.shields.io/badge/people's%20choice-8250DF?style=flat-square) out of 212 entries | [subenum](https://github.com/TMHSDigital/subenum) |
+| 2024 | University hack weekend | ![Finalist](https://img.shields.io/badge/finalist-6E7781?style=flat-square) | Write-up on [my blog](https://example.com) |
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Hackathons and awards
+| Year | Event | Result | Project |
+|---|---|---|---|
+| 2026 | City open-data hackathon | ![1st place](https://img.shields.io/badge/1st%20place-F2C14E?style=flat-square) tooling track | [REPO_ONE](https://github.com/YOUR_HANDLE/REPO_ONE) |
+| 2025 | 48-hour game jam | ![People's choice](https://img.shields.io/badge/people's%20choice-8250DF?style=flat-square) out of 212 entries | [REPO_TWO](https://github.com/YOUR_HANDLE/REPO_TWO) |
+| 2024 | University hack weekend | ![Finalist](https://img.shields.io/badge/finalist-6E7781?style=flat-square) | Write-up on [my blog](https://example.com) |
+```
+
+</details>
+
+## Languages I speak
+
+The human languages you read and write, with CEFR levels and what you are happy to do in each.
+
+#### Languages I speak
+| Language | Level | Happy to |
+|---|---|---|
+| English | Native | write and review anything |
+| Spanish | B2 | review docs, answer issues |
+| Japanese | A2, learning | read along, reply slowly |
+
+<sub>Levels use the CEFR scale, A1 to C2. Open issues in any of these and I will answer in the same language.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Languages I speak
+| Language | Level | Happy to |
+|---|---|---|
+| English | Native | write and review anything |
+| Spanish | B2 | review docs, answer issues |
+| Japanese | A2, learning | read along, reply slowly |
+
+<sub>Levels use the CEFR scale, A1 to C2. Open issues in any of these and I will answer in the same language.</sub>
 ```
 
 </details>

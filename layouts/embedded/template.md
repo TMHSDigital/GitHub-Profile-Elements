@@ -3,7 +3,7 @@
 Embedded developer. I write firmware for boards with less memory than this README, and I design some of the boards too.
 
 #### On the bench
-| | |
+| Project | What it does |
 |---|---|
 | [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) | A soil-moisture sensor that runs two years on one battery. ESP32, KiCad files included. |
 | [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) | A tiny RTOS-free scheduler for STM32 in 600 lines of C. |

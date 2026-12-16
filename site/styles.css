@@ -171,6 +171,16 @@ html[data-stage="dark"] .stage-lg { border-color: var(--gh-dark-border); }
 .markdown-body img { max-width: 100%; vertical-align: middle; border-style: none; }
 .markdown-body a { color: #0969DA; }
 html[data-stage="dark"] .markdown-body a { color: #4493F8; }
+/* GitHub alerts ("> [!NOTE]" and friends), with GitHub's own colors for each stage. */
+.markdown-body .markdown-alert { padding: 8px 16px; margin: 0 0 16px; border-left: 0.25em solid var(--alert); color: inherit; }
+.markdown-body .markdown-alert > :last-child { margin-bottom: 0; }
+.markdown-body .markdown-alert-title { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; font-weight: 500; line-height: 1; color: var(--alert); }
+.markdown-body .markdown-alert-title .octicon { display: inline-block; fill: currentColor; margin: 0; flex: none; }
+.markdown-alert-note { --alert: #0969DA; } .markdown-alert-tip { --alert: #1A7F37; } .markdown-alert-important { --alert: #8250DF; }
+.markdown-alert-warning { --alert: #9A6700; } .markdown-alert-caution { --alert: #D1242F; }
+html[data-stage="dark"] .markdown-alert-note { --alert: #4493F8; } html[data-stage="dark"] .markdown-alert-tip { --alert: #3FB950; }
+html[data-stage="dark"] .markdown-alert-important { --alert: #AB7DF8; } html[data-stage="dark"] .markdown-alert-warning { --alert: #D29922; }
+html[data-stage="dark"] .markdown-alert-caution { --alert: #F85149; }
 .markdown-body ul { padding-left: 2em; }
 .markdown-body table { border-collapse: collapse; display: block; width: max-content; max-width: 100%; overflow: auto; }
 .markdown-body td, .markdown-body th { padding: 6px 13px; border: 1px solid #D1D9E0; }

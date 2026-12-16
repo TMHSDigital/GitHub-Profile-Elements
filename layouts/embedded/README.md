@@ -9,7 +9,7 @@
 Embedded developer. I write firmware for boards with less memory than this README, and I design some of the boards too.
 
 #### On the bench
-| | |
+| Project | What it does |
 |---|---|
 | [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked) | A soil-moisture sensor that runs two years on one battery. ESP32, KiCad files included. |
 | [**subenum**](https://github.com/TMHSDigital/subenum) | A tiny RTOS-free scheduler for STM32 in 600 lines of C. |

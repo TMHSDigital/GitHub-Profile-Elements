@@ -14,7 +14,7 @@ Everything I test is in scope and authorized; ask me before you point my tools a
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 
 #### Write-ups
-| | |
+| Year | Finding |
 |---|---|
 | **2026** | Auth bypass in a self-hosted wiki, fixed in 3.2.1 ([advisory](https://example.com)) |
 | **2025** | SSRF through an image proxy ([write-up](https://example.com)) |

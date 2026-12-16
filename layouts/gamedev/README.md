@@ -11,7 +11,7 @@ I make small games and the tools I need to finish them. Most of it is Godot; som
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" width="560" alt="Build log: install dependencies, lint 214 files, run 128 tests, build profile README, passed">
 
 #### Games
-| | |
+| Game | What it is |
 |---|---|
 | [**Tidepool**](https://TMHSDigital.itch.io/tidepool) | A two-button fishing game. Made in 48 hours, polished for six months. |
 | [**Lantern Post**](https://TMHSDigital.itch.io/lantern-post) | Deliver letters across a city that rearranges itself at night. |

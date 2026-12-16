@@ -1,4 +1,4 @@
-| | |
+| What | Right now |
 |---|---|
 | **Building** | A CLI that explains failing CI runs |
 | **Learning** | Rust, one exercise a day |

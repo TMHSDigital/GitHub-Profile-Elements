@@ -533,6 +533,11 @@ export const sections = [
   { id: 'certifications', name: 'Certifications', blurb: 'Each certificate with its year and a link to the issuer’s verification page.' },
   { id: 'support', name: 'Support my work', blurb: 'Sponsor badges and what each amount pays for, with a way to help that costs nothing.' },
   { id: 'reading', name: 'Bookshelf', blurb: 'What you are reading now and lately, one line of opinion on each.' },
+  { id: 'away', name: 'Away notice', blurb: 'A GitHub alert box saying when you are back and where to go meanwhile. It renders as a colored callout on github.com.' },
+  { id: 'office-hours', name: 'Office hours', blurb: 'A weekly slot for free help, with a booking badge and a fallback for other time zones.' },
+  { id: 'good-first-issues', name: 'Good first issues', blurb: 'A live count of good first issues across your repositories, then one row per project with where to start.' },
+  { id: 'hackathons', name: 'Hackathons and awards', blurb: 'Year, event, result and project, with the placing as a small badge.' },
+  { id: 'spoken-languages', name: 'Languages I speak', blurb: 'The human languages you read and write, with CEFR levels and what you are happy to do in each.' },
 ];
 
 export const layouts = [

@@ -161,10 +161,13 @@ let rendered = 0;
 
 function renderGfm(md) {
   // mode "markdown" renders the way a README does; "gfm" would turn line breaks into <br> like a comment.
-  const key = createHash('sha1').update(`markdown\n${md}`).digest('hex');
+  // The API only turns "> [!NOTE]" blocks into alerts in gfm mode, though READMEs on github.com show
+  // them, so templates with an alert use gfm (they keep each line of the alert on its own anyway).
+  const mode = /^> \[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]/m.test(md) ? 'gfm' : 'markdown';
+  const key = createHash('sha1').update(`${mode}\n${md}`).digest('hex');
   if (!cache[key]) {
     if (OFFLINE) throw new Error('Template changed but --offline was given; run without it to render.');
-    const html = execFileSync('gh', ['api', 'markdown', '--input', '-'], { input: JSON.stringify({ text: md, mode: 'markdown' }), encoding: 'utf8' });
+    const html = execFileSync('gh', ['api', 'markdown', '--input', '-'], { input: JSON.stringify({ text: md, mode }), encoding: 'utf8' });
     cache[key] = uncamo(html);
     rendered++;
   }

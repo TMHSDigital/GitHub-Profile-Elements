@@ -1,5 +1,5 @@
 #### What I use
-| | |
+| Tool | What I use |
 |---|---|
 | **Editor** | Neovim with a config small enough to read in one sitting ([dotfiles](https://github.com/YOUR_HANDLE/dotfiles)) |
 | **Terminal** | WezTerm, tmux, zsh |

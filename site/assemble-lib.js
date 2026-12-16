@@ -19,11 +19,12 @@ export const DEFAULT_STATE = {
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-// The order every part starts in: the catalog's, with your badges after the intro and the footer last.
+// The order every part starts in: the catalog's, with an away notice first (it is news), your badges
+// after the intro and the footer last.
 export function defaultOrder(partIds) {
-  const ids = partIds.filter((id) => id !== 'footer' && id !== 'badges');
+  const ids = partIds.filter((id) => id !== 'footer' && id !== 'badges' && id !== 'away');
   const at = ids.indexOf('intro') + 1;
-  return [...ids.slice(0, at), 'badges', ...ids.slice(at), ...(partIds.includes('footer') ? ['footer'] : [])];
+  return [...(partIds.includes('away') ? ['away'] : []), ...ids.slice(0, at), 'badges', ...ids.slice(at), ...(partIds.includes('footer') ? ['footer'] : [])];
 }
 
 export function fillPlaceholders(md, s) {
