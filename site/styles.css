@@ -189,6 +189,9 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
    Layout previews are capped at 760px, so that estimate is close and anchors land where expected. */
 .tile-block .stage-doc { content-visibility: auto; contain-intrinsic-size: auto 320px; }
 .tile-layout .stage-doc { content-visibility: auto; contain-intrinsic-size: auto 760px; }
+/* Badge tiles are most of the rest. Their height is fixed by the layout (155px, 205px with a note). */
+.tile-badge { content-visibility: auto; contain-intrinsic-size: auto 155px; }
+.tile-badge:has(.note) { contain-intrinsic-size: auto 205px; }
 
 /* ---------- toast, footer ---------- */
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 14px; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s; border-left: 4px solid var(--amber); }
