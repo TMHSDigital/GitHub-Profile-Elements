@@ -202,6 +202,14 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
 /* Badge tiles are most of the rest. Their height is fixed by the layout (155px, 205px with a note). */
 .tile-badge { content-visibility: auto; contain-intrinsic-size: auto 155px; }
 .tile-noted { contain-intrinsic-size: auto 205px; }
+/* While the page streams in, tiles skip style and layout entirely (content-visibility: auto still lays
+   each one out once before it knows it is off screen). app.js releases tiles near the viewport first and
+   the rest in small idle-time batches, then marks the page ready. Without JavaScript nothing is hidden. */
+.js:not(.ready) .tile:not(.on) { content-visibility: hidden; contain-intrinsic-size: auto 380px; }
+.js:not(.ready) .tile-badge:not(.on) { contain-intrinsic-size: auto 155px; }
+.js:not(.ready) .tile-noted:not(.on) { contain-intrinsic-size: auto 205px; }
+.js:not(.ready) .tile-block:not(.on) { contain-intrinsic-size: auto 520px; }
+.js:not(.ready) .tile-layout:not(.on) { contain-intrinsic-size: auto 960px; }
 
 /* ---------- toast, footer ---------- */
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s; border-left: 4px solid var(--amber); }

@@ -129,9 +129,41 @@ function setStage(stage, persist = true) {
 for (const b of $$('[data-stage-set]')) b.addEventListener('click', () => setStage(b.dataset.stageSet));
 setStage(document.documentElement.dataset.stage || 'light', false);
 
-/* ---------- filter ---------- */
+/* ---------- progressive rendering ---------- */
+// styles.css keeps tiles out of layout until they are released (see the note there). Release the
+// ones near the viewport at once, the rest in batches when the browser is idle, and everything
+// immediately if someone reaches for find-in-page.
 
 const tiles = $$('.tile');
+const release = (t) => t.classList.add('on');
+const releaseAll = () => { tiles.forEach(release); document.documentElement.classList.add('ready'); };
+if ('IntersectionObserver' in window) {
+  const near = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { release(e.target); near.unobserve(e.target); }
+  }, { rootMargin: '1200px 0px' });
+  tiles.forEach((t) => near.observe(t));
+  const idle = window.requestIdleCallback || ((cb) => setTimeout(() => cb({ timeRemaining: () => 6 }), 40));
+  let next = 0;
+  const step = (deadline) => {
+    let n = 0;
+    while (next < tiles.length && n < 24 && deadline.timeRemaining() > 2) { release(tiles[next++]); n++; }
+    if (next < tiles.length) idle(step);
+    else { near.disconnect(); document.documentElement.classList.add('ready'); }
+  };
+  idle(step);
+  addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') releaseAll(); });
+  // A link to one tile needs every tile above it at its real size, or the target drifts as they render.
+  const linked = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (linked && linked.closest('.shelf')) {
+    releaseAll();
+    requestAnimationFrame(() => linked.scrollIntoView());
+  }
+} else {
+  releaseAll();
+}
+
+/* ---------- filter ---------- */
+
 const filterStatus = $('#filter-status');
 let filterTimer;
 $('#filter').addEventListener('input', (ev) => {
@@ -139,7 +171,7 @@ $('#filter').addEventListener('input', (ev) => {
   let shown = 0;
   for (const t of tiles) {
     t.hidden = !!q && !t.dataset.name.includes(q);
-    if (!t.hidden) shown++;
+    if (!t.hidden) { shown++; if (q) release(t); }
   }
   for (const s of $$('.shelf')) {
     const own = $$('.tile', s);
