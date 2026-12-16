@@ -116,19 +116,21 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 .catalog { max-width: 1320px; margin: 0 auto; padding: 36px 28px 80px; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 40px; }
 .index { position: sticky; top: calc(var(--bench-h) + 24px); align-self: start; }
 .index ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-.index a { display: flex; justify-content: space-between; gap: 10px; padding: 6px 10px; border-radius: 0; color: var(--ink); text-decoration: none; font-size: 0.9375rem; }
-.index a:hover { background: rgba(23, 32, 51, 0.06); }
-.index a[aria-current="location"] { background: var(--ink); color: #fff; }
-.index a[aria-current="location"] .count { color: #B9C3D3; }
+.index a { display: flex; justify-content: space-between; gap: 10px; padding: 5px 10px; color: var(--ink); text-decoration: none; font-size: 0.9375rem; border-left: 1px solid var(--rule); }
+.index a:hover { text-decoration: underline; }
+/* The current drawer is marked the way a reviewer would: a red line in the margin. */
+.index a[aria-current="location"] { border-left: 3px solid var(--red); padding-left: 8px; font-weight: 600; }
 .index .count { font-size: 0.8125rem; font-variant-numeric: tabular-nums; color: var(--muted); }
-.index-group { font-size: 0.8125rem; color: var(--muted); padding: 8px 10px 2px; }
+.index-group { font-size: 0.8125rem; color: var(--muted); padding: 8px 10px 2px; border-left: 1px solid var(--rule); }
 .index-sub a { padding-left: 20px; }
 
-.shelf { margin-bottom: 64px; }
+.shelf { margin-bottom: 56px; }
 .shelf.is-empty .grid { display: none; }
-.shelf-head { max-width: 72ch; margin-bottom: 20px; }
-.shelf-head h2 { font-size: 1.75rem; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 6px; }
-.shelf-head p { margin: 0; color: var(--muted); }
+/* A drawer label: a heavy rule, the name, how many are inside, and the one thing to know. */
+.shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; border-top: 2px solid var(--ink); padding-top: 8px; margin-bottom: 18px; }
+.shelf-head h2 { font-size: 1.375rem; letter-spacing: -0.01em; line-height: 1.2; margin: 0; }
+.shelf-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.shelf-head p { margin: 0 0 0 auto; flex: 0 1 52ch; color: var(--muted); font-size: 0.9375rem; }
 .empty { color: var(--muted); font-style: italic; }
 
 .grid { display: grid; gap: 14px; }
@@ -233,10 +235,11 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
   .sheet-view { border-right: 0; border-bottom: 1.5px solid var(--ink); padding: 16px; }
   .catalog { grid-template-columns: 1fr; }
   .index { position: static; }
-  .index ol { display: flex; flex-wrap: wrap; gap: 6px; }
+  .index ol { display: flex; flex-wrap: wrap; gap: 4px 2px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 6px 0; }
   .index-group { display: none; }
   .index-sub a { padding-left: 10px; }
-  .index a { border: 1px solid var(--rule); background: var(--surface); }
+  .index a { border-left: 0; }
+  .index a[aria-current="location"] { border-left: 0; padding-left: 10px; text-decoration: underline 2px var(--red); text-underline-offset: 4px; }
 }
 @media (max-width: 640px) {
   :root { --bench-h: 0px; }

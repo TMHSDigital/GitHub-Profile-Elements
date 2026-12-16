@@ -9,6 +9,8 @@ const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 
 const SHORT = { languages: 'Languages', frameworks: 'Frameworks', tools: 'Tools', socials: 'Socials', status: 'Status', cards: 'Stats cards', headers: 'Headers', dividers: 'Dividers', animated: 'Animated', sections: 'Sections', layouts: 'Layouts' };
 const BADGE_CATS = new Set(['languages', 'frameworks', 'tools', 'socials', 'status']);
+// What a drawer's count is counting.
+const UNIT = { languages: 'badges', frameworks: 'badges', tools: 'badges', socials: 'badges', status: 'badges', cards: 'cards', headers: 'designs', dividers: 'dividers', animated: 'animations', sections: 'sections', layouts: 'layouts' };
 
 // Inline markdown used in intros: `code` and [text](url).
 function inlineMd(text) {
@@ -110,7 +112,7 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
     const list = byCat[cat.key] || [];
     const kind = list[0]?.kind || 'misc';
     shelves += `<section class="shelf shelf-${kind}" id="${cat.key}" aria-labelledby="${cat.key}-h">
-<header class="shelf-head"><h2 id="${cat.key}-h">${esc(cat.title)}</h2><p>${inlineMd(cat.intro)}</p></header>
+<header class="shelf-head"><h2 id="${cat.key}-h">${esc(cat.title)}</h2><span class="shelf-count">${list.length} ${UNIT[cat.key] || 'parts'}</span><p>${inlineMd(cat.intro)}</p></header>
 <div class="grid">${list.map(tile).join('\n')}</div>
 <p class="empty" hidden>Nothing on this shelf matches the filter.</p></section>\n`;
   }
