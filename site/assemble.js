@@ -144,7 +144,9 @@ chosen.addEventListener('click', (ev) => {
   renderChosen();
   search();
   say(`Removed ${name}`);
-  ($('[data-remove]', chosen) || $('#badge-q')).focus();
+  // Keep focus where it was: on the badge that took the removed one's place, or the one before it.
+  const left = $$('[data-remove]', chosen);
+  (left[Math.min(i, left.length - 1)] || $('#badge-q')).focus();
   update();
 });
 

@@ -18,8 +18,8 @@ Site reliability engineer. I keep services up, make the pager quieter, and write
 #### Runbooks and tools
 | | |
 |---|---|
-| [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) ![last commit](https://img.shields.io/github/last-commit/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) | Turns an alert into a checklist the on-call can follow half asleep. |
-| [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) ![last commit](https://img.shields.io/github/last-commit/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) | Load-test scenarios that replay last Tuesday's traffic. |
+| [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) ![Last commit](https://img.shields.io/github/last-commit/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) | Turns an alert into a checklist the on-call can follow half asleep. |
+| [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) ![Last commit](https://img.shields.io/github/last-commit/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) | Load-test scenarios that replay last Tuesday's traffic. |
 
 <details>
 <summary>How I write a postmortem</summary>

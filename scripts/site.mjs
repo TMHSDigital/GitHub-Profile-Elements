@@ -61,15 +61,15 @@ export function renderSite({ template, raw, elements, categories, sizes }) {
     const badge = BADGE_CATS.has(cat.key);
     if (badge && !inBadges) index += '<li class="index-group" aria-hidden="true">Badges</li>';
     inBadges = badge;
-    index += `<li${badge ? ' class="index-sub"' : ''}><a href="#${cat.key}"><span>${badge ? `<span class="visually-hidden">Badges: </span>` : ''}${SHORT[cat.key] || esc(cat.title)}</span><span class="count">${n}</span></a></li>`;
+    index += `<li${badge ? ' class="index-sub"' : ''}><a href="#${cat.key}"><span>${badge ? `<span class="visually-hidden">Badges: </span>` : ''}${SHORT[cat.key] || esc(cat.title)}</span><span class="visually-hidden">, </span><span class="count">${n}</span></a></li>`;
   }
 
   /* ---------- tiles ---------- */
   const badgeTile = (e) => {
     const link = e.markdown.match(/\]\((https?:[^)]+|mailto:[^)]+)\)$/);
     const snippetSrc = e.markdown.match(/!\[[^\]]*\]\(([^)]+)\)/)[1];
-    return `<article class="tile tile-badge" id="${e.id}" data-name="${esc(e.name.toLowerCase())}" data-src="${esc(snippetSrc)}"${link ? ` data-link="${esc(link[1])}"` : ''}>
-<div class="stage"><img src="${esc(e.preview)}" alt="${esc(e.name)}"${dims(e.preview)} loading="lazy" decoding="async" data-shields></div>
+    return `<article class="tile tile-badge" id="${e.id}" data-name="${esc(e.name.toLowerCase())}" data-alt="${esc(e.name)}" data-src="${esc(snippetSrc)}"${link ? ` data-link="${esc(link[1])}"` : ''}>
+<div class="stage"><img src="${esc(e.preview)}" alt=""${dims(e.preview)} loading="lazy" decoding="async" data-shields></div>
 <div class="tile-foot"><h3>${esc(e.name)}</h3>${e.live ? '<span class="tag" title="Reads live data from GitHub">live</span>' : ''}<div class="actions"><button type="button" class="btn btn-sm" data-copy="md" aria-label="Copy Markdown for ${esc(e.name)}">Markdown</button><button type="button" class="btn btn-sm btn-quiet" data-copy="html" aria-label="Copy HTML for ${esc(e.name)}">HTML</button></div></div>
 ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
   };
@@ -81,12 +81,12 @@ ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
       : '';
     const actions = [
       `<button type="button" class="btn btn-sm" data-copy="snippet" aria-label="Copy snippet for ${esc(e.name)}">Copy snippet</button>`,
-      e.custom ? `<button type="button" class="btn btn-sm btn-quiet" data-customize="${e.id}">Put my text in it</button>` : '',
-      !e.custom && themes.length ? `<a class="btn btn-sm btn-quiet" href="${esc(local(themes[0].url))}" download="${e.id}.svg" data-download>Download</a>` : '',
+      e.custom ? `<button type="button" class="btn btn-sm btn-quiet" data-customize="${e.id}">Put my text in it<span class="visually-hidden">: ${esc(e.name)}</span></button>` : '',
+      !e.custom && themes.length ? `<a class="btn btn-sm btn-quiet" href="${esc(local(themes[0].url))}" download="${e.id}.svg" data-download>Download<span class="visually-hidden"> ${esc(e.name)}</span></a>` : '',
     ].join('');
     const service = e.service ? `<p class="blurb">Served by <a href="${esc(e.serviceUrl)}">${esc(e.service)}</a>. Public instance; you can deploy your own.</p>` : '';
     return `<article class="tile tile-image tile-${e.category}" id="${e.id}" data-name="${esc(`${e.name} ${e.service || ''} ${e.blurb || ''}`.toLowerCase())}" data-first="${esc(themes[0]?.url || '')}">
-<div class="stage"><img src="${esc(local(e.preview))}" alt="${esc(e.name)}"${dims(e.preview)} loading="lazy" decoding="async"${e.width ? ` style="--w:${e.width}px"` : ''}></div>
+<div class="stage"><img src="${esc(local(e.preview))}" alt=""${dims(e.preview)} loading="lazy" decoding="async"${e.width ? ` style="--w:${e.width}px"` : ''}></div>
 <div class="tile-body"><div class="tile-title"><h3>${esc(e.name)}</h3>${chips}</div>
 ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
 <pre class="snippet"><code>${esc(e.markdown)}</code></pre>
@@ -165,7 +165,7 @@ export function renderAssembler({ template, raw, elements, sizes }) {
 
   const partRow = (id) => {
     const p = id === 'badges' ? { name: 'Your badges', blurb: 'The badges you pick below, under one heading.' } : data.parts[id];
-    return `<li class="part" data-id="${id}"><label class="part-pick"><input type="checkbox"${on.has(id) ? ' checked' : ''}><span class="part-text"><span class="part-name">${esc(p.name)}</span><span class="part-blurb">${esc(p.blurb)}</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move ${esc(p.name)} up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move ${esc(p.name)} down">Down</button></span></li>`;
+    return `<li class="part" data-id="${id}"><label class="part-pick"><input type="checkbox"${on.has(id) ? ' checked' : ''} aria-labelledby="pn-${id}" aria-describedby="pb-${id}"><span class="part-text"><span class="part-name" id="pn-${id}">${esc(p.name)}</span><span class="part-blurb" id="pb-${id}">${esc(p.blurb)}</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move ${esc(p.name)} up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move ${esc(p.name)} down">Down</button></span></li>`;
   };
   const headerOpts = `<option value="">No header</option>${of('headers').map((e) => `<option value="${e.id}"${e.id === DEFAULT_STATE.header ? ' selected' : ''}>${esc(e.name)}</option>`).join('')}`;
   const dividerOpts = `<option value="">No divider</option>${of('dividers').map((e) => `<option value="${e.id}"${e.id === DEFAULT_STATE.divider ? ' selected' : ''}>${esc(e.name)}</option>`).join('')}`;

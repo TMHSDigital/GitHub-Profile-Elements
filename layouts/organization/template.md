@@ -5,8 +5,8 @@ We build open-source tools for people who maintain other open-source tools. Ever
 #### Projects
 | Project | What it is | Latest |
 |---|---|---|
-| [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) | The core library. | ![release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/YOUR_HANDLE/REPO_ONE?style=flat-square&label=%E2%98%85) |
-| [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) | Command-line front end. | ![release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/YOUR_HANDLE/REPO_TWO?style=flat-square&label=%E2%98%85) |
+| [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) | The core library. | ![Release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) ![Stars](https://img.shields.io/github/stars/YOUR_HANDLE/REPO_ONE?style=flat-square&label=%E2%98%85) |
+| [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) | Command-line front end. | ![Release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) ![Stars](https://img.shields.io/github/stars/YOUR_HANDLE/REPO_TWO?style=flat-square&label=%E2%98%85) |
 
 #### Get involved
 - **New here?** Issues labelled [good first issue](https://github.com/search?q=org%3AYOUR_HANDLE+label%3A%22good+first+issue%22+is%3Aopen&type=issues) come with a mentor.

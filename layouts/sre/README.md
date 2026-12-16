@@ -24,8 +24,8 @@ Site reliability engineer. I keep services up, make the pager quieter, and write
 #### Runbooks and tools
 | | |
 |---|---|
-| [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked) ![last commit](https://img.shields.io/github/last-commit/TMHSDigital/Am-I-Hacked?style=flat-square&label=) | Turns an alert into a checklist the on-call can follow half asleep. |
-| [**subenum**](https://github.com/TMHSDigital/subenum) ![last commit](https://img.shields.io/github/last-commit/TMHSDigital/subenum?style=flat-square&label=) | Load-test scenarios that replay last Tuesday's traffic. |
+| [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked) ![Last commit](https://img.shields.io/github/last-commit/TMHSDigital/Am-I-Hacked?style=flat-square&label=) | Turns an alert into a checklist the on-call can follow half asleep. |
+| [**subenum**](https://github.com/TMHSDigital/subenum) ![Last commit](https://img.shields.io/github/last-commit/TMHSDigital/subenum?style=flat-square&label=) | Load-test scenarios that replay last Tuesday's traffic. |
 
 <details>
 <summary>How I write a postmortem</summary>

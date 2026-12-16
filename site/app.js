@@ -54,9 +54,8 @@ function restyle(url) {
 }
 
 function badgeSnippets(tile) {
-  const img = $('img', tile);
   const src = restyle(tile.dataset.src);
-  const alt = img.alt;
+  const alt = tile.dataset.alt;
   const link = tile.dataset.link;
   return {
     md: link ? `[![${alt}](${src})](${link})` : `![${alt}](${src})`,

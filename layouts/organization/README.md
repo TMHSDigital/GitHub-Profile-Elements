@@ -11,8 +11,8 @@ We build open-source tools for people who maintain other open-source tools. Ever
 #### Projects
 | Project | What it is | Latest |
 |---|---|---|
-| [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked) | The core library. | ![release](https://img.shields.io/github/v/release/TMHSDigital/Am-I-Hacked?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/TMHSDigital/Am-I-Hacked?style=flat-square&label=%E2%98%85) |
-| [**subenum**](https://github.com/TMHSDigital/subenum) | Command-line front end. | ![release](https://img.shields.io/github/v/release/TMHSDigital/subenum?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/TMHSDigital/subenum?style=flat-square&label=%E2%98%85) |
+| [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked) | The core library. | ![Release](https://img.shields.io/github/v/release/TMHSDigital/Am-I-Hacked?style=flat-square&label=) ![Stars](https://img.shields.io/github/stars/TMHSDigital/Am-I-Hacked?style=flat-square&label=%E2%98%85) |
+| [**subenum**](https://github.com/TMHSDigital/subenum) | Command-line front end. | ![Release](https://img.shields.io/github/v/release/TMHSDigital/subenum?style=flat-square&label=) ![Stars](https://img.shields.io/github/stars/TMHSDigital/subenum?style=flat-square&label=%E2%98%85) |
 
 #### Get involved
 - **New here?** Issues labelled [good first issue](https://github.com/search?q=org%3ATMHSDigital+label%3A%22good+first+issue%22+is%3Aopen&type=issues) come with a mentor.
