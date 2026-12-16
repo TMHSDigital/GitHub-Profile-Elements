@@ -8,7 +8,7 @@ Thin 1200×40 rules in mid-tone colors that read on both light and dark GitHub t
 
 ## Contents
 
-[Circuit trace](#circuit-trace) · [Morse](#morse) · [Notch](#notch) · [Contribution row](#contribution-row) · [Ruler](#ruler) · [Helix](#helix) · [Braille](#braille) · [Running stitch](#running-stitch) · [Rail](#rail) · [Waveform](#waveform)
+[Circuit trace](#circuit-trace) · [Morse](#morse) · [Notch](#notch) · [Contribution row](#contribution-row) · [Ruler](#ruler) · [Helix](#helix) · [Braille](#braille) · [Running stitch](#running-stitch) · [Rail](#rail) · [Waveform](#waveform) · [Dinkus](#dinkus) · [Elevation profile](#elevation-profile) · [Ant trail](#ant-trail)
 
 ## Circuit trace
 
@@ -108,4 +108,34 @@ An audio waveform with a playhead that colors what it has played. Animated.
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-waveform.svg" width="100%" alt="">
+```
+
+## Dinkus
+
+Three spaced asterisks, the typesetter’s mark for a break inside a text.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-dinkus.svg" width="100%" alt="">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-dinkus.svg" width="100%" alt="">
+```
+
+## Elevation profile
+
+A route’s height line with distance ticks and the summit flagged.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-elevation.svg" width="100%" alt="">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-elevation.svg" width="100%" alt="">
+```
+
+## Ant trail
+
+Ants marching along the line, every fifth one carrying a crumb. Animated.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-ants.svg" width="100%" alt="">
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-ants.svg" width="100%" alt="">
 ```

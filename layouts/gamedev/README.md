@@ -1,10 +1,10 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Game developer.** Orbit header, a passing build log and a games table with itch.io links. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Game developer.** Save-file header, a passing build log and a games table with itch.io links. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
 
 ---
 
-<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-skyline-ember.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-saveslot-ember.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Save file: level 12, 9,412 h played, saved in Somewhere, Earth.">
 
 I make small games and the tools I need to finish them. Most of it is Godot; some of it ships.
 

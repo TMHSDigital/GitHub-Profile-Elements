@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster. Color #2F5BEA."><title>Your Name: I build small tools that make other people faster. Color #2F5BEA.</title>
+<defs><clipPath id="chip"><rect x="64" y="34" width="290" height="232" rx="6"/></clipPath></defs>
+<rect width="1200" height="300" rx="10" fill="#F6F8FB"/>
+<rect x="69" y="42" width="290" height="232" rx="6" fill="#000000" opacity="0.2"/>
+<g clip-path="url(#chip)"><rect x="64" y="34" width="290" height="232" fill="#FFFFFF"/><rect x="64" y="34" width="290" height="158" fill="#2F5BEA"/></g>
+<rect x="64.5" y="34.5" width="289" height="231" rx="6" fill="none" stroke="#000000" stroke-opacity="0.12"/>
+<text x="84" y="224" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#1B1F24">Your Name</text>
+<text x="84" y="250" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#57606A">#2F5BEA</text>
+<text x="334" y="250" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#57606A">your-handle</text>
+<text x="414" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#18212F">I build small tools that make other</text>
+<text x="414" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#18212F">people faster.</text>
+<text x="414" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5A6B82">Tints and shades</text>
+<rect x="414" y="200" width="126" height="40" rx="4" fill="#CBD6FA"/><text x="414" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#5A6B82">#CBD6FA</text>
+<rect x="556" y="200" width="126" height="40" rx="4" fill="#8DA5F3"/><text x="556" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#5A6B82">#8DA5F3</text>
+<rect x="698" y="200" width="126" height="40" rx="4" fill="#2F5BEA" stroke="#18212F" stroke-width="2"/><text x="698" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#5A6B82">#2F5BEA</text>
+<rect x="840" y="200" width="126" height="40" rx="4" fill="#2140A4"/><text x="840" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#5A6B82">#2140A4</text>
+<rect x="982" y="200" width="126" height="40" rx="4" fill="#152969"/><text x="982" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#5A6B82">#152969</text>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="10" fill="none" stroke="#D5DDE8"/>
+</svg>

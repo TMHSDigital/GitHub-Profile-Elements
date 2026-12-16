@@ -470,6 +470,10 @@ export const svgs = {
     { id: 'header-keycaps', name: 'Keycaps', blurb: 'Your name typed out on keycaps, one of them pressed, with your handle on the space bar.', custom: true },
     { id: 'header-diff', name: 'Diff', blurb: 'A one-line change to about-me.md: what you used to say as the removed line, what you say now as the added one.', custom: true },
     { id: 'header-postmark', name: 'Postmark', blurb: 'An airmail envelope addressed to you, stamped and postmarked from where you live.', custom: true },
+    { id: 'header-crossword', name: 'Crossword', blurb: 'Your name across and a word for what you do down, crossing where they share a letter, with your tagline as the clue.', custom: true },
+    { id: 'header-saveslot', name: 'Save file', blurb: 'A game’s load screen with your file selected: identicon, level, play time and where you saved.', custom: true },
+    { id: 'header-label', name: 'Label tape', blurb: 'Your name embossed on label-maker tape, your tagline on a second strip and your handle on a third.', custom: true },
+    { id: 'header-swatch', name: 'Paint chip', blurb: 'A paint chip named after you in your color, with its tints and shades and their hex codes.', custom: true },
   ],
   dividers: [
     { id: 'divider-trace', name: 'Circuit trace', blurb: 'A routed PCB trace with vias.' },
@@ -482,6 +486,9 @@ export const svgs = {
     { id: 'divider-stitch', name: 'Running stitch', blurb: 'A sewn dashed line with three cross-stitches in the middle.' },
     { id: 'divider-rail', name: 'Rail', blurb: 'Two rails on evenly spaced sleepers, seen from above.' },
     { id: 'divider-waveform', name: 'Waveform', blurb: 'An audio waveform with a playhead that colors what it has played. Animated.' },
+    { id: 'divider-dinkus', name: 'Dinkus', blurb: 'Three spaced asterisks, the typesetter’s mark for a break inside a text.' },
+    { id: 'divider-elevation', name: 'Elevation profile', blurb: 'A route’s height line with distance ticks and the summit flagged.' },
+    { id: 'divider-ants', name: 'Ant trail', blurb: 'Ants marching along the line, every fifth one carrying a crumb. Animated.' },
   ],
   animated: [
     { id: 'anim-typing', name: 'Typed lines', blurb: 'Types and erases up to four lines in a terminal strip.', custom: true },
@@ -496,6 +503,9 @@ export const svgs = {
     { id: 'anim-splitflap', name: 'Split-flap board', blurb: 'A departures board whose letters flap into place, once, on your schedule.', custom: true },
     { id: 'anim-kanban', name: 'Kanban', blurb: 'Your tasks slide from To do to Done, then the board resets.', custom: true },
     { id: 'anim-focus', name: 'Focus timer', blurb: 'A 25-minute timer, sped up, that drains a ring while you work on one thing.', custom: true },
+    { id: 'anim-blocks', name: 'Falling blocks', blurb: 'A week of commits dropping into place, one column per day, once.', custom: true },
+    { id: 'anim-pullrequest', name: 'Pull request', blurb: 'A pull request goes from open through checks and approval to merged, then starts again.', custom: true },
+    { id: 'anim-odometer', name: 'Odometer', blurb: 'A mechanical counter whose drums roll up to your number, once.', custom: true },
   ],
 };
 
@@ -533,7 +543,7 @@ export const layouts = [
   { id: 'maintainer', name: 'Open-source maintainer', blurb: 'Project cards with live status badges and a sponsor link.' },
   { id: 'learner', name: 'Student and learner', blurb: 'Learning meters, a now section and a streak card.' },
   { id: 'security', name: 'Security researcher', blurb: 'Punch-card header, lab profile badges, toolbox and write-ups.' },
-  { id: 'gamedev', name: 'Game developer', blurb: 'Orbit header, a passing build log and a games table with itch.io links.' },
+  { id: 'gamedev', name: 'Game developer', blurb: 'Save-file header, a passing build log and a games table with itch.io links.' },
   { id: 'data', name: 'Data scientist', blurb: 'Skyline header, notebook stack and analyses with the question each answers.' },
   { id: 'theme-aware', name: 'Light and dark', blurb: 'Every image switches with the reader’s GitHub theme.' },
   { id: 'mobile', name: 'Mobile developer', blurb: 'Keycaps header, apps with store badges, a kanban board and a native stack.' },

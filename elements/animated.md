@@ -8,7 +8,7 @@ CSS and SMIL animations that GitHub plays inside an `<img>`. Each one stops movi
 
 ## Contents
 
-[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph) · [Build log](#build-log) · [Uptime bars](#uptime-bars) · [Radar](#radar) · [Split-flap board](#split-flap-board) · [Kanban](#kanban) · [Focus timer](#focus-timer)
+[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph) · [Build log](#build-log) · [Uptime bars](#uptime-bars) · [Radar](#radar) · [Split-flap board](#split-flap-board) · [Kanban](#kanban) · [Focus timer](#focus-timer) · [Falling blocks](#falling-blocks) · [Pull request](#pull-request) · [Odometer](#odometer)
 
 ## Typed lines
 
@@ -174,4 +174,46 @@ Contains placeholder text. Customize it on the [gallery site](https://tmhsdigita
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-focus-night.svg" alt="Focus timer: Refactoring the build system">
+```
+
+## Falling blocks
+
+A week of commits dropping into place, one column per day, once.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-blocks-night.svg" alt="This week: 21 commits. Mon 3, Tue 5, Wed 2, Thu 6, Fri 4, Sat 1, Sun 0.">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-blocks-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-blocks-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-blocks) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-blocks-night.svg" alt="This week: 21 commits. Mon 3, Tue 5, Wed 2, Thu 6, Fri 4, Sat 1, Sun 0.">
+```
+
+## Pull request
+
+A pull request goes from open through checks and approval to merged, then starts again.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-pullrequest-night.svg" alt="Pull request upstream/project #482: Fix the race in cache eviction. Merged.">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-pullrequest-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-pullrequest-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-pullrequest) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-pullrequest-night.svg" alt="Pull request upstream/project #482: Fix the race in cache eviction. Merged.">
+```
+
+## Odometer
+
+A mechanical counter whose drums roll up to your number, once.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-odometer-night.svg" alt="1,284 commits this year">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-odometer-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-odometer-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-odometer) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-odometer-night.svg" alt="1,284 commits this year">
 ```

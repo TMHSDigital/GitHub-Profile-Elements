@@ -8,7 +8,7 @@ Original 1200×300 SVG banners in three themes. They contain your name, so make 
 
 ## Contents
 
-[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Spectrum](#spectrum) · [Punch card](#punch-card) · [Skyline](#skyline) · [Receipt](#receipt) · [Transit line](#transit-line) · [Keycaps](#keycaps) · [Diff](#diff) · [Postmark](#postmark)
+[Blueprint](#blueprint) · [Contour](#contour) · [Shell session](#shell-session) · [Signal](#signal) · [Spectrum](#spectrum) · [Punch card](#punch-card) · [Skyline](#skyline) · [Receipt](#receipt) · [Transit line](#transit-line) · [Keycaps](#keycaps) · [Diff](#diff) · [Postmark](#postmark) · [Crossword](#crossword) · [Save file](#save-file) · [Label tape](#label-tape) · [Paint chip](#paint-chip)
 
 ## Blueprint
 
@@ -176,4 +176,60 @@ Contains placeholder text. Customize it on the [gallery site](https://tmhsdigita
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-postmark-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Posted from Somewhere, Earth.">
+```
+
+## Crossword
+
+Your name across and a word for what you do down, crossing where they share a letter, with your tagline as the clue.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-crossword-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. A crossword with Your Name across and Maker down.">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-crossword-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-crossword-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-crossword-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-crossword) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-crossword-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. A crossword with Your Name across and Maker down.">
+```
+
+## Save file
+
+A game’s load screen with your file selected: identicon, level, play time and where you saved.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-saveslot-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Save file: level 12, 9,412 h played, saved in Somewhere, Earth.">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-saveslot-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-saveslot-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-saveslot-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-saveslot) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-saveslot-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Save file: level 12, 9,412 h played, saved in Somewhere, Earth.">
+```
+
+## Label tape
+
+Your name embossed on label-maker tape, your tagline on a second strip and your handle on a third.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-label-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-label-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-label-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-label-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-label) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-label-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
+```
+
+## Paint chip
+
+A paint chip named after you in your color, with its tints and shades and their hex codes.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-swatch-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Color #5B8CFF.">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-swatch-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-swatch-paper.svg) · [ember](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-swatch-ember.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#header-swatch) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-swatch-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster. Color #5B8CFF.">
 ```

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster."><title>Your Name: I build small tools that make other people faster.</title>
+<rect width="1200" height="300" rx="10" fill="#1E1512"/>
+<g transform="translate(62 52) rotate(-1.6)">
+<path d="M3 0H534L530 93H0Z" fill="#000000" opacity="0.22" transform="translate(3 5)"/>
+<path d="M3 0H534L530 93H0Z" fill="#FF8A4C"/>
+<path d="M0 4H534M0 9H534M0 14H534M0 19H534M0 24H534M0 29H534M0 34H534M0 39H534M0 44H534M0 49H534M0 54H534M0 59H534M0 64H534M0 69H534M0 74H534M0 79H534M0 84H534M0 89H534" stroke="#FFFFFF" stroke-width="1" opacity="0.05"/>
+<text x="43.4" y="68.8" dx="1.5" dy="2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="7" fill="#804526">YOUR NAME</text>
+<text x="43.4" y="68.8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="7" fill="#fff3ed">YOUR NAME</text>
+</g>
+<g transform="translate(948 64) rotate(2.4)">
+<path d="M3 0H200L196 30H0Z" fill="#000000" opacity="0.22" transform="translate(3 5)"/>
+<path d="M3 0H200L196 30H0Z" fill="#b6913b"/>
+<path d="M0 4H200M0 9H200M0 14H200M0 19H200M0 24H200M0 29H200" stroke="#FFFFFF" stroke-width="1" opacity="0.05"/>
+<text x="14" y="22.2" dx="1.5" dy="2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="2" fill="#5b491e" textLength="172" lengthAdjust="spacingAndGlyphs">@YOUR-HANDLE</text>
+<text x="14" y="22.2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="2" fill="#f8f4eb" textLength="172" lengthAdjust="spacingAndGlyphs">@YOUR-HANDLE</text>
+</g>
+<g transform="translate(84 190) rotate(0.8)">
+<path d="M3 0H996L992 38H0Z" fill="#000000" opacity="0.22" transform="translate(3 5)"/>
+<path d="M3 0H996L992 38H0Z" fill="#F2C14E"/>
+<path d="M0 4H996M0 9H996M0 14H996M0 19H996M0 24H996M0 29H996M0 34H996" stroke="#FFFFFF" stroke-width="1" opacity="0.05"/>
+<text x="17.5" y="28.0" dx="1.5" dy="2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="3" fill="#f9e3af">I BUILD SMALL TOOLS THAT MAKE OTHER PEOPLE FASTER.</text>
+<text x="17.5" y="28.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="3" fill="#352a11">I BUILD SMALL TOOLS THAT MAKE OTHER PEOPLE FASTER.</text>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="10" fill="none" stroke="#3A2A23"/>
+</svg>
