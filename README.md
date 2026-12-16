@@ -15,7 +15,9 @@ in the library is checked on a schedule so you don't paste a broken one.
 
 **[Open the gallery](https://tmhsdigital.github.io/GitHub-Profile-Elements/)** to switch badge styles,
 preview on GitHub's light and dark themes, build a header with your own name, or make a custom
-badge with the badge maker.
+badge with the badge maker. The **[README assembler](https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html)**
+puts a whole profile README together from a header, the sections you pick in the order you want,
+your badges and a divider, then lets you copy it or download `README.md`.
 
 <img src="assets/dividers/divider-trace.svg" width="100%" alt="">
 
@@ -69,9 +71,10 @@ Everything is generated from two files, so adding an element means editing data,
 |---|---|
 | [`src/catalog.mjs`](src/catalog.mjs) | Every badge, card, SVG, section and layout, with its colors and links |
 | [`src/svg.mjs`](src/svg.mjs) | The SVG generators, shared by the build and the gallery's builder |
+| [`src/assemble.mjs`](src/assemble.mjs) | Puts a README together from parts, shared by the build and the README assembler |
 | [`sections/`](sections/), [`layouts/*/template.md`](layouts/) | Hand-written markdown templates |
 | [`scripts/build.mjs`](scripts/build.mjs) | Writes `assets/`, `elements/`, the layout previews, the pre-rendered gallery page and the table above |
-| [`scripts/site.mjs`](scripts/site.mjs) | Renders the gallery to static HTML from [`site/template.html`](site/template.html) |
+| [`scripts/site.mjs`](scripts/site.mjs) | Renders the gallery and the assembler to static HTML from [`site/template.html`](site/template.html) and [`site/assemble-template.html`](site/assemble-template.html) |
 | [`scripts/check.mjs`](scripts/check.mjs) | Fetches every image URL and fails if one is broken, renders an error card, or lost its logo |
 | [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
 | [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |

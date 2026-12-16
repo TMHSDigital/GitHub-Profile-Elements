@@ -245,6 +245,7 @@ write('assets/repo-header.svg', GENERATORS['header-blueprint']({ name: 'GitHub P
 
 mkdirSync(p('site'), { recursive: true });
 copyFileSync(p('src/svg.mjs'), p('site/svg.js'));
+copyFileSync(p('src/assemble.mjs'), p('site/assemble-lib.js'));
 const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('the [gallery site](PAGES)', 'the [builder at the top of this page](#builder)').replace('on the gallery site', 'with the builder at the top of this page') })),
   { key: 'layouts', title: 'Complete profile layouts', intro: 'Whole profile READMEs to start from. Copy one into the README of the repository named after your username.' }];
 write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.DEMO_USER, categories, elements }));
@@ -285,6 +286,10 @@ write(SIZES_FILE, JSON.stringify(remoteSizes, null, 1));
 
 const { renderSite } = await import('./site.mjs');
 write('site/index.html', renderSite({ template: read('site/template.html'), raw: C.RAW, elements, categories, sizes }));
+const { renderAssembler } = await import('./site.mjs');
+const asm = renderAssembler({ template: read('site/assemble-template.html'), raw: C.RAW, elements, sizes });
+write('site/assemble.html', asm.html);
+write('site/assemble.json', asm.json);
 
 /* ---------- README index ---------- */
 

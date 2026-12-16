@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>README assembler: build a whole GitHub profile README from parts</title>
+<meta name="description" content="Pick a header, the sections you want, their order and your badges, then copy or download a complete GitHub profile README.">
+<link rel="canonical" href="https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html">
+<meta name="theme-color" content="#E9EDF2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GitHub Profile Elements">
+<meta property="og:title" content="README assembler">
+<meta property="og:description" content="Build a whole GitHub profile README from a header, sections and badges, with a live preview.">
+<meta property="og:url" content="https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html">
+<meta property="og:image" content="https://tmhsdigital.github.io/GitHub-Profile-Elements/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="GitHub Profile Elements: a header banner, badges and a divider from the library on a grid background.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>try{var s=localStorage.getItem('gpe-stage');if(s==='dark')document.documentElement.dataset.stage='dark'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#asm-form">Skip to the assembler</a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="./" aria-label="GitHub Profile Elements, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><rect x="7" y="9" width="18" height="5" rx="2" fill="#2F5BEA"/><rect x="7" y="18" width="11" height="5" rx="2" fill="#F0A43A"/></svg>
+      <span>GitHub Profile Elements</span>
+    </a>
+    <nav class="masthead-links" aria-label="Site">
+      <a href="./#catalog" class="wide-only">Catalog</a>
+      <a href="assemble.html" aria-current="page">README assembler</a>
+      <a href="https://github.com/TMHSDigital/GitHub-Profile-Elements" class="wide-only">Source on GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="asm">
+  <div class="asm-intro">
+    <h1>Assemble a whole README.</h1>
+    <p class="lede">Choose a header, the sections you want and the order they go in, and the badges for your stack. What you get is a complete profile README: paste it into the repository named after your username.</p>
+    <p class="narrow-only"><a href="#asm-out">Jump to your README</a></p>
+  </div>
+
+  <form class="asm-form" id="asm-form" autocomplete="off" tabindex="-1" aria-label="README parts">
+    <fieldset class="asm-group">
+      <legend>About you</legend>
+      <p class="asm-help">Fills the placeholders in every section. Leave a field empty to keep its placeholder.</p>
+      <div class="asm-pair">
+        <label class="field"><span>Name</span><input name="name" type="text" placeholder="Your Name" spellcheck="false"></label>
+        <label class="field"><span>GitHub handle</span><input name="handle" type="text" placeholder="YOUR_HANDLE" spellcheck="false"></label>
+        <label class="field"><span>First repository to feature</span><input name="repoOne" type="text" placeholder="REPO_ONE" spellcheck="false"></label>
+        <label class="field"><span>Second repository</span><input name="repoTwo" type="text" placeholder="REPO_TWO" spellcheck="false"></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Header</legend>
+      <label class="field"><span>Design</span><select name="header"><option value="">No header</option><option value="header-blueprint" selected>Blueprint</option><option value="header-contour">Contour</option><option value="header-shell">Shell session</option><option value="header-signal">Signal</option><option value="header-ledger">Ledger</option><option value="header-spectrum">Spectrum</option><option value="header-punchcard">Punch card</option><option value="header-skyline">Skyline</option><option value="header-receipt">Receipt</option><option value="header-orbit">Orbit</option><option value="header-transit">Transit line</option><option value="header-keycaps">Keycaps</option><option value="header-diff">Diff</option><option value="header-postmark">Postmark</option></select></label>
+      <div class="asm-radios" role="radiogroup" aria-label="Header theme">
+        <label class="chip"><input type="radio" name="theme" value="night" checked><span class="swatch" style="--a:#0F1A2B;--b:#5B8CFF" aria-hidden="true"></span>night</label>
+        <label class="chip"><input type="radio" name="theme" value="paper"><span class="swatch" style="--a:#F6F8FB;--b:#2F5BEA" aria-hidden="true"></span>paper</label>
+        <label class="chip"><input type="radio" name="theme" value="ember"><span class="swatch" style="--a:#1E1512;--b:#FF8A4C" aria-hidden="true"></span>ember</label>
+      </div>
+      <div class="asm-choice">
+        <label><input type="radio" name="headerSrc" value="library" checked><span>Link to the library’s copy, which says “Your Name”</span></label>
+        <label><input type="radio" name="headerSrc" value="own"><span>Use my own file at <code>assets/header.svg</code>, made in the <a href="./#builder">header builder</a></span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Sections, in order</legend>
+      <p class="asm-help">Tick the 22 sections you want, then move them into order. The preview follows.</p>
+      <ol class="parts" id="parts"><li class="part" data-id="intro"><label class="part-pick"><input type="checkbox" checked><span class="part-text"><span class="part-name">Intro</span><span class="part-blurb">A short opening: who you are and what you work on.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Intro up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Intro down">Down</button></span></li>
+<li class="part" data-id="badges"><label class="part-pick"><input type="checkbox" checked><span class="part-text"><span class="part-name">Your badges</span><span class="part-blurb">The badges you pick below, under one heading.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Your badges up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Your badges down">Down</button></span></li>
+<li class="part" data-id="tech-stack"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Tech stack</span><span class="part-blurb">Badges grouped by what you use them for.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Tech stack up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Tech stack down">Down</button></span></li>
+<li class="part" data-id="now"><label class="part-pick"><input type="checkbox" checked><span class="part-text"><span class="part-name">Now</span><span class="part-blurb">What you are building, learning and reading right now.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Now up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Now down">Down</button></span></li>
+<li class="part" data-id="featured-projects"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Featured projects</span><span class="part-blurb">Two pinned-repo cards side by side, with a line on each.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Featured projects up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Featured projects down">Down</button></span></li>
+<li class="part" data-id="stats"><label class="part-pick"><input type="checkbox" checked><span class="part-text"><span class="part-name">Stats row</span><span class="part-blurb">Stats and top-language cards that switch with the viewer’s light or dark theme.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Stats row up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Stats row down">Down</button></span></li>
+<li class="part" data-id="contact"><label class="part-pick"><input type="checkbox" checked><span class="part-text"><span class="part-name">Contact</span><span class="part-blurb">A row of social badges with a plain-text fallback.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Contact up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Contact down">Down</button></span></li>
+<li class="part" data-id="collapsible"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Collapsible details</span><span class="part-blurb">Long lists tucked behind a details toggle.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Collapsible details up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Collapsible details down">Down</button></span></li>
+<li class="part" data-id="theme-aware-image"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Theme-aware image</span><span class="part-blurb">Serve a different SVG to light and dark mode viewers.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Theme-aware image up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Theme-aware image down">Down</button></span></li>
+<li class="part" data-id="auto-updating"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Auto-updating list</span><span class="part-blurb">Comment markers a scheduled workflow can fill with your latest posts or releases.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Auto-updating list up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Auto-updating list down">Down</button></span></li>
+<li class="part" data-id="toc"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Table of contents</span><span class="part-blurb">A row of links to the headings further down your README.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Table of contents up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Table of contents down">Down</button></span></li>
+<li class="part" data-id="timeline"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Timeline</span><span class="part-blurb">A short career history, newest first, one line per year.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Timeline up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Timeline down">Down</button></span></li>
+<li class="part" data-id="talks"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Talks and writing</span><span class="part-blurb">Talks with slides and video, and posts with reading times.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Talks and writing up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Talks and writing down">Down</button></span></li>
+<li class="part" data-id="two-column"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Two-column intro</span><span class="part-blurb">Text on the left and status images on the right, using a table.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Two-column intro up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Two-column intro down">Down</button></span></li>
+<li class="part" data-id="services"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Services</span><span class="part-blurb">What people can hire you for, with a call-to-action badge.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Services up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Services down">Down</button></span></li>
+<li class="part" data-id="faq"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">FAQ</span><span class="part-blurb">Questions people keep asking, each behind its own toggle.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move FAQ up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move FAQ down">Down</button></span></li>
+<li class="part" data-id="contributions"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Upstream contributions</span><span class="part-blurb">A live count of pull requests merged into other people’s repositories, and the ones you are proudest of.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Upstream contributions up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Upstream contributions down">Down</button></span></li>
+<li class="part" data-id="publications"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Publications</span><span class="part-blurb">Papers with DOI, PDF and code badges, and a BibTeX entry behind a toggle.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Publications up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Publications down">Down</button></span></li>
+<li class="part" data-id="uses"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">What I use</span><span class="part-blurb">Editor, terminal, machine and keyboard in a two-column table, linked to your dotfiles.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move What I use up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move What I use down">Down</button></span></li>
+<li class="part" data-id="certifications"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Certifications</span><span class="part-blurb">Each certificate with its year and a link to the issuer’s verification page.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Certifications up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Certifications down">Down</button></span></li>
+<li class="part" data-id="support"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Support my work</span><span class="part-blurb">Sponsor badges and what each amount pays for, with a way to help that costs nothing.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Support my work up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Support my work down">Down</button></span></li>
+<li class="part" data-id="reading"><label class="part-pick"><input type="checkbox"><span class="part-text"><span class="part-name">Bookshelf</span><span class="part-blurb">What you are reading now and lately, one line of opinion on each.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Bookshelf up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Bookshelf down">Down</button></span></li>
+<li class="part" data-id="footer"><label class="part-pick"><input type="checkbox" checked><span class="part-text"><span class="part-name">Footer</span><span class="part-blurb">A divider and a one-line sign-off.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Footer up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Footer down">Down</button></span></li></ol>
+      <p class="visually-hidden" id="move-status" role="status" aria-live="polite"></p>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Badges</legend>
+      <label class="field"><span>Heading above them</span><input name="badgesTitle" type="text" value="Tools I use" spellcheck="false"></label>
+      <label class="field"><span>Find a badge</span><input id="badge-q" type="search" placeholder="Search 305 badges: rust, docker, mastodon…" spellcheck="false" aria-describedby="badge-hint" aria-controls="badge-results"></label>
+      <p class="asm-help" id="badge-hint">Choose one from the results to add it. Links in social badges use your handle.</p>
+      <ul class="badge-results" id="badge-results" aria-label="Matching badges"></ul>
+      <ul class="badge-chosen" id="badge-chosen" aria-label="Badges you picked"><li><span>TypeScript</span><button type="button" class="chip-x" data-remove="languages-typescript" aria-label="Remove TypeScript">×</button></li><li><span>Go</span><button type="button" class="chip-x" data-remove="languages-go" aria-label="Remove Go">×</button></li><li><span>PostgreSQL</span><button type="button" class="chip-x" data-remove="tools-postgresql" aria-label="Remove PostgreSQL">×</button></li><li><span>Docker</span><button type="button" class="chip-x" data-remove="tools-docker" aria-label="Remove Docker">×</button></li><li><span>Neovim</span><button type="button" class="chip-x" data-remove="tools-neovim" aria-label="Remove Neovim">×</button></li></ul>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Between sections</legend>
+      <label class="field"><span>Divider</span><select name="divider"><option value="">No divider</option><option value="divider-trace">Circuit trace</option><option value="divider-wave">Low wave</option><option value="divider-dots">Dot run</option><option value="divider-scan">Scan line</option><option value="divider-morse">Morse</option><option value="divider-notch">Notch</option><option value="divider-contrib">Contribution row</option><option value="divider-ruler">Ruler</option><option value="divider-zigzag">Zigzag</option><option value="divider-helix">Helix</option><option value="divider-braille">Braille</option><option value="divider-stitch">Running stitch</option><option value="divider-rail">Rail</option><option value="divider-waveform">Waveform</option></select></label>
+    </fieldset>
+  </form>
+
+  <section class="asm-out" id="asm-out" aria-labelledby="out-title" tabindex="-1">
+    <div class="asm-out-bar">
+      <h2 id="out-title" class="visually-hidden">Your README</h2>
+      <div class="seg" role="group" aria-label="Show">
+        <button type="button" aria-pressed="true" data-view="preview">Preview</button>
+        <button type="button" aria-pressed="false" data-view="markdown">Markdown</button>
+      </div>
+      <div class="seg" role="group" aria-label="Preview on">
+        <button type="button" aria-pressed="true" data-stage-set="light">Light</button>
+        <button type="button" aria-pressed="false" data-stage-set="dark">Dark</button>
+      </div>
+      <div class="asm-actions">
+        <button type="button" class="btn btn-primary" id="asm-copy">Copy Markdown</button>
+        <button type="button" class="btn" id="asm-download">Download README.md</button>
+      </div>
+    </div>
+    <div class="stage stage-doc asm-preview" id="asm-preview"><div class="markdown-body"><p><img src="assets/headers/header-blueprint-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster." style="aspect-ratio:4/1;height:auto"></p>
+<div class="markdown-heading"><h3 class="heading-element">Hi, I'm Your Name</h3><a id="user-content-hi-im-your-name" class="anchor" aria-label="Permalink: Hi, I'm Your Name" ><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>I build developer tools and the occasional game. Most of my work is in TypeScript and Go,
+and most of it starts as a script I got tired of running by hand.</p>
+<ul>
+<li>Working on: a faster test runner for monorepos</li>
+<li>Ask me about: build systems, Postgres, keyboard layouts</li>
+<li>Somewhere else: <a href="https://example.com" rel="nofollow">your-site.example</a>
+</li>
+</ul>
+
+<h4>Tools I use</h4><p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" width="127" height="28" loading="lazy"> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white" alt="Go" width="63" height="28" loading="lazy"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" width="131" height="28" loading="lazy"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" width="98" height="28" loading="lazy"> <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&amp;logo=neovim&amp;logoColor=white" alt="Neovim" width="98" height="28" loading="lazy"></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Building</strong></td>
+<td>A CLI that explains failing CI runs</td>
+</tr>
+<tr>
+<td><strong>Learning</strong></td>
+<td>Rust, one exercise a day</td>
+</tr>
+<tr>
+<td><strong>Reading</strong></td>
+<td><em>Designing Data-Intensive Applications</em></td>
+</tr>
+<tr>
+<td><strong>Listening</strong></td>
+<td>Long-form engineering podcasts on walks</td>
+</tr>
+</tbody>
+</table>
+<p><sub>Last updated: December 2026</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="not all" data-scheme="dark" srcset="https://github-readme-stats.vercel.app/api?username=TMHSDigital&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark">
+    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TMHSDigital&amp;show_icons=true&amp;hide_border=true&amp;theme=default" style="max-width: 100%; height: auto; max-height: 165px;" loading="lazy" decoding="async">
+  </picture>
+  <picture>
+    <source media="not all" data-scheme="dark" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TMHSDigital&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark">
+    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TMHSDigital&amp;layout=compact&amp;hide_border=true&amp;theme=default" style="max-width: 100%; height: auto; max-height: 165px;" loading="lazy" decoding="async">
+  </picture>
+</p>
+
+<p>
+  <a href="https://github.com/TMHSDigital"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" style="max-width: 100%;" width="96" height="28" loading="lazy" decoding="async"></a>
+  <a href="https://bsky.app/profile/TMHSDigital" rel="nofollow"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&amp;logo=bluesky&amp;logoColor=white" alt="Bluesky" style="max-width: 100%;" width="104" height="28" loading="lazy" decoding="async"></a>
+  <a href="https://mastodon.social/@TMHSDigital" rel="nofollow"><img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&amp;logo=mastodon&amp;logoColor=white" alt="Mastodon" style="max-width: 100%;" width="118" height="28" loading="lazy" decoding="async"></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0B57D0?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Email" style="max-width: 100%;" width="85" height="28" loading="lazy" decoding="async"></a>
+</p>
+<p>Prefer plain links? GitHub: <a href="https://github.com/TMHSDigital">@TMHSDigital</a> · Email: <a href="mailto:you@example.com">you@example.com</a></p>
+
+<p><img src="assets/dividers/divider-notch.svg" width="100%" alt="" style="max-width: 100%;" style="aspect-ratio:1200/40;height:auto" loading="lazy" decoding="async"></p>
+<p align="center"><sub>Thanks for reading. Issues and pull requests on any of my repos are welcome.</sub></p>
+</div></div>
+    <pre class="snippet asm-md" id="asm-md" hidden><code>&lt;img src=&quot;https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-blueprint-night.svg&quot; width=&quot;100%&quot; alt=&quot;Your Name: I build small tools that make other people faster.&quot;&gt;
+
+### Hi, I'm Your Name
+
+I build developer tools and the occasional game. Most of my work is in TypeScript and Go,
+and most of it starts as a script I got tired of running by hand.
+
+- Working on: a faster test runner for monorepos
+- Ask me about: build systems, Postgres, keyboard layouts
+- Somewhere else: [your-site.example](https://example.com)
+
+#### Tools I use
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&amp;logo=neovim&amp;logoColor=white)
+
+| | |
+|---|---|
+| **Building** | A CLI that explains failing CI runs |
+| **Learning** | Rust, one exercise a day |
+| **Reading** | *Designing Data-Intensive Applications* |
+| **Listening** | Long-form engineering podcasts on walks |
+
+&lt;sub&gt;Last updated: December 2026&lt;/sub&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api?username=YOUR_HANDLE&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&quot;&gt;
+    &lt;img height=&quot;165&quot; alt=&quot;GitHub stats&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=YOUR_HANDLE&amp;show_icons=true&amp;hide_border=true&amp;theme=default&quot;&gt;
+  &lt;/picture&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_HANDLE&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&quot;&gt;
+    &lt;img height=&quot;165&quot; alt=&quot;Top languages&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_HANDLE&amp;layout=compact&amp;hide_border=true&amp;theme=default&quot;&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+&lt;p&gt;
+  &lt;a href=&quot;https://github.com/YOUR_HANDLE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white&quot; alt=&quot;GitHub&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://bsky.app/profile/YOUR_HANDLE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&amp;logo=bluesky&amp;logoColor=white&quot; alt=&quot;Bluesky&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://mastodon.social/@YOUR_HANDLE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&amp;logo=mastodon&amp;logoColor=white&quot; alt=&quot;Mastodon&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;mailto:you@example.com&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Email-0B57D0?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white&quot; alt=&quot;Email&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+Prefer plain links? GitHub: [@YOUR_HANDLE](https://github.com/YOUR_HANDLE) · Email: you@example.com
+
+&lt;img src=&quot;https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-notch.svg&quot; width=&quot;100%&quot; alt=&quot;&quot;&gt;
+
+&lt;p align=&quot;center&quot;&gt;&lt;sub&gt;Thanks for reading. Issues and pull requests on any of my repos are welcome.&lt;/sub&gt;&lt;/p&gt;
+</code></pre>
+    <p class="asm-help">Cards and links in the preview use sample data from the TMHSDigital account; the Markdown uses your handle and repositories.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Made by <a href="https://github.com/TMHSDigital">TMHSDigital</a>. MIT licensed. Every part comes from the <a href="./">GitHub Profile Elements</a> catalog.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="asm-noscript">Changing parts needs JavaScript. Without it, this page shows the default README; every part is also on the <a href="./">catalog</a> with its Markdown.</p></noscript>
+<script type="module" src="assemble.js"></script>
+</body>
+</html>

@@ -2,7 +2,8 @@
 // before any script runs: faster first paint, no layout shift, readable without JavaScript.
 // site/app.js only adds behaviour (copy, style switch, filter, builder) to this markup.
 
-import { THEMES } from '../src/svg.mjs';
+import { THEMES, DEFAULTS } from '../src/svg.mjs';
+import { assemble, DEFAULT_STATE, defaultOrder } from '../src/assemble.mjs';
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -14,6 +15,33 @@ function inlineMd(text) {
   return esc(text)
     .replace(/`([^`]+)`/g, '<code>$1</code>')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
+}
+
+// GitHub's rendered HTML, adjusted for the gallery: sized images, local asset paths,
+// <picture> sources pinned to the stage, no dead in-page anchors.
+export function makeRewriter({ raw, sizes }) {
+  const local = (url) => (url && url.startsWith(`${raw}/assets/`) ? url.slice(raw.length + 1) : url);
+  const dims = (url) => {
+    const d = sizes[url];
+    return d ? ` width="${d[0]}" height="${d[1]}"` : '';
+  };
+  return (html) => html
+    .replace(/<img ([^>]*?)src="([^"]+)"([^>]*)>/g, (m, pre, src, post) => {
+      const url = src.replace(/&amp;/g, '&');
+      // Size badges that carry no size of their own, so they don't shift the page as they load.
+      const attrs = pre + post;
+      const d = sizes[url];
+      let size = '';
+      if (!/\b(width|height)=/.test(attrs)) size = dims(url);
+      else if (d && !/\bheight=/.test(attrs)) size = ` style="aspect-ratio:${d[0]}/${d[1]};height:auto"`; // width only, e.g. width="100%"
+
+      return `<img ${pre}src="${esc(local(url))}"${post}${size} loading="lazy" decoding="async">`;
+    })
+    .replace(/<source ([^>]*?)media="([^"]*prefers-color-scheme:\s*(dark|light)[^"]*)"([^>]*?)srcset="([^"]+)"/g,
+      (m, a, media, scheme, b, srcset) => `<source ${a}media="${scheme === 'light' ? 'all' : 'not all'}" data-scheme="${scheme}"${b}srcset="${esc(local(srcset.replace(/&amp;/g, '&')))}"`)
+    .replace(/ lang="[^"]*"/g, '') // GitHub tags fenced code with lang="text", which is not a language code
+    .replace(/<a ([^>]*?)href="#[^"]*"/g, '<a $1')
+    .replace(/<themed-picture[^>]*>|<\/themed-picture>/g, '');
 }
 
 export function renderSite({ template, raw, elements, categories, sizes }) {
@@ -65,23 +93,7 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
 <div class="actions">${actions}</div></div></article>`;
   };
 
-  const rewriteRendered = (html) => html
-    .replace(/<img ([^>]*?)src="([^"]+)"([^>]*)>/g, (m, pre, src, post) => {
-      const url = src.replace(/&amp;/g, '&');
-      // Size badges that carry no size of their own, so they don't shift the page as they load.
-      const attrs = pre + post;
-      const d = sizes[url];
-      let size = '';
-      if (!/\b(width|height)=/.test(attrs)) size = dims(url);
-      else if (d && !/\bheight=/.test(attrs)) size = ` style="aspect-ratio:${d[0]}/${d[1]};height:auto"`; // width only, e.g. width="100%"
-
-      return `<img ${pre}src="${esc(local(url))}"${post}${size} loading="lazy" decoding="async">`;
-    })
-    .replace(/<source ([^>]*?)media="([^"]*prefers-color-scheme:\s*(dark|light)[^"]*)"([^>]*?)srcset="([^"]+)"/g,
-      (m, a, media, scheme, b, srcset) => `<source ${a}media="${scheme === 'light' ? 'all' : 'not all'}" data-scheme="${scheme}"${b}srcset="${esc(local(srcset.replace(/&amp;/g, '&')))}"`)
-    .replace(/ lang="[^"]*"/g, '') // GitHub tags fenced code with lang="text", which is not a language code
-    .replace(/<a ([^>]*?)href="#[^"]*"/g, '<a $1')
-    .replace(/<themed-picture[^>]*>|<\/themed-picture>/g, '');
+  const rewriteRendered = makeRewriter({ raw, sizes });
 
   const blockTile = (e) => `<article class="tile tile-block tile-${e.kind}" id="${e.id}" data-name="${esc(`${e.name} ${e.blurb}`.toLowerCase())}">
 <div class="tile-body tile-body-top"><div class="tile-title"><h3>${esc(e.name)}</h3><button type="button" class="btn btn-sm" data-copy="source" aria-label="Copy Markdown for ${esc(e.name)}">Copy Markdown</button></div>
@@ -134,4 +146,39 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
     .replace('<!--BUILDER-IMG-->', `<img src="${local(firstUrl)}" alt="Live preview of your header"${dims(firstUrl)} fetchpriority="high">`)
     .replace('<!--BUILDER-DATA-->', `<script type="application/json" id="builder-data">${JSON.stringify(custom).replace(/</g, '\\u003c')}</script>`)
     .replace(/<!--COUNT-->/g, String(elements.length));
+}
+
+/* ---------- README assembler page ---------- */
+
+export function renderAssembler({ template, raw, elements, sizes }) {
+  const rewrite = makeRewriter({ raw, sizes });
+  const of = (cat) => elements.filter((e) => e.category === cat);
+  const data = {
+    raw,
+    headers: Object.fromEntries(of('headers').map((e) => [e.id, { name: e.name, alt: `${DEFAULTS.name}: ${DEFAULTS.tagline}` }])),
+    parts: Object.fromEntries(of('sections').map((e) => [e.id.replace(/^section-/, ''), { name: e.name, blurb: e.blurb, md: e.markdown, html: rewrite(e.rendered) }])),
+    badges: Object.fromEntries(elements.filter((e) => e.kind === 'badge').map((e) => [e.id, { name: e.name, cat: e.category, md: e.markdown, img: e.preview, size: sizes[e.preview] }])),
+  };
+  const order = defaultOrder([...Object.keys(data.parts), 'badges']);
+  const on = new Set(DEFAULT_STATE.on);
+  const out = assemble({ ...DEFAULT_STATE, order }, data);
+
+  const partRow = (id) => {
+    const p = id === 'badges' ? { name: 'Your badges', blurb: 'The badges you pick below, under one heading.' } : data.parts[id];
+    return `<li class="part" data-id="${id}"><label class="part-pick"><input type="checkbox"${on.has(id) ? ' checked' : ''}><span class="part-text"><span class="part-name">${esc(p.name)}</span><span class="part-blurb">${esc(p.blurb)}</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move ${esc(p.name)} up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move ${esc(p.name)} down">Down</button></span></li>`;
+  };
+  const headerOpts = `<option value="">No header</option>${of('headers').map((e) => `<option value="${e.id}"${e.id === DEFAULT_STATE.header ? ' selected' : ''}>${esc(e.name)}</option>`).join('')}`;
+  const dividerOpts = `<option value="">No divider</option>${of('dividers').map((e) => `<option value="${e.id}"${e.id === DEFAULT_STATE.divider ? ' selected' : ''}>${esc(e.name)}</option>`).join('')}`;
+  const chosen = DEFAULT_STATE.badges.map((id) => `<li><span>${esc(data.badges[id].name)}</span><button type="button" class="chip-x" data-remove="${id}" aria-label="Remove ${esc(data.badges[id].name)}">×</button></li>`).join('');
+
+  const html = template
+    .replace('<!--HEADER-OPTIONS-->', headerOpts)
+    .replace('<!--DIVIDER-OPTIONS-->', dividerOpts)
+    .replace('<!--PARTS-->', order.map(partRow).join('\n'))
+    .replace('<!--CHOSEN-->', chosen)
+    .replace('<!--PREVIEW-->', out.html)
+    .replace('<!--MARKDOWN-->', esc(out.markdown))
+    .replace(/<!--PART-COUNT-->/g, String(Object.keys(data.parts).length))
+    .replace(/<!--BADGE-COUNT-->/g, String(Object.keys(data.badges).length));
+  return { html, json: JSON.stringify(data) };
 }

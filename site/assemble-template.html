@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>README assembler: build a whole GitHub profile README from parts</title>
+<meta name="description" content="Pick a header, the sections you want, their order and your badges, then copy or download a complete GitHub profile README.">
+<link rel="canonical" href="https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html">
+<meta name="theme-color" content="#E9EDF2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GitHub Profile Elements">
+<meta property="og:title" content="README assembler">
+<meta property="og:description" content="Build a whole GitHub profile README from a header, sections and badges, with a live preview.">
+<meta property="og:url" content="https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html">
+<meta property="og:image" content="https://tmhsdigital.github.io/GitHub-Profile-Elements/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="GitHub Profile Elements: a header banner, badges and a divider from the library on a grid background.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>try{var s=localStorage.getItem('gpe-stage');if(s==='dark')document.documentElement.dataset.stage='dark'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#asm-form">Skip to the assembler</a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="./" aria-label="GitHub Profile Elements, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><rect x="7" y="9" width="18" height="5" rx="2" fill="#2F5BEA"/><rect x="7" y="18" width="11" height="5" rx="2" fill="#F0A43A"/></svg>
+      <span>GitHub Profile Elements</span>
+    </a>
+    <nav class="masthead-links" aria-label="Site">
+      <a href="./#catalog" class="wide-only">Catalog</a>
+      <a href="assemble.html" aria-current="page">README assembler</a>
+      <a href="https://github.com/TMHSDigital/GitHub-Profile-Elements" class="wide-only">Source on GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="asm">
+  <div class="asm-intro">
+    <h1>Assemble a whole README.</h1>
+    <p class="lede">Choose a header, the sections you want and the order they go in, and the badges for your stack. What you get is a complete profile README: paste it into the repository named after your username.</p>
+    <p class="narrow-only"><a href="#asm-out">Jump to your README</a></p>
+  </div>
+
+  <form class="asm-form" id="asm-form" autocomplete="off" tabindex="-1" aria-label="README parts">
+    <fieldset class="asm-group">
+      <legend>About you</legend>
+      <p class="asm-help">Fills the placeholders in every section. Leave a field empty to keep its placeholder.</p>
+      <div class="asm-pair">
+        <label class="field"><span>Name</span><input name="name" type="text" placeholder="Your Name" spellcheck="false"></label>
+        <label class="field"><span>GitHub handle</span><input name="handle" type="text" placeholder="YOUR_HANDLE" spellcheck="false"></label>
+        <label class="field"><span>First repository to feature</span><input name="repoOne" type="text" placeholder="REPO_ONE" spellcheck="false"></label>
+        <label class="field"><span>Second repository</span><input name="repoTwo" type="text" placeholder="REPO_TWO" spellcheck="false"></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Header</legend>
+      <label class="field"><span>Design</span><select name="header"><!--HEADER-OPTIONS--></select></label>
+      <div class="asm-radios" role="radiogroup" aria-label="Header theme">
+        <label class="chip"><input type="radio" name="theme" value="night" checked><span class="swatch" style="--a:#0F1A2B;--b:#5B8CFF" aria-hidden="true"></span>night</label>
+        <label class="chip"><input type="radio" name="theme" value="paper"><span class="swatch" style="--a:#F6F8FB;--b:#2F5BEA" aria-hidden="true"></span>paper</label>
+        <label class="chip"><input type="radio" name="theme" value="ember"><span class="swatch" style="--a:#1E1512;--b:#FF8A4C" aria-hidden="true"></span>ember</label>
+      </div>
+      <div class="asm-choice">
+        <label><input type="radio" name="headerSrc" value="library" checked><span>Link to the library’s copy, which says “Your Name”</span></label>
+        <label><input type="radio" name="headerSrc" value="own"><span>Use my own file at <code>assets/header.svg</code>, made in the <a href="./#builder">header builder</a></span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Sections, in order</legend>
+      <p class="asm-help">Tick the <!--PART-COUNT--> sections you want, then move them into order. The preview follows.</p>
+      <ol class="parts" id="parts"><!--PARTS--></ol>
+      <p class="visually-hidden" id="move-status" role="status" aria-live="polite"></p>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Badges</legend>
+      <label class="field"><span>Heading above them</span><input name="badgesTitle" type="text" value="Tools I use" spellcheck="false"></label>
+      <label class="field"><span>Find a badge</span><input id="badge-q" type="search" placeholder="Search <!--BADGE-COUNT--> badges: rust, docker, mastodon…" spellcheck="false" aria-describedby="badge-hint" aria-controls="badge-results"></label>
+      <p class="asm-help" id="badge-hint">Choose one from the results to add it. Links in social badges use your handle.</p>
+      <ul class="badge-results" id="badge-results" aria-label="Matching badges"></ul>
+      <ul class="badge-chosen" id="badge-chosen" aria-label="Badges you picked"><!--CHOSEN--></ul>
+    </fieldset>
+
+    <fieldset class="asm-group">
+      <legend>Between sections</legend>
+      <label class="field"><span>Divider</span><select name="divider"><!--DIVIDER-OPTIONS--></select></label>
+    </fieldset>
+  </form>
+
+  <section class="asm-out" id="asm-out" aria-labelledby="out-title" tabindex="-1">
+    <div class="asm-out-bar">
+      <h2 id="out-title" class="visually-hidden">Your README</h2>
+      <div class="seg" role="group" aria-label="Show">
+        <button type="button" aria-pressed="true" data-view="preview">Preview</button>
+        <button type="button" aria-pressed="false" data-view="markdown">Markdown</button>
+      </div>
+      <div class="seg" role="group" aria-label="Preview on">
+        <button type="button" aria-pressed="true" data-stage-set="light">Light</button>
+        <button type="button" aria-pressed="false" data-stage-set="dark">Dark</button>
+      </div>
+      <div class="asm-actions">
+        <button type="button" class="btn btn-primary" id="asm-copy">Copy Markdown</button>
+        <button type="button" class="btn" id="asm-download">Download README.md</button>
+      </div>
+    </div>
+    <div class="stage stage-doc asm-preview" id="asm-preview"><div class="markdown-body"><!--PREVIEW--></div></div>
+    <pre class="snippet asm-md" id="asm-md" hidden><code><!--MARKDOWN--></code></pre>
+    <p class="asm-help">Cards and links in the preview use sample data from the TMHSDigital account; the Markdown uses your handle and repositories.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Made by <a href="https://github.com/TMHSDigital">TMHSDigital</a>. MIT licensed. Every part comes from the <a href="./">GitHub Profile Elements</a> catalog.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="asm-noscript">Changing parts needs JavaScript. Without it, this page shows the default README; every part is also on the <a href="./">catalog</a> with its Markdown.</p></noscript>
+<script type="module" src="assemble.js"></script>
+</body>
+</html>
