@@ -636,7 +636,7 @@ Editor, terminal, machine and keyboard in a two-column table, linked to your dot
 Each certificate with its year and a link to the issuer’s verification page.
 
 #### Certifications
-| | | |
+| Badge | Certification | Earned |
 |---|---|---|
 | ![Kubernetes](https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white) | Certified Kubernetes Administrator | 2026 · [verify](https://example.com/verify/cka) |
 | ![Linux](https://img.shields.io/badge/LFCS-FCC624?style=flat-square&logo=linux&logoColor=black) | Linux Foundation Certified System Administrator | 2025 · [verify](https://example.com/verify/lfcs) |
@@ -649,7 +649,7 @@ Each certificate with its year and a link to the issuer’s verification page.
 
 ```md
 #### Certifications
-| | | |
+| Badge | Certification | Earned |
 |---|---|---|
 | ![Kubernetes](https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white) | Certified Kubernetes Administrator | 2026 · [verify](https://example.com/verify/cka) |
 | ![Linux](https://img.shields.io/badge/LFCS-FCC624?style=flat-square&logo=linux&logoColor=black) | Linux Foundation Certified System Administrator | 2025 · [verify](https://example.com/verify/lfcs) |

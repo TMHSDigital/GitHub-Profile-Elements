@@ -3,7 +3,7 @@
 We build open-source tools for people who maintain other open-source tools. Everything here is MIT licensed and run by volunteers.
 
 #### Projects
-| | | |
+| Project | What it is | Latest |
 |---|---|---|
 | [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) | The core library. | ![release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/YOUR_HANDLE/REPO_ONE?style=flat-square&label=%E2%98%85) |
 | [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) | Command-line front end. | ![release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/YOUR_HANDLE/REPO_TWO?style=flat-square&label=%E2%98%85) |

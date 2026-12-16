@@ -9,7 +9,7 @@
 We build open-source tools for people who maintain other open-source tools. Everything here is MIT licensed and run by volunteers.
 
 #### Projects
-| | | |
+| Project | What it is | Latest |
 |---|---|---|
 | [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked) | The core library. | ![release](https://img.shields.io/github/v/release/TMHSDigital/Am-I-Hacked?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/TMHSDigital/Am-I-Hacked?style=flat-square&label=%E2%98%85) |
 | [**subenum**](https://github.com/TMHSDigital/subenum) | Command-line front end. | ![release](https://img.shields.io/github/v/release/TMHSDigital/subenum?style=flat-square&label=) ![stars](https://img.shields.io/github/stars/TMHSDigital/subenum?style=flat-square&label=%E2%98%85) |

@@ -149,7 +149,7 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #8FB0FF; }
 .actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .snippet { margin: 0; font: 12.5px/1.5 var(--mono); background: #EEF1F5; border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; max-height: 260px; }
 .snippet code { background: none; padding: 0; font-size: inherit; }
-.source summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+.source summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 3px 0; min-height: 24px; }
 .source[open] summary { margin-bottom: 10px; }
 
 /* ---------- stages: GitHub's two README backgrounds ---------- */
