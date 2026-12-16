@@ -457,6 +457,12 @@ export const sections = [
   { id: 'two-column', name: 'Two-column intro', blurb: 'Text on the left and status images on the right, using a table.' },
   { id: 'services', name: 'Services', blurb: 'What people can hire you for, with a call-to-action badge.' },
   { id: 'faq', name: 'FAQ', blurb: 'Questions people keep asking, each behind its own toggle.' },
+  { id: 'contributions', name: 'Upstream contributions', blurb: 'A live count of pull requests merged into other people’s repositories, and the ones you are proudest of.' },
+  { id: 'publications', name: 'Publications', blurb: 'Papers with DOI, PDF and code badges, and a BibTeX entry behind a toggle.' },
+  { id: 'uses', name: 'What I use', blurb: 'Editor, terminal, machine and keyboard in a two-column table, linked to your dotfiles.' },
+  { id: 'certifications', name: 'Certifications', blurb: 'Each certificate with its year and a link to the issuer’s verification page.' },
+  { id: 'support', name: 'Support my work', blurb: 'Sponsor badges and what each amount pays for, with a way to help that costs nothing.' },
+  { id: 'reading', name: 'Bookshelf', blurb: 'What you are reading now and lately, one line of opinion on each.' },
 ];
 
 export const layouts = [
@@ -470,4 +476,9 @@ export const layouts = [
   { id: 'gamedev', name: 'Game developer', blurb: 'Orbit header, a passing build log and a games table with itch.io links.' },
   { id: 'data', name: 'Data scientist', blurb: 'Skyline header, notebook stack and analyses with the question each answers.' },
   { id: 'theme-aware', name: 'Light and dark', blurb: 'Every image switches with the reader’s GitHub theme.' },
+  { id: 'mobile', name: 'Mobile developer', blurb: 'Keycaps header, apps with store badges, a kanban board and a native stack.' },
+  { id: 'sre', name: 'Site reliability engineer', blurb: 'Diff header, uptime strip, a departures board of deploys and how you write postmortems.' },
+  { id: 'researcher', name: 'Researcher', blurb: 'Postmark header, ORCID, Scholar and arXiv links, papers with code, and teaching.' },
+  { id: 'embedded', name: 'Embedded and hardware', blurb: 'Transit header, boards on the bench, a firmware toolchain and maker-site links.' },
+  { id: 'organization', name: 'Organization', blurb: 'For an organization’s .github/profile/README.md: projects with live releases and how to get involved.' },
 ];

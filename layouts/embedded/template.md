@@ -1,0 +1,28 @@
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/headers/header-transit-ember.svg" width="100%" alt="Your Name: I build small tools that make other people faster.">
+
+Embedded developer. I write firmware for boards with less memory than this README, and I design some of the boards too.
+
+#### On the bench
+| | |
+|---|---|
+| [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) | A soil-moisture sensor that runs two years on one battery. ESP32, KiCad files included. |
+| [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) | A tiny RTOS-free scheduler for STM32 in 600 lines of C. |
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-buildlog-night.svg" width="560" alt="Build log: install dependencies, lint 214 files, run 128 tests, build profile README, passed">
+
+#### Toolchain
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-418FDE?style=flat-square&logo=freecad&logoColor=white)
+
+<a href="https://hackaday.io/YOUR_HANDLE"><img src="https://img.shields.io/badge/Hackaday.io-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white" alt="Hackaday.io"></a>
+<a href="https://www.printables.com/@YOUR_HANDLE"><img src="https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white" alt="Printables"></a>
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/dividers/divider-trace.svg" width="100%" alt="">
+
+<sub>Schematics are CERN-OHL, firmware is MIT. Build one and send me a photo.</sub>

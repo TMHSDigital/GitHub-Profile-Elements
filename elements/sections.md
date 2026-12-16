@@ -8,7 +8,7 @@ Building blocks for a profile README. Each preview below is the template rendere
 
 ## Contents
 
-[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq)
+[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq) · [Upstream contributions](#upstream-contributions) · [Publications](#publications) · [What I use](#what-i-use) · [Certifications](#certifications) · [Support my work](#support-my-work) · [Bookshelf](#bookshelf)
 
 ## Intro
 
@@ -510,6 +510,216 @@ Everything here is MIT licensed unless the repo says otherwise. A link back is a
 
 Please don't open a public issue. Use the repository's private vulnerability reporting, or email me.
 </details>
+```
+
+</details>
+
+## Upstream contributions
+
+A live count of pull requests merged into other people’s repositories, and the ones you are proudest of.
+
+#### Upstream contributions
+<a href="https://github.com/pulls?q=is%3Apr+author%3ATMHSDigital+is%3Amerged+-user%3ATMHSDigital"><img src="https://img.shields.io/github/issues-search?query=author%3ATMHSDigital%20is%3Apr%20is%3Amerged%20-user%3ATMHSDigital&label=upstream%20PRs%20merged&style=for-the-badge&color=8250DF&logo=git&logoColor=white" alt="Pull requests merged into other people's repositories"></a>
+
+| Project | What I changed |
+|---|---|
+| **example/http-client** | Retries now back off with jitter instead of hammering a struggling server ([#412](https://github.com/example/http-client/pull/412)) |
+| **example/docs-site** | Fixed search for queries with accents ([#88](https://github.com/example/docs-site/pull/88)) |
+| **example/cli-kit** | Added `--json` output to every command ([#1203](https://github.com/example/cli-kit/pull/1203)) |
+
+<sub>The count is live: it searches GitHub for merged pull requests you opened in repositories you don't own.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Upstream contributions
+<a href="https://github.com/pulls?q=is%3Apr+author%3AYOUR_HANDLE+is%3Amerged+-user%3AYOUR_HANDLE"><img src="https://img.shields.io/github/issues-search?query=author%3AYOUR_HANDLE%20is%3Apr%20is%3Amerged%20-user%3AYOUR_HANDLE&label=upstream%20PRs%20merged&style=for-the-badge&color=8250DF&logo=git&logoColor=white" alt="Pull requests merged into other people's repositories"></a>
+
+| Project | What I changed |
+|---|---|
+| **example/http-client** | Retries now back off with jitter instead of hammering a struggling server ([#412](https://github.com/example/http-client/pull/412)) |
+| **example/docs-site** | Fixed search for queries with accents ([#88](https://github.com/example/docs-site/pull/88)) |
+| **example/cli-kit** | Added `--json` output to every command ([#1203](https://github.com/example/cli-kit/pull/1203)) |
+
+<sub>The count is live: it searches GitHub for merged pull requests you opened in repositories you don't own.</sub>
+```
+
+</details>
+
+## Publications
+
+Papers with DOI, PDF and code badges, and a BibTeX entry behind a toggle.
+
+#### Publications
+1. **Faster incremental builds with content-addressed caches.** A. Author, Your Name. *Proceedings of an Example Workshop*, 2026.
+   [![DOI](https://img.shields.io/badge/DOI-10.0000%2Fexample.2026-1F6FEB?style=flat-square)](https://doi.org/10.0000/example.2026)
+   [![PDF](https://img.shields.io/badge/PDF-arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/0000.00000)
+   [![Code](https://img.shields.io/badge/code-REPO__ONE-181717?style=flat-square&logo=github)](https://github.com/TMHSDigital/Am-I-Hacked)
+2. **Measuring flakiness in large test suites.** Your Name. *Example Journal of Software*, 2025.
+   [![DOI](https://img.shields.io/badge/DOI-10.0000%2Fexample.2025-1F6FEB?style=flat-square)](https://doi.org/10.0000/example.2025)
+
+<details>
+<summary>Cite the 2026 paper</summary>
+
+```bibtex
+@inproceedings{name2026caches,
+  title     = {Faster incremental builds with content-addressed caches},
+  author    = {Author, A. and Name, Your},
+  booktitle = {Proceedings of an Example Workshop},
+  year      = {2026}
+}
+```
+
+</details>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Publications
+1. **Faster incremental builds with content-addressed caches.** A. Author, Your Name. *Proceedings of an Example Workshop*, 2026.
+   [![DOI](https://img.shields.io/badge/DOI-10.0000%2Fexample.2026-1F6FEB?style=flat-square)](https://doi.org/10.0000/example.2026)
+   [![PDF](https://img.shields.io/badge/PDF-arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/0000.00000)
+   [![Code](https://img.shields.io/badge/code-REPO__ONE-181717?style=flat-square&logo=github)](https://github.com/YOUR_HANDLE/REPO_ONE)
+2. **Measuring flakiness in large test suites.** Your Name. *Example Journal of Software*, 2025.
+   [![DOI](https://img.shields.io/badge/DOI-10.0000%2Fexample.2025-1F6FEB?style=flat-square)](https://doi.org/10.0000/example.2025)
+
+<details>
+<summary>Cite the 2026 paper</summary>
+
+```bibtex
+@inproceedings{name2026caches,
+  title     = {Faster incremental builds with content-addressed caches},
+  author    = {Author, A. and Name, Your},
+  booktitle = {Proceedings of an Example Workshop},
+  year      = {2026}
+}
+```
+
+</details>
+```
+
+</details>
+
+## What I use
+
+Editor, terminal, machine and keyboard in a two-column table, linked to your dotfiles.
+
+#### What I use
+| | |
+|---|---|
+| **Editor** | Neovim with a config small enough to read in one sitting ([dotfiles](https://github.com/TMHSDigital/dotfiles)) |
+| **Terminal** | WezTerm, tmux, zsh |
+| **Machine** | A five-year-old laptop and a home server under the desk |
+| **Keyboard** | Split, tented, 42 keys. Ask me about it only if you have an hour. |
+| **Fonts** | IBM Plex Mono for code, whatever the system gives me for everything else |
+
+<details>
+<summary>Source</summary>
+
+```md
+#### What I use
+| | |
+|---|---|
+| **Editor** | Neovim with a config small enough to read in one sitting ([dotfiles](https://github.com/YOUR_HANDLE/dotfiles)) |
+| **Terminal** | WezTerm, tmux, zsh |
+| **Machine** | A five-year-old laptop and a home server under the desk |
+| **Keyboard** | Split, tented, 42 keys. Ask me about it only if you have an hour. |
+| **Fonts** | IBM Plex Mono for code, whatever the system gives me for everything else |
+```
+
+</details>
+
+## Certifications
+
+Each certificate with its year and a link to the issuer’s verification page.
+
+#### Certifications
+| | | |
+|---|---|---|
+| ![Kubernetes](https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white) | Certified Kubernetes Administrator | 2026 · [verify](https://example.com/verify/cka) |
+| ![Linux](https://img.shields.io/badge/LFCS-FCC624?style=flat-square&logo=linux&logoColor=black) | Linux Foundation Certified System Administrator | 2025 · [verify](https://example.com/verify/lfcs) |
+| ![Terraform](https://img.shields.io/badge/Terraform%20Associate-844FBA?style=flat-square&logo=terraform&logoColor=white) | HashiCorp Terraform Associate | 2024 · [verify](https://example.com/verify/terraform) |
+
+<sub>Link each one to the issuer's verification page, so a reader can check it in one click.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Certifications
+| | | |
+|---|---|---|
+| ![Kubernetes](https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white) | Certified Kubernetes Administrator | 2026 · [verify](https://example.com/verify/cka) |
+| ![Linux](https://img.shields.io/badge/LFCS-FCC624?style=flat-square&logo=linux&logoColor=black) | Linux Foundation Certified System Administrator | 2025 · [verify](https://example.com/verify/lfcs) |
+| ![Terraform](https://img.shields.io/badge/Terraform%20Associate-844FBA?style=flat-square&logo=terraform&logoColor=white) | HashiCorp Terraform Associate | 2024 · [verify](https://example.com/verify/terraform) |
+
+<sub>Link each one to the issuer's verification page, so a reader can check it in one click.</sub>
+```
+
+</details>
+
+## Support my work
+
+Sponsor badges and what each amount pays for, with a way to help that costs nothing.
+
+#### Support my work
+Everything here is free and stays free. If it saved you time, these keep it maintained:
+
+<a href="https://github.com/sponsors/TMHSDigital"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
+<a href="https://opencollective.com/TMHSDigital"><img src="https://img.shields.io/badge/Open%20Collective-7FADF2?style=for-the-badge&logo=opencollective&logoColor=black" alt="Open Collective"></a>
+<a href="https://liberapay.com/TMHSDigital"><img src="https://img.shields.io/badge/Liberapay-F6C915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Liberapay"></a>
+
+- **$5 a month** pays for the CI minutes on the busiest project.
+- **$25 a month** buys a day each quarter for issues nobody else will pick up.
+- **Not in a position to give?** A bug report with steps to reproduce is worth just as much to me.
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Support my work
+Everything here is free and stays free. If it saved you time, these keep it maintained:
+
+<a href="https://github.com/sponsors/YOUR_HANDLE"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
+<a href="https://opencollective.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Open%20Collective-7FADF2?style=for-the-badge&logo=opencollective&logoColor=black" alt="Open Collective"></a>
+<a href="https://liberapay.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Liberapay-F6C915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Liberapay"></a>
+
+- **$5 a month** pays for the CI minutes on the busiest project.
+- **$25 a month** buys a day each quarter for issues nobody else will pick up.
+- **Not in a position to give?** A bug report with steps to reproduce is worth just as much to me.
+```
+
+</details>
+
+## Bookshelf
+
+What you are reading now and lately, one line of opinion on each.
+
+#### Bookshelf
+**Reading now**
+- *A Philosophy of Software Design*, John Ousterhout. Re-reading the chapter on deep modules every time I design an API.
+
+**Finished lately**
+- *Designing Data-Intensive Applications*, Martin Kleppmann. The one book I lend out and want back.
+- *The Mythical Man-Month*, Fred Brooks. Still right about adding people to a late project.
+
+<sub>Notes on everything I read go in [TMHSDigital/notes](https://github.com/TMHSDigital/notes).</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Bookshelf
+**Reading now**
+- *A Philosophy of Software Design*, John Ousterhout. Re-reading the chapter on deep modules every time I design an API.
+
+**Finished lately**
+- *Designing Data-Intensive Applications*, Martin Kleppmann. The one book I lend out and want back.
+- *The Mythical Man-Month*, Fred Brooks. Still right about adding people to a late project.
+
+<sub>Notes on everything I read go in [YOUR_HANDLE/notes](https://github.com/YOUR_HANDLE/notes).</sub>
 ```
 
 </details>
