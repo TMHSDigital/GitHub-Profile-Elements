@@ -17,7 +17,7 @@ Cards rendered by free public services. They are run by other people: public ins
 Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api?username=YOUR_HANDLE&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" alt="Stats card" width="420"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api?username=YOUR_HANDLE&show_icons=true&hide_border=true&theme=github_dark" alt="Stats card" width="420"></a>
 ```
 
 ## Stats card, light, no rank
@@ -27,7 +27,7 @@ Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stat
 Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api?username=YOUR_HANDLE&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;theme=default" alt="Stats card, light, no rank" width="420"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api?username=YOUR_HANDLE&show_icons=true&hide_rank=true&hide_border=true&theme=default" alt="Stats card, light, no rank" width="420"></a>
 ```
 
 ## Top languages, compact
@@ -37,7 +37,7 @@ Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stat
 Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_HANDLE&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" alt="Top languages, compact" width="340"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_HANDLE&layout=compact&hide_border=true&theme=github_dark" alt="Top languages, compact" width="340"></a>
 ```
 
 ## Pinned repo card
@@ -47,7 +47,7 @@ Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stat
 Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE/YOUR_REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_HANDLE&amp;repo=YOUR_REPO&amp;hide_border=true&amp;theme=github_dark" alt="Pinned repo card" width="400"></a>
+<a href="https://github.com/YOUR_HANDLE/YOUR_REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_HANDLE&repo=YOUR_REPO&hide_border=true&theme=github_dark" alt="Pinned repo card" width="400"></a>
 ```
 
 ## Contribution streak
@@ -57,7 +57,7 @@ Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stat
 Service: [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://streak-stats.demolab.com?user=YOUR_HANDLE&amp;theme=github-dark-blue&amp;hide_border=true" alt="Contribution streak" width="480"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://streak-stats.demolab.com?user=YOUR_HANDLE&theme=github-dark-blue&hide_border=true" alt="Contribution streak" width="480"></a>
 ```
 
 ## Profile summary
@@ -67,7 +67,7 @@ Service: [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-rea
 Service: [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_HANDLE&amp;theme=github_dark" alt="Profile summary" width="700"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_HANDLE&theme=github_dark" alt="Profile summary" width="700"></a>
 ```
 
 ## Repos per language
@@ -77,7 +77,7 @@ Service: [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-pro
 Service: [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_HANDLE&amp;theme=github_dark" alt="Repos per language" width="340"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_HANDLE&theme=github_dark" alt="Repos per language" width="340"></a>
 ```
 
 ## Commits by hour
@@ -87,7 +87,7 @@ Service: [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-pro
 Service: [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_HANDLE&amp;theme=github_dark&amp;utcOffset=-5" alt="Commits by hour" width="340"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_HANDLE&theme=github_dark&utcOffset=-5" alt="Commits by hour" width="340"></a>
 ```
 
 ## Contribution chart
@@ -107,7 +107,7 @@ Service: [ghchart](https://github.com/2016rshah/githubchart-api)
 Service: [skillicons.dev](https://github.com/tandpfun/skill-icons)
 
 ```html
-<a href="https://github.com/YOUR_HANDLE"><img src="https://skillicons.dev/icons?i=ts,py,go,rust,docker,linux,postgres,neovim&amp;perline=8" alt="Skill icon row" width="420"></a>
+<a href="https://github.com/YOUR_HANDLE"><img src="https://skillicons.dev/icons?i=ts,py,go,rust,docker,linux,postgres,neovim&perline=8" alt="Skill icon row" width="420"></a>
 ```
 
 ## Typing text (hosted)
@@ -117,7 +117,7 @@ Service: [skillicons.dev](https://github.com/tandpfun/skill-icons)
 Service: [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)
 
 ```html
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1200&amp;color=2F5BEA&amp;width=520&amp;lines=Writing+small+tools+that+last;Reading+other+people%27s+code" alt="Typing text (hosted)" width="520">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2F5BEA&width=520&lines=Writing+small+tools+that+last;Reading+other+people%27s+code" alt="Typing text (hosted)" width="520">
 ```
 
 ## Wave banner (hosted)
@@ -127,5 +127,5 @@ Service: [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)
 Service: [capsule-render](https://github.com/kyechan99/capsule-render)
 
 ```html
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2F5BEA,100:12B5A5&amp;height=160&amp;section=header&amp;text=Your%20Name&amp;fontColor=ffffff&amp;fontSize=48" alt="Wave banner (hosted)" width="900">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F5BEA,100:12B5A5&height=160&section=header&text=Your%20Name&fontColor=ffffff&fontSize=48" alt="Wave banner (hosted)" width="900">
 ```

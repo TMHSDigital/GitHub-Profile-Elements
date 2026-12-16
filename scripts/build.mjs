@@ -50,8 +50,8 @@ function badgeUrl({ label, color, logo, logoColor, style = 'for-the-badge' }) {
 
 const mdImg = (alt, url, link) => (link ? `[![${alt}](${url})](${link})` : `![${alt}](${url})`);
 const htmlImg = (alt, url, link, extra = '') => {
-  const img = `<img src="${url.replace(/&/g, '&amp;')}" alt="${alt}"${extra}>`;
-  return link ? `<a href="${link.replace(/&/g, '&amp;')}">${img}</a>` : img;
+  const img = `<img src="${url}" alt="${alt}"${extra}>`;
+  return link ? `<a href="${link}">${img}</a>` : img;
 };
 
 const elements = []; // everything the site shows
@@ -243,8 +243,8 @@ write('assets/repo-header.svg', GENERATORS['header-blueprint']({ name: 'GitHub P
 /* ---------- site data ---------- */
 
 mkdirSync(p('site'), { recursive: true });
-copyFileSync(p('src/svg.mjs'), p('site/svg.mjs'));
-const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('(PAGES)', '(#headers)') })),
+copyFileSync(p('src/svg.mjs'), p('site/svg.js'));
+const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('the [gallery site](PAGES)', 'the [builder at the top of this page](#builder)').replace('on the gallery site', 'with the builder at the top of this page') })),
   { key: 'layouts', title: 'Complete profile layouts', intro: 'Whole profile READMEs to start from. Copy one into the README of the repository named after your username.' }];
 write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.DEMO_USER, categories, elements }, null, 1));
 
