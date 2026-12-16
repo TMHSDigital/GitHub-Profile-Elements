@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster."><title>Your Name: I build small tools that make other people faster.</title>
+<defs>
+  <pattern id="minor" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#D5DDE8" stroke-width="0.6"/></pattern>
+  <pattern id="major" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#minor)"/><path d="M100 0H0V100" fill="none" stroke="#D5DDE8" stroke-width="1.2"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="10" fill="#F6F8FB"/>
+<rect width="1200" height="300" rx="10" fill="url(#major)" opacity="0.9"/>
+<g stroke="#2F5BEA" stroke-width="1.2" fill="none">
+  <path d="M80 78V122M487.63360000000006 78V122"/>
+  <path d="M80 92H487.63360000000006"/>
+  <path d="M90 87L80 92L90 97M477.63360000000006 87L487.63360000000006 92L477.63360000000006 97"/>
+</g>
+<rect x="221.81680000000006" y="81" width="123.99999999999999" height="22" fill="#F6F8FB"/>
+<text x="283.81680000000006" y="97" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#2F5BEA">@your-handle</text>
+<text x="80" y="182" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="700" fill="#18212F">Your Name</text>
+<text x="80" y="226" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#5A6B82">I build small tools that make other people faster.</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5A6B82">
+  <rect x="860" y="196" width="300" height="72" fill="#F6F8FB" stroke="#2F5BEA" stroke-width="1"/>
+  <path d="M860 220H1160M860 244H1160M1010 196V268" stroke="#2F5BEA" stroke-width="0.8"/>
+  <text x="870" y="212">DRAWN BY</text><text x="1020" y="212" fill="#18212F">your-handle</text>
+  <text x="870" y="236">PART</text><text x="1020" y="236" fill="#18212F">PROFILE README</text>
+  <text x="870" y="260">SHEET</text><text x="1020" y="260" fill="#18212F">1 OF 1</text>
+</g>
+</svg>

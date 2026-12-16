@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Your Name: I build small tools that make other people faster."><title>Your Name: I build small tools that make other people faster.</title>
+<style>.cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1200" height="300" rx="12" fill="#0F1A2B"/>
+<path d="M0 12a12 12 0 0 1 12-12h1176a12 12 0 0 1 12 12v26H0z" fill="#14223A"/>
+<g fill="#26364F"><circle cx="26" cy="19" r="6"/><circle cx="46" cy="19" r="6"/><circle cx="66" cy="19" r="6"/></g>
+<text x="600" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8A9BB4">zsh: ~/profile</text>
+<text x="64" y="84" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20"><tspan fill="#3FD0B6">your-handle</tspan><tspan fill="#8A9BB4">:~$ </tspan><tspan fill="#E8EEF7">whoami</tspan></text>
+<text x="64" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="44" font-weight="700" fill="#E8EEF7">Your Name</text>
+<text x="64" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20"><tspan fill="#3FD0B6">your-handle</tspan><tspan fill="#8A9BB4">:~$ </tspan><tspan fill="#E8EEF7">cat about.txt</tspan></text>
+<text x="64" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" fill="#8A9BB4">I build small tools that make other people faster.</text>
+<text x="64" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20"><tspan fill="#3FD0B6">your-handle</tspan><tspan fill="#8A9BB4">:~$ </tspan></text>
+<rect class="cur" x="246" y="251" width="11" height="22" fill="#5B8CFF"/>
+</svg>
