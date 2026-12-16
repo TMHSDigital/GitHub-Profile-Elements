@@ -262,7 +262,7 @@ const svgSize = (text) => {
   return w && h ? [Math.round(w), Math.round(h)] : null;
 };
 const MAKER_DEFAULT = 'https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&logo=githubactions&logoColor=white';
-const renderedImgs = elements.flatMap((e) => [...(e.rendered || '').matchAll(/<img [^>]*?src="(https:\/\/img\.shields\.io\/[^"]+)"/g)].map((m) => m[1].replace(/&amp;/g, '&')));
+const renderedImgs = elements.flatMap((e) => [...(e.rendered || '').matchAll(/<img [^>]*?src="(https:\/\/[^"]+)"/g)].map((m) => m[1].replace(/&amp;/g, '&')));
 const wanted = [...new Set([...elements.flatMap((e) => [e.preview, ...(e.themes || []).map((t) => t.url)]), ...renderedImgs, MAKER_DEFAULT, `${C.RAW}/assets/headers/header-blueprint-night.svg`].filter(Boolean))];
 const sizes = {};
 const missing = [];

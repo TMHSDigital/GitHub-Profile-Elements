@@ -69,7 +69,12 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
     .replace(/<img ([^>]*?)src="([^"]+)"([^>]*)>/g, (m, pre, src, post) => {
       const url = src.replace(/&amp;/g, '&');
       // Size badges that carry no size of their own, so they don't shift the page as they load.
-      const size = /\b(width|height)=/.test(pre + post) ? '' : dims(url);
+      const attrs = pre + post;
+      const d = sizes[url];
+      let size = '';
+      if (!/\b(width|height)=/.test(attrs)) size = dims(url);
+      else if (d && !/\bheight=/.test(attrs)) size = ` style="aspect-ratio:${d[0]}/${d[1]};height:auto"`; // width only, e.g. width="100%"
+
       return `<img ${pre}src="${esc(local(url))}"${post}${size} loading="lazy" decoding="async">`;
     })
     .replace(/<source ([^>]*?)media="([^"]*prefers-color-scheme:\s*(dark|light)[^"]*)"([^>]*?)srcset="([^"]+)"/g,
