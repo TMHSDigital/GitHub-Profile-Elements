@@ -43,11 +43,15 @@
 
 <main>
   <section class="builder" id="builder" aria-labelledby="builder-title">
-    <div class="builder-copy">
-      <h1 id="builder-title">Parts for the README on your GitHub profile.</h1>
-      <p class="lede">466 elements: badges, stats cards, banners, dividers, animations and whole layouts, each with a live preview and a snippet to paste. Start with a header that has your name on it.</p>
-
-      <form class="builder-form" id="builder-form" autocomplete="off" aria-label="Customize an SVG">
+    <p class="site-line">Badges, banners, cards and whole templates for your GitHub profile README. See each one the way GitHub shows it, then copy it.</p>
+    <div class="sheet">
+      <div class="sheet-view">
+        <div class="stage stage-lg" id="builder-stage">
+          <div class="builder-preview is-header" id="builder-preview"><img src="assets/headers/header-blueprint-night.svg" alt="Live preview of your header" width="1200" height="300" fetchpriority="high"></div>
+        </div>
+      </div>
+      <form class="titleblock" id="builder-form" autocomplete="off" aria-labelledby="builder-title">
+        <h1 id="builder-title">Put your name on a header</h1>
         <label class="field field-design">
           <span>Design</span>
           <select id="f-design"><optgroup label="Headers"><option value="header-blueprint" selected>Blueprint</option><option value="header-contour">Contour</option><option value="header-shell">Shell session</option><option value="header-signal">Signal</option><option value="header-spectrum">Spectrum</option><option value="header-punchcard">Punch card</option><option value="header-skyline">Skyline</option><option value="header-receipt">Receipt</option><option value="header-transit">Transit line</option><option value="header-keycaps">Keycaps</option><option value="header-diff">Diff</option><option value="header-postmark">Postmark</option><option value="header-crossword">Crossword</option><option value="header-saveslot">Save file</option><option value="header-label">Label tape</option><option value="header-swatch">Paint chip</option></optgroup><optgroup label="Animated"><option value="anim-typing">Typed lines</option><option value="anim-available">Availability pill</option><option value="anim-marquee">Stack marquee</option><option value="anim-equalizer">Now playing</option><option value="anim-progress">Learning meter</option><option value="anim-buildlog">Build log</option><option value="anim-uptime">Uptime bars</option><option value="anim-radar">Radar</option><option value="anim-splitflap">Split-flap board</option><option value="anim-kanban">Kanban</option><option value="anim-focus">Focus timer</option><option value="anim-blocks">Falling blocks</option><option value="anim-pullrequest">Pull request</option><option value="anim-odometer">Odometer</option></optgroup></select>
@@ -58,18 +62,12 @@
           <label class="field"><span>GitHub handle</span><input type="text" spellcheck="false" value="your-handle" data-key="handle" data-type="text"></label>
           <label class="field"><span>One line about you</span><input type="text" spellcheck="false" value="I build small tools that make other people faster." data-key="tagline" data-type="text"></label>
         </div>
+        <div class="builder-actions">
+          <button type="button" class="btn btn-primary" id="b-download">Download SVG</button>
+          <button type="button" class="btn" id="b-copy">Copy Markdown</button>
+        </div>
+        <p class="hint">Save it in your profile repository as <code id="b-path">assets/header-blueprint.svg</code>, then paste the Markdown.</p>
       </form>
-    </div>
-
-    <div class="builder-stage">
-      <div class="stage stage-lg" id="builder-stage">
-        <div class="builder-preview is-header" id="builder-preview"><img src="assets/headers/header-blueprint-night.svg" alt="Live preview of your header" width="1200" height="300" fetchpriority="high"></div>
-      </div>
-      <div class="builder-actions">
-        <button type="button" class="btn btn-primary" id="b-download">Download SVG</button>
-        <button type="button" class="btn" id="b-copy">Copy Markdown</button>
-        <p class="hint">Save the file in your profile repository as <code id="b-path">assets/header-blueprint.svg</code>, then paste the Markdown.</p>
-      </div>
     </div>
   </section>
 

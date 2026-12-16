@@ -43,11 +43,15 @@
 
 <main>
   <section class="builder" id="builder" aria-labelledby="builder-title">
-    <div class="builder-copy">
-      <h1 id="builder-title">Parts for the README on your GitHub profile.</h1>
-      <p class="lede"><!--COUNT--> elements: badges, stats cards, banners, dividers, animations and whole layouts, each with a live preview and a snippet to paste. Start with a header that has your name on it.</p>
-
-      <form class="builder-form" id="builder-form" autocomplete="off" aria-label="Customize an SVG">
+    <p class="site-line">Badges, banners, cards and whole templates for your GitHub profile README. See each one the way GitHub shows it, then copy it.</p>
+    <div class="sheet">
+      <div class="sheet-view">
+        <div class="stage stage-lg" id="builder-stage">
+          <div class="builder-preview is-header" id="builder-preview"><!--BUILDER-IMG--></div>
+        </div>
+      </div>
+      <form class="titleblock" id="builder-form" autocomplete="off" aria-labelledby="builder-title">
+        <h1 id="builder-title">Put your name on a header</h1>
         <label class="field field-design">
           <span>Design</span>
           <select id="f-design"><!--DESIGNS--></select>
@@ -58,18 +62,12 @@
           <label class="field"><span>GitHub handle</span><input type="text" spellcheck="false" value="your-handle" data-key="handle" data-type="text"></label>
           <label class="field"><span>One line about you</span><input type="text" spellcheck="false" value="I build small tools that make other people faster." data-key="tagline" data-type="text"></label>
         </div>
+        <div class="builder-actions">
+          <button type="button" class="btn btn-primary" id="b-download">Download SVG</button>
+          <button type="button" class="btn" id="b-copy">Copy Markdown</button>
+        </div>
+        <p class="hint">Save it in your profile repository as <code id="b-path">assets/header-blueprint.svg</code>, then paste the Markdown.</p>
       </form>
-    </div>
-
-    <div class="builder-stage">
-      <div class="stage stage-lg" id="builder-stage">
-        <div class="builder-preview is-header" id="builder-preview"><!--BUILDER-IMG--></div>
-      </div>
-      <div class="builder-actions">
-        <button type="button" class="btn btn-primary" id="b-download">Download SVG</button>
-        <button type="button" class="btn" id="b-copy">Copy Markdown</button>
-        <p class="hint">Save the file in your profile repository as <code id="b-path">assets/header-blueprint.svg</code>, then paste the Markdown.</p>
-      </div>
     </div>
   </section>
 
