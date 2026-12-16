@@ -146,7 +146,7 @@ if ('IntersectionObserver' in window) {
   let next = 0;
   const step = (deadline) => {
     let n = 0;
-    while (next < tiles.length && n < 24 && deadline.timeRemaining() > 2) { release(tiles[next++]); n++; }
+    while (next < tiles.length && n < 24 && deadline.timeRemaining() > 2) { const t = tiles[next++]; release(t); near.unobserve(t); n++; }
     if (next < tiles.length) idle(step);
     else { near.disconnect(); document.documentElement.classList.add('ready'); }
   };
