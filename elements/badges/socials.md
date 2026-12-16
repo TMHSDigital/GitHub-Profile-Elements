@@ -7,7 +7,7 @@ Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#socials)
 
 <details>
-<summary>All 44 at a glance</summary>
+<summary>All 53 at a glance</summary>
 <br>
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -54,12 +54,21 @@ Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR
 ![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)
 ![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)
 ![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)
+![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
+![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=black)
+![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)
+![Open Collective](https://img.shields.io/badge/Open%20Collective-7FADF2?style=for-the-badge&logo=opencollective&logoColor=black)
+![Liberapay](https://img.shields.io/badge/Liberapay-F6C915?style=for-the-badge&logo=liberapay&logoColor=black)
+![Patreon](https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white)
+![Hackaday.io](https://img.shields.io/badge/Hackaday.io-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white)
+![Printables](https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white)
 
 </details>
 
 ## Contents
 
-[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website) · [Codeberg](#codeberg) · [itch.io](#itchio) · [Steam](#steam) · [Spotify](#spotify) · [Product Hunt](#product-hunt) · [Hacker News](#hacker-news) · [npm](#npm) · [PyPI](#pypi) · [Docker Hub](#docker-hub) · [Hugging Face](#hugging-face) · [ORCID](#orcid) · [Google Scholar](#google-scholar) · [Exercism](#exercism) · [Codewars](#codewars) · [Codeforces](#codeforces) · [Matrix](#matrix)
+[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website) · [Codeberg](#codeberg) · [itch.io](#itchio) · [Steam](#steam) · [Spotify](#spotify) · [Product Hunt](#product-hunt) · [Hacker News](#hacker-news) · [npm](#npm) · [PyPI](#pypi) · [Docker Hub](#docker-hub) · [Hugging Face](#hugging-face) · [ORCID](#orcid) · [Google Scholar](#google-scholar) · [Exercism](#exercism) · [Codewars](#codewars) · [Codeforces](#codeforces) · [Matrix](#matrix) · [Google Play](#google-play) · [App Store](#app-store) · [ResearchGate](#researchgate) · [arXiv](#arxiv) · [Open Collective](#open-collective) · [Liberapay](#liberapay) · [Patreon](#patreon) · [Hackaday.io](#hackadayio) · [Printables](#printables)
 
 ## GitHub
 
@@ -413,4 +422,76 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 [![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@YOUR_HANDLE:matrix.org)
+```
+
+## Google Play
+
+![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)
+
+```md
+[![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=YOUR_ID)
+```
+
+## App Store
+
+![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
+
+```md
+[![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/developer/YOUR_ID)
+```
+
+## ResearchGate
+
+![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=black)
+
+```md
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=black)](https://www.researchgate.net/profile/YOUR_HANDLE)
+```
+
+## arXiv
+
+![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)
+
+```md
+[![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/a/YOUR_ID)
+```
+
+## Open Collective
+
+![Open Collective](https://img.shields.io/badge/Open%20Collective-7FADF2?style=for-the-badge&logo=opencollective&logoColor=black)
+
+```md
+[![Open Collective](https://img.shields.io/badge/Open%20Collective-7FADF2?style=for-the-badge&logo=opencollective&logoColor=black)](https://opencollective.com/YOUR_HANDLE)
+```
+
+## Liberapay
+
+![Liberapay](https://img.shields.io/badge/Liberapay-F6C915?style=for-the-badge&logo=liberapay&logoColor=black)
+
+```md
+[![Liberapay](https://img.shields.io/badge/Liberapay-F6C915?style=for-the-badge&logo=liberapay&logoColor=black)](https://liberapay.com/YOUR_HANDLE)
+```
+
+## Patreon
+
+![Patreon](https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white)
+
+```md
+[![Patreon](https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/YOUR_HANDLE)
+```
+
+## Hackaday.io
+
+![Hackaday.io](https://img.shields.io/badge/Hackaday.io-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white)
+
+```md
+[![Hackaday.io](https://img.shields.io/badge/Hackaday.io-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white)](https://hackaday.io/YOUR_HANDLE)
+```
+
+## Printables
+
+![Printables](https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white)
+
+```md
+[![Printables](https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white)](https://www.printables.com/@YOUR_HANDLE)
 ```

@@ -7,7 +7,7 @@ Frameworks, runtimes, engines and libraries.
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#frameworks)
 
 <details>
-<summary>All 48 at a glance</summary>
+<summary>All 56 at a glance</summary>
 <br>
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -58,12 +58,20 @@ Frameworks, runtimes, engines and libraries.
 ![Phaser](https://img.shields.io/badge/Phaser-8A2BE2?style=for-the-badge)
 ![Bevy](https://img.shields.io/badge/Bevy-232326?style=for-the-badge&logo=bevy&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Remix](https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white)
+![raylib](https://img.shields.io/badge/raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)
+![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white)
 
 </details>
 
 ## Contents
 
-[React](#react) · [Next.js](#nextjs) · [Vue.js](#vuejs) · [Nuxt](#nuxt) · [Svelte](#svelte) · [Angular](#angular) · [Astro](#astro) · [SolidJS](#solidjs) · [htmx](#htmx) · [Node.js](#nodejs) · [Deno](#deno) · [Bun](#bun) · [Express](#express) · [NestJS](#nestjs) · [Fastify](#fastify) · [Django](#django) · [Flask](#flask) · [FastAPI](#fastapi) · [Rails](#rails) · [Laravel](#laravel) · [Spring](#spring) · [.NET](#net) · [Tailwind CSS](#tailwind-css) · [Bootstrap](#bootstrap) · [Electron](#electron) · [Tauri](#tauri) · [Flutter](#flutter) · [React Native](#react-native) · [Expo](#expo) · [Three.js](#threejs) · [PyTorch](#pytorch) · [TensorFlow](#tensorflow) · [Godot](#godot) · [Unity](#unity) · [Unreal Engine](#unreal-engine) · [Qt](#qt) · [Hono](#hono) · [Phoenix](#phoenix) · [Gin](#gin) · [Prisma](#prisma) · [Jupyter](#jupyter) · [pandas](#pandas) · [NumPy](#numpy) · [scikit-learn](#scikit-learn) · [LangChain](#langchain) · [Phaser](#phaser) · [Bevy](#bevy) · [Ionic](#ionic)
+[React](#react) · [Next.js](#nextjs) · [Vue.js](#vuejs) · [Nuxt](#nuxt) · [Svelte](#svelte) · [Angular](#angular) · [Astro](#astro) · [SolidJS](#solidjs) · [htmx](#htmx) · [Node.js](#nodejs) · [Deno](#deno) · [Bun](#bun) · [Express](#express) · [NestJS](#nestjs) · [Fastify](#fastify) · [Django](#django) · [Flask](#flask) · [FastAPI](#fastapi) · [Rails](#rails) · [Laravel](#laravel) · [Spring](#spring) · [.NET](#net) · [Tailwind CSS](#tailwind-css) · [Bootstrap](#bootstrap) · [Electron](#electron) · [Tauri](#tauri) · [Flutter](#flutter) · [React Native](#react-native) · [Expo](#expo) · [Three.js](#threejs) · [PyTorch](#pytorch) · [TensorFlow](#tensorflow) · [Godot](#godot) · [Unity](#unity) · [Unreal Engine](#unreal-engine) · [Qt](#qt) · [Hono](#hono) · [Phoenix](#phoenix) · [Gin](#gin) · [Prisma](#prisma) · [Jupyter](#jupyter) · [pandas](#pandas) · [NumPy](#numpy) · [scikit-learn](#scikit-learn) · [LangChain](#langchain) · [Phaser](#phaser) · [Bevy](#bevy) · [Ionic](#ionic) · [Jetpack Compose](#jetpack-compose) · [Remix](#remix) · [raylib](#raylib) · [ROS](#ros) · [Polars](#polars) · [Streamlit](#streamlit) · [Apache Spark](#apache-spark) · [Quarto](#quarto)
 
 ## React
 
@@ -449,4 +457,68 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+```
+
+## Jetpack Compose
+
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+
+```md
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+```
+
+## Remix
+
+![Remix](https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white)
+
+```md
+![Remix](https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white)
+```
+
+## raylib
+
+![raylib](https://img.shields.io/badge/raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)
+
+```md
+![raylib](https://img.shields.io/badge/raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)
+```
+
+## ROS
+
+![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+
+```md
+![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+```
+
+## Polars
+
+![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white)
+
+```md
+![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white)
+```
+
+## Streamlit
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+```md
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+```
+
+## Apache Spark
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+
+```md
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+```
+
+## Quarto
+
+![Quarto](https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white)
+
+```md
+![Quarto](https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white)
 ```

@@ -7,7 +7,7 @@ Programming and markup languages. Brand colors from each project; logos from Sim
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#languages)
 
 <details>
-<summary>All 42 at a glance</summary>
+<summary>All 54 at a glance</summary>
 <br>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -52,12 +52,24 @@ Programming and markup languages. Brand colors from each project; logos from Sim
 ![Gleam](https://img.shields.io/badge/Gleam-FFAFF3?style=for-the-badge&logo=gleam&logoColor=black)
 ![Crystal](https://img.shields.io/badge/Crystal-000000?style=for-the-badge&logo=crystal&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
+![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge)
+![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
+![Elm](https://img.shields.io/badge/Elm-1293D8?style=for-the-badge&logo=elm&logoColor=white)
+![Nim](https://img.shields.io/badge/Nim-FFE953?style=for-the-badge&logo=nim&logoColor=black)
+![Racket](https://img.shields.io/badge/Racket-9F1D20?style=for-the-badge&logo=racket&logoColor=white)
+![Common Lisp](https://img.shields.io/badge/Common%20Lisp-000000?style=for-the-badge&logo=commonlisp&logoColor=white)
+![Haxe](https://img.shields.io/badge/Haxe-EA8220?style=for-the-badge&logo=haxe&logoColor=white)
+![Ada](https://img.shields.io/badge/Ada-02F88C?style=for-the-badge&logo=ada&logoColor=black)
+![Odin](https://img.shields.io/badge/Odin-3882D2?style=for-the-badge&logo=odin&logoColor=white)
+![Typst](https://img.shields.io/badge/Typst-239DAD?style=for-the-badge&logo=typst&logoColor=white)
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white)
 
 </details>
 
 ## Contents
 
-[JavaScript](#javascript) · [TypeScript](#typescript) · [Python](#python) · [Go](#go) · [Rust](#rust) · [C](#c) · [C++](#c-1) · [C#](#c-2) · [Java](#java) · [Kotlin](#kotlin) · [Swift](#swift) · [Dart](#dart) · [Ruby](#ruby) · [PHP](#php) · [Lua](#lua) · [R](#r) · [Julia](#julia) · [Scala](#scala) · [Elixir](#elixir) · [Haskell](#haskell) · [Zig](#zig) · [OCaml](#ocaml) · [Clojure](#clojure) · [Perl](#perl) · [Bash](#bash) · [PowerShell](#powershell) · [HTML5](#html5) · [CSS](#css) · [Sass](#sass) · [SQL](#sql) · [GDScript](#gdscript) · [Solidity](#solidity) · [Markdown](#markdown) · [LaTeX](#latex) · [Fortran](#fortran) · [Erlang](#erlang) · [F#](#f) · [Nix](#nix) · [WebAssembly](#webassembly) · [Gleam](#gleam) · [Crystal](#crystal) · [Assembly](#assembly)
+[JavaScript](#javascript) · [TypeScript](#typescript) · [Python](#python) · [Go](#go) · [Rust](#rust) · [C](#c) · [C++](#c-1) · [C#](#c-2) · [Java](#java) · [Kotlin](#kotlin) · [Swift](#swift) · [Dart](#dart) · [Ruby](#ruby) · [PHP](#php) · [Lua](#lua) · [R](#r) · [Julia](#julia) · [Scala](#scala) · [Elixir](#elixir) · [Haskell](#haskell) · [Zig](#zig) · [OCaml](#ocaml) · [Clojure](#clojure) · [Perl](#perl) · [Bash](#bash) · [PowerShell](#powershell) · [HTML5](#html5) · [CSS](#css) · [Sass](#sass) · [SQL](#sql) · [GDScript](#gdscript) · [Solidity](#solidity) · [Markdown](#markdown) · [LaTeX](#latex) · [Fortran](#fortran) · [Erlang](#erlang) · [F#](#f) · [Nix](#nix) · [WebAssembly](#webassembly) · [Gleam](#gleam) · [Crystal](#crystal) · [Assembly](#assembly) · [MATLAB](#matlab) · [Objective-C](#objective-c) · [Groovy](#groovy) · [Elm](#elm) · [Nim](#nim) · [Racket](#racket) · [Common Lisp](#common-lisp) · [Haxe](#haxe) · [Ada](#ada) · [Odin](#odin) · [Typst](#typst) · [MicroPython](#micropython)
 
 ## JavaScript
 
@@ -397,4 +409,104 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 ![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
+```
+
+## MATLAB
+
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
+
+Simple Icons has no logo for this brand, so the badge is text only.
+
+```md
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
+```
+
+## Objective-C
+
+![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge)
+
+Simple Icons has no logo for this brand, so the badge is text only.
+
+```md
+![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge)
+```
+
+## Groovy
+
+![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
+
+```md
+![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
+```
+
+## Elm
+
+![Elm](https://img.shields.io/badge/Elm-1293D8?style=for-the-badge&logo=elm&logoColor=white)
+
+```md
+![Elm](https://img.shields.io/badge/Elm-1293D8?style=for-the-badge&logo=elm&logoColor=white)
+```
+
+## Nim
+
+![Nim](https://img.shields.io/badge/Nim-FFE953?style=for-the-badge&logo=nim&logoColor=black)
+
+```md
+![Nim](https://img.shields.io/badge/Nim-FFE953?style=for-the-badge&logo=nim&logoColor=black)
+```
+
+## Racket
+
+![Racket](https://img.shields.io/badge/Racket-9F1D20?style=for-the-badge&logo=racket&logoColor=white)
+
+```md
+![Racket](https://img.shields.io/badge/Racket-9F1D20?style=for-the-badge&logo=racket&logoColor=white)
+```
+
+## Common Lisp
+
+![Common Lisp](https://img.shields.io/badge/Common%20Lisp-000000?style=for-the-badge&logo=commonlisp&logoColor=white)
+
+```md
+![Common Lisp](https://img.shields.io/badge/Common%20Lisp-000000?style=for-the-badge&logo=commonlisp&logoColor=white)
+```
+
+## Haxe
+
+![Haxe](https://img.shields.io/badge/Haxe-EA8220?style=for-the-badge&logo=haxe&logoColor=white)
+
+```md
+![Haxe](https://img.shields.io/badge/Haxe-EA8220?style=for-the-badge&logo=haxe&logoColor=white)
+```
+
+## Ada
+
+![Ada](https://img.shields.io/badge/Ada-02F88C?style=for-the-badge&logo=ada&logoColor=black)
+
+```md
+![Ada](https://img.shields.io/badge/Ada-02F88C?style=for-the-badge&logo=ada&logoColor=black)
+```
+
+## Odin
+
+![Odin](https://img.shields.io/badge/Odin-3882D2?style=for-the-badge&logo=odin&logoColor=white)
+
+```md
+![Odin](https://img.shields.io/badge/Odin-3882D2?style=for-the-badge&logo=odin&logoColor=white)
+```
+
+## Typst
+
+![Typst](https://img.shields.io/badge/Typst-239DAD?style=for-the-badge&logo=typst&logoColor=white)
+
+```md
+![Typst](https://img.shields.io/badge/Typst-239DAD?style=for-the-badge&logo=typst&logoColor=white)
+```
+
+## MicroPython
+
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white)
+
+```md
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white)
 ```

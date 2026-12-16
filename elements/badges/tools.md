@@ -7,7 +7,7 @@ Editors, databases, clouds, build tools and hardware.
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#tools)
 
 <details>
-<summary>All 72 at a glance</summary>
+<summary>All 107 at a glance</summary>
 <br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -82,12 +82,47 @@ Editors, databases, clouds, build tools and hardware.
 ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Bazel](https://img.shields.io/badge/Bazel-43A047?style=for-the-badge&logo=bazel&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-418FDE?style=for-the-badge&logo=freecad&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
+![GNU Emacs](https://img.shields.io/badge/GNU%20Emacs-7F5AB6?style=for-the-badge&logo=gnuemacs&logoColor=white)
+![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+![K3s](https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
+![Flux](https://img.shields.io/badge/Flux-5468FF?style=for-the-badge&logo=flux&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white)
+![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)
+![Renovate](https://img.shields.io/badge/Renovate-308BE3?style=for-the-badge&logo=renovate&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white)
+![Zotero](https://img.shields.io/badge/Zotero-CC2936?style=for-the-badge&logo=zotero&logoColor=white)
+![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
 
 </details>
 
 ## Contents
 
-[Git](#git) · [GitHub](#github) · [GitLab](#gitlab) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [npm](#npm) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Hugging Face](#hugging-face) · [Ollama](#ollama) · [Claude](#claude) · [Zed](#zed) · [tmux](#tmux) · [Zsh](#zsh) · [Podman](#podman) · [Helm](#helm) · [Argo](#argo) · [Jenkins](#jenkins) · [Sentry](#sentry) · [Proxmox](#proxmox) · [Home Assistant](#home-assistant) · [DuckDB](#duckdb) · [ClickHouse](#clickhouse) · [Kafka](#kafka) · [RabbitMQ](#rabbitmq) · [Elasticsearch](#elasticsearch) · [DigitalOcean](#digitalocean) · [Hetzner](#hetzner) · [Fly.io](#flyio) · [Kali Linux](#kali-linux) · [Wireshark](#wireshark) · [Burp Suite](#burp-suite) · [Aseprite](#aseprite) · [GitHub Copilot](#github-copilot) · [Cursor](#cursor)
+[Git](#git) · [GitHub](#github) · [GitLab](#gitlab) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [npm](#npm) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Hugging Face](#hugging-face) · [Ollama](#ollama) · [Claude](#claude) · [Zed](#zed) · [tmux](#tmux) · [Zsh](#zsh) · [Podman](#podman) · [Helm](#helm) · [Argo](#argo) · [Jenkins](#jenkins) · [Sentry](#sentry) · [Proxmox](#proxmox) · [Home Assistant](#home-assistant) · [DuckDB](#duckdb) · [ClickHouse](#clickhouse) · [Kafka](#kafka) · [RabbitMQ](#rabbitmq) · [Elasticsearch](#elasticsearch) · [DigitalOcean](#digitalocean) · [Hetzner](#hetzner) · [Fly.io](#flyio) · [Kali Linux](#kali-linux) · [Wireshark](#wireshark) · [Burp Suite](#burp-suite) · [Aseprite](#aseprite) · [GitHub Copilot](#github-copilot) · [Cursor](#cursor) · [Android](#android) · [Xcode](#xcode) · [Android Studio](#android-studio) · [Fastlane](#fastlane) · [Gradle](#gradle) · [CMake](#cmake) · [Bazel](#bazel) · [PlatformIO](#platformio) · [ESP32](#esp32) · [STM32](#stm32) · [KiCad](#kicad) · [FreeCAD](#freecad) · [Fedora](#fedora) · [NixOS](#nixos) · [Vim](#vim) · [GNU Emacs](#gnu-emacs) · [Pulumi](#pulumi) · [OpenTofu](#opentofu) · [Vault](#vault) · [OpenTelemetry](#opentelemetry) · [Datadog](#datadog) · [PagerDuty](#pagerduty) · [Istio](#istio) · [K3s](#k3s) · [Flux](#flux) · [Trivy](#trivy) · [Dependabot](#dependabot) · [Renovate](#renovate) · [Cloudflare Workers](#cloudflare-workers) · [Apache Airflow](#apache-airflow) · [Snowflake](#snowflake) · [Jira](#jira) · [Mermaid](#mermaid) · [Zotero](#zotero) · [Overleaf](#overleaf)
 
 ## Git
 
@@ -663,4 +698,284 @@ Editors, databases, clouds, build tools and hardware.
 
 ```md
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+```
+
+## Android
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+
+```md
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+```
+
+## Xcode
+
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+
+```md
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+```
+
+## Android Studio
+
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
+
+```md
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
+```
+
+## Fastlane
+
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
+
+```md
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
+```
+
+## Gradle
+
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+
+```md
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+```
+
+## CMake
+
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+
+```md
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+```
+
+## Bazel
+
+![Bazel](https://img.shields.io/badge/Bazel-43A047?style=for-the-badge&logo=bazel&logoColor=white)
+
+```md
+![Bazel](https://img.shields.io/badge/Bazel-43A047?style=for-the-badge&logo=bazel&logoColor=white)
+```
+
+## PlatformIO
+
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
+
+```md
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
+```
+
+## ESP32
+
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+
+```md
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+```
+
+## STM32
+
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+
+```md
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+```
+
+## KiCad
+
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+
+```md
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+```
+
+## FreeCAD
+
+![FreeCAD](https://img.shields.io/badge/FreeCAD-418FDE?style=for-the-badge&logo=freecad&logoColor=white)
+
+```md
+![FreeCAD](https://img.shields.io/badge/FreeCAD-418FDE?style=for-the-badge&logo=freecad&logoColor=white)
+```
+
+## Fedora
+
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+
+```md
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+```
+
+## NixOS
+
+![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+
+```md
+![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+```
+
+## Vim
+
+![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
+
+```md
+![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
+```
+
+## GNU Emacs
+
+![GNU Emacs](https://img.shields.io/badge/GNU%20Emacs-7F5AB6?style=for-the-badge&logo=gnuemacs&logoColor=white)
+
+```md
+![GNU Emacs](https://img.shields.io/badge/GNU%20Emacs-7F5AB6?style=for-the-badge&logo=gnuemacs&logoColor=white)
+```
+
+## Pulumi
+
+![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
+
+```md
+![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
+```
+
+## OpenTofu
+
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+
+```md
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+```
+
+## Vault
+
+![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black)
+
+```md
+![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black)
+```
+
+## OpenTelemetry
+
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+
+```md
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+```
+
+## Datadog
+
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+
+```md
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+```
+
+## PagerDuty
+
+![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
+
+```md
+![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
+```
+
+## Istio
+
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+
+```md
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+```
+
+## K3s
+
+![K3s](https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
+
+```md
+![K3s](https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
+```
+
+## Flux
+
+![Flux](https://img.shields.io/badge/Flux-5468FF?style=for-the-badge&logo=flux&logoColor=white)
+
+```md
+![Flux](https://img.shields.io/badge/Flux-5468FF?style=for-the-badge&logo=flux&logoColor=white)
+```
+
+## Trivy
+
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white)
+
+```md
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white)
+```
+
+## Dependabot
+
+![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)
+
+```md
+![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)
+```
+
+## Renovate
+
+![Renovate](https://img.shields.io/badge/Renovate-308BE3?style=for-the-badge&logo=renovate&logoColor=white)
+
+```md
+![Renovate](https://img.shields.io/badge/Renovate-308BE3?style=for-the-badge&logo=renovate&logoColor=white)
+```
+
+## Cloudflare Workers
+
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+
+```md
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+```
+
+## Apache Airflow
+
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+
+```md
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+```
+
+## Snowflake
+
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+
+```md
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+```
+
+## Jira
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+```md
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+```
+
+## Mermaid
+
+![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white)
+
+```md
+![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white)
+```
+
+## Zotero
+
+![Zotero](https://img.shields.io/badge/Zotero-CC2936?style=for-the-badge&logo=zotero&logoColor=white)
+
+```md
+![Zotero](https://img.shields.io/badge/Zotero-CC2936?style=for-the-badge&logo=zotero&logoColor=white)
+```
+
+## Overleaf
+
+![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
+
+```md
+![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
 ```
