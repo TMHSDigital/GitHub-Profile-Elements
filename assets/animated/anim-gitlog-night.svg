@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="248" viewBox="0 0 720 248" role="img" aria-label="git log: Ship the README assembler; Fix the flaky test on Windows; Learn enough Rust to be dangerous; Start a home lab on a Raspberry Pi; Write my first line of code"><title>git log: Ship the README assembler; Fix the flaky test on Windows; Learn enough Rust to be dangerous; Start a home lab on a Raspberry Pi; Write my first line of code</title>
+<style>@keyframes in{from{opacity:0}to{opacity:1}}.l0{animation:in .01s 0.40s both}.l1{animation:in .01s 0.56s both}.l2{animation:in .01s 0.72s both}.l3{animation:in .01s 0.88s both}.l4{animation:in .01s 1.04s both}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="719" height="247" rx="10" fill="#14223A" stroke="#26364F"/>
+<text x="24" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#8A9BB4">$ git log --oneline --graph</text>
+<path d="M34 67V203" stroke="#3FD0B6" stroke-width="2"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">
+<g class="l0"><circle cx="34" cy="67" r="5" fill="#3FD0B6" stroke="#3FD0B6" stroke-width="2"/>
+<text x="52" y="72"><tspan fill="#5B8CFF">f481f23</tspan> <tspan fill="#3FD0B6" font-weight="700">(HEAD -&gt; main) </tspan><tspan fill="#E8EEF7">Ship the README assembler</tspan></text></g>
+<g class="l1"><circle cx="34" cy="101" r="5" fill="#14223A" stroke="#3FD0B6" stroke-width="2"/>
+<text x="52" y="106"><tspan fill="#5B8CFF">0213788</tspan> <tspan fill="#E8EEF7">Fix the flaky test on Windows</tspan></text></g>
+<g class="l2"><circle cx="34" cy="135" r="5" fill="#14223A" stroke="#3FD0B6" stroke-width="2"/>
+<text x="52" y="140"><tspan fill="#5B8CFF">564f9ba</tspan> <tspan fill="#E8EEF7">Learn enough Rust to be dangerous</tspan></text></g>
+<g class="l3"><circle cx="34" cy="169" r="5" fill="#14223A" stroke="#3FD0B6" stroke-width="2"/>
+<text x="52" y="174"><tspan fill="#5B8CFF">ce7fe10</tspan> <tspan fill="#E8EEF7">Start a home lab on a Raspberry Pi</tspan></text></g>
+<g class="l4"><circle cx="34" cy="203" r="5" fill="#14223A" stroke="#3FD0B6" stroke-width="2"/>
+<text x="52" y="208"><tspan fill="#5B8CFF">8621190</tspan> <tspan fill="#E8EEF7">Write my first line of code</tspan></text></g>
+</g>
+</svg>

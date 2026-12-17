@@ -8,7 +8,7 @@ GitHub plays these inside an `<img>`, and every one holds still for visitors who
 
 ## Contents
 
-[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph) · [Build log](#build-log) · [Uptime bars](#uptime-bars) · [Radar](#radar) · [Split-flap board](#split-flap-board) · [Kanban](#kanban) · [Focus timer](#focus-timer) · [Falling blocks](#falling-blocks) · [Pull request](#pull-request) · [Odometer](#odometer)
+[Typed lines](#typed-lines) · [Availability pill](#availability-pill) · [Stack marquee](#stack-marquee) · [Now playing](#now-playing) · [Learning meter](#learning-meter) · [Commit graph](#commit-graph) · [Build log](#build-log) · [Uptime bars](#uptime-bars) · [Radar](#radar) · [Split-flap board](#split-flap-board) · [Kanban](#kanban) · [Focus timer](#focus-timer) · [Falling blocks](#falling-blocks) · [Pull request](#pull-request) · [Odometer](#odometer) · [System fetch](#system-fetch) · [Commit log](#commit-log)
 
 ## Typed lines
 
@@ -216,4 +216,32 @@ Contains placeholder text. Customize it on the [gallery site](https://tmhsdigita
 
 ```html
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-odometer-night.svg" alt="1,284 commits this year">
+```
+
+## System fetch
+
+A neofetch-style card: an identicon from your handle where the distro logo goes, then your setup line by line.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-fetch-night.svg" alt="your-handle@github: OS Linux, mostly; Editor Neovim; Shell fish; Languages TypeScript, Go, Rust; Uptime 9 years of shipping; Now a CLI that explains failing CI">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-fetch-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-fetch-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-fetch) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-fetch-night.svg" alt="your-handle@github: OS Linux, mostly; Editor Neovim; Shell fish; Languages TypeScript, Go, Rust; Uptime 9 years of shipping; Now a CLI that explains failing CI">
+```
+
+## Commit log
+
+Your story as git log --oneline --graph, newest first, with HEAD on what you are doing now.
+
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-gitlog-night.svg" alt="git log: Ship the README assembler; Fix the flaky test on Windows; Learn enough Rust to be dangerous; Start a home lab on a Raspberry Pi; Write my first line of code">
+
+Themes: [night](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-gitlog-night.svg) · [paper](https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-gitlog-paper.svg)
+
+Contains placeholder text. Customize it on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements/#anim-gitlog) or edit a downloaded copy.
+
+```html
+<img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-gitlog-night.svg" alt="git log: Ship the README assembler; Fix the flaky test on Windows; Learn enough Rust to be dangerous; Start a home lab on a Raspberry Pi; Write my first line of code">
 ```

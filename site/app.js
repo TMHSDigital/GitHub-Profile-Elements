@@ -299,6 +299,8 @@ const FIELDS = {
   'anim-blocks': [['week', 'Commits per day, Monday first, comma separated', 'list'], ['handle', 'GitHub handle', 'text']],
   'anim-pullrequest': [['prTitle', 'Pull request title', 'text'], ['prRepo', 'Repository', 'text'], ['prNumber', 'Number', 'text']],
   'anim-odometer': [['count', 'Your number', 'text'], ['countLabel', 'What it counts', 'text']],
+  'anim-fetch': [['handle', 'GitHub handle', 'text'], ['fetch', 'Lines as key: value, up to seven', 'lines']],
+  'anim-gitlog': [['log', 'Commits, newest first, up to seven', 'lines']],
 };
 const builder = { id: 'header-blueprint', theme: 'night', values: null };
 const designSel = $('#f-design');

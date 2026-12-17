@@ -556,6 +556,8 @@ export const svgs = {
     { id: 'anim-blocks', name: 'Falling blocks', blurb: 'A week of commits dropping into place, one column per day, once.', custom: true },
     { id: 'anim-pullrequest', name: 'Pull request', blurb: 'A pull request goes from open through checks and approval to merged, then starts again.', custom: true },
     { id: 'anim-odometer', name: 'Odometer', blurb: 'A mechanical counter whose drums roll up to your number, once.', custom: true },
+    { id: 'anim-fetch', name: 'System fetch', blurb: 'A neofetch-style card: an identicon from your handle where the distro logo goes, then your setup line by line.', custom: true },
+    { id: 'anim-gitlog', name: 'Commit log', blurb: 'Your story as git log --oneline --graph, newest first, with HEAD on what you are doing now.', custom: true },
   ],
 };
 

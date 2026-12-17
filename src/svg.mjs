@@ -49,6 +49,8 @@ export const DEFAULTS = {
   prNumber: '482',
   count: '1284',
   countLabel: 'commits this year',
+  fetch: ['OS: Linux, mostly', 'Editor: Neovim', 'Shell: fish', 'Languages: TypeScript, Go, Rust', 'Uptime: 9 years of shipping', 'Now: a CLI that explains failing CI'],
+  log: ['Ship the README assembler', 'Fix the flaky test on Windows', 'Learn enough Rust to be dangerous', 'Start a home lab on a Raspberry Pi', 'Write my first line of code'],
 };
 
 const REDUCED = '@media (prefers-reduced-motion: reduce){*{animation:none!important}}';
@@ -1294,6 +1296,70 @@ ${parts.filter((p) => !p.startsWith('<rect')).join('')}
 </svg>`;
 }
 
+/* ---------- round five ---------- */
+
+// System fetch: a neofetch-style card. An identicon from your handle stands in for the distro logo,
+// then key: value lines print in one by one under a prompt, ending on a blinking cursor.
+export function animFetch(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const rows = (o.fetch || []).filter(Boolean).slice(0, 7).map((l) => { const i = String(l).indexOf(':'); return i > 0 ? [l.slice(0, i).trim(), l.slice(i + 1).trim()] : ['', String(l).trim()]; });
+  const lh = 27, x0 = 214, W = 720;
+  const host = `${o.handle}@github`;
+  const keyW = Math.max(...rows.map(([k]) => textWidth(`${k}:`, 15, { mono: true })), 60) + 12;
+  const css = [];
+  const body = rows.map(([k, v], i) => {
+    const y = 94 + i * lh;
+    css.push(`.f${i}{animation:in .01s ${(0.5 + i * 0.18).toFixed(2)}s both}`);
+    return `<g class="f${i}"><text x="${x0}" y="${y}" fill="${t.accent2}" font-weight="700">${esc(k)}${k ? ':' : ''}</text><text x="${x0 + keyW}" y="${y}" fill="${t.ink}"${fit(v, 15, W - 28 - x0 - keyW, { mono: true })}>${esc(v)}</text></g>`;
+  }).join('\n');
+  const swY = 94 + rows.length * lh - 10;
+  const sw = ['#E5534B', '#57AB5A', '#C69026', '#539BF5', '#B083F0', '#39C5CF', t.ink, t.muted];
+  css.push(`.sw{animation:in .01s ${(0.5 + rows.length * 0.18).toFixed(2)}s both}`);
+  const curY = swY + 42;
+  const H = Math.max(230, curY + 24);
+  return `${svgOpen(W, H, `${host}: ${rows.map(([k, v]) => (k ? `${k} ${v}` : v)).join('; ')}`)}
+<style>@keyframes in{from{opacity:0}to{opacity:1}}${css.join('')}.cur{animation:blink 1.1s steps(2) infinite}@keyframes blink{50%{opacity:0}}${REDUCED}</style>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.panel}" stroke="${t.line}"/>
+<rect x="28" y="34" width="160" height="160" rx="6" fill="${mix(t.panel, t.ink, 0.06)}"/>
+${identicon(o.handle, 40, 46, 136, t.accent)}
+<g font-family="${MONO}" font-size="15">
+<text x="${x0}" y="40" fill="${t.muted}">$ fetch</text>
+<text x="${x0}" y="62"><tspan fill="${t.accent}" font-weight="700">${esc(o.handle)}</tspan><tspan fill="${t.muted}">@</tspan><tspan fill="${t.accent}" font-weight="700">github</tspan></text>
+<path d="M${x0} 72H${x0 + Math.min(textWidth(host, 15, { mono: true }), W - 28 - x0)}" stroke="${t.line}" stroke-width="2" stroke-dasharray="6 3"/>
+${body}
+<g class="sw">${sw.map((c, i) => `<rect x="${x0 + i * 22}" y="${swY}" width="18" height="18" fill="${c}"/>`).join('')}</g>
+<text x="${x0}" y="${curY}" fill="${t.muted}">$</text><rect class="cur" x="${x0 + 16}" y="${curY - 13}" width="9" height="16" fill="${t.accent}"/>
+</g>
+</svg>`;
+}
+
+// Commit log: `git log --oneline --graph` with your story as commits, newest first. Short hashes
+// come from the text, so they stay the same between builds. Lines print once, top to bottom.
+export function animGitlog(input = {}) {
+  const o = opts(input); const t = theme(o);
+  const lines = (o.log || []).filter(Boolean).slice(0, 7);
+  const n = Math.max(lines.length, 1), lh = 34, y0 = 72, W = 720, H = y0 + n * lh + 6;
+  const css = [];
+  const rows = lines.map((msg, i) => {
+    const y = y0 + i * lh;
+    const sha = hash(`${msg}${i}`).toString(16).padStart(8, '0').slice(0, 7);
+    const head = i === 0 ? `<tspan fill="${t.accent2}" font-weight="700">(HEAD -&gt; main) </tspan>` : '';
+    const msgX = 112 + (i === 0 ? textWidth('(HEAD -> main) ', 15, { mono: true }) : 0);
+    css.push(`.l${i}{animation:in .01s ${(0.4 + i * 0.16).toFixed(2)}s both}`);
+    return `<g class="l${i}"><circle cx="34" cy="${y - 5}" r="5" fill="${i === 0 ? t.accent2 : t.panel}" stroke="${t.accent2}" stroke-width="2"/>
+<text x="52" y="${y}"><tspan fill="${t.accent}">${sha}</tspan> ${head}<tspan fill="${t.ink}">${esc(msg)}</tspan></text></g>`;
+  }).join('\n');
+  return `${svgOpen(W, H, `git log: ${lines.join('; ')}`)}
+<style>@keyframes in{from{opacity:0}to{opacity:1}}${css.join('')}${REDUCED}</style>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.panel}" stroke="${t.line}"/>
+<text x="24" y="36" font-family="${MONO}" font-size="14" fill="${t.muted}">$ git log --oneline --graph</text>
+<path d="M34 ${y0 - 5}V${y0 + (n - 1) * lh - 5}" stroke="${t.accent2}" stroke-width="2"/>
+<g font-family="${MONO}" font-size="15">
+${rows}
+</g>
+</svg>`;
+}
+
 // A hairline edge drawn over each header, so the light paper theme does not melt into
 // GitHub's white page and the dark themes keep a crisp outline on GitHub's dark page.
 function framed(fn, rx = 10) {
@@ -1348,4 +1414,6 @@ export const GENERATORS = {
   'anim-blocks': animBlocks,
   'anim-pullrequest': animPullrequest,
   'anim-odometer': animOdometer,
+  'anim-fetch': animFetch,
+  'anim-gitlog': animGitlog,
 };
