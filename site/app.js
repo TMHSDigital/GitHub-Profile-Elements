@@ -54,7 +54,7 @@ function restyle(url) {
 }
 
 function badgeSnippets(tile) {
-  const src = restyle(tile.dataset.src);
+  const src = restyle(tile.dataset.src || $('img', tile).getAttribute('src'));
   const alt = tile.dataset.alt;
   const link = tile.dataset.link;
   return {
@@ -233,7 +233,7 @@ function applyFilter(q) {
   if (q) buildAllRows();
   let shown = 0;
   for (const t of tiles) {
-    const hide = !!q && !t.dataset.name.includes(q);
+    const hide = !!q && !(t.dataset.name || t.dataset.alt.toLowerCase()).includes(q);
     // Tiles coming back wait to be released, like at load; tiles that stay keep their rendering.
     // (A class on the tile, not on <html>: changing <html> would restyle the whole document.)
     if (t.hidden && !hide) t.classList.add('wait');
