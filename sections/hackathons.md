@@ -1,6 +1,7 @@
 #### Hackathons and awards
 | Year | Event | Result | Project |
 |---|---|---|---|
-| 2026 | City open-data hackathon | ![1st place](https://img.shields.io/badge/1st%20place-F2C14E?style=flat-square) tooling track | [REPO_ONE](https://github.com/YOUR_HANDLE/REPO_ONE) |
-| 2025 | 48-hour game jam | ![People's choice](https://img.shields.io/badge/people's%20choice-8250DF?style=flat-square) out of 212 entries | [REPO_TWO](https://github.com/YOUR_HANDLE/REPO_TWO) |
-| 2024 | University hack weekend | ![Finalist](https://img.shields.io/badge/finalist-6E7781?style=flat-square) | Write-up on [my blog](https://example.com) |
+| [Year] | [Event] | ![Your placing](https://img.shields.io/badge/your%20placing-F2C14E?style=flat-square) [track or category] | [REPO_ONE](https://github.com/YOUR_HANDLE/REPO_ONE) |
+| [Year] | [Event] | ![Your placing](https://img.shields.io/badge/your%20placing-8250DF?style=flat-square) out of [number] entries | [REPO_TWO](https://github.com/YOUR_HANDLE/REPO_TWO) |
+
+<sub>Put the placing in the badge text, for example `1st%20place` or `finalist`, and only list results you can link to.</sub>

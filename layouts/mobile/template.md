@@ -5,7 +5,7 @@ I build mobile apps that work on a slow train with one bar of signal. Native whe
 #### In the stores
 | App | What it does |
 |---|---|
-| [**Tidewatch**](https://example.com/tidewatch) | Tide times for 4,000 harbours, offline first. 4.8 stars on both stores. |
+| [**Tidewatch**](https://example.com/tidewatch) | Tide times for every harbour you save, offline first. [Your rating or download count, from the store page.] |
 | [**Quiet Hours**](https://example.com/quiet-hours) | Silences your phone by calendar, not by schedule. Open source: [REPO_ONE](https://github.com/YOUR_HANDLE/REPO_ONE). |
 
 <img src="https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/assets/animated/anim-kanban-paper.svg" width="600" alt="Board: Fix the flaky test (done), Write the changelog (doing), Ship v2.1 (to do)">

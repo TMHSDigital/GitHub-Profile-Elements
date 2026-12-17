@@ -51,10 +51,6 @@
   74,
   28
  ],
- "https://img.shields.io/badge/1st%20place-F2C14E?style=flat-square": [
-  59,
-  20
- ],
  "https://img.shields.io/badge/Ada-02F88C?style=for-the-badge&logo=ada&logoColor=black": [
   71,
   28
@@ -1595,10 +1591,6 @@
   224,
   28
  ],
- "https://img.shields.io/badge/finalist-6E7781?style=flat-square": [
-  47,
-  20
- ],
  "https://img.shields.io/badge/htmx-3366CC?style=for-the-badge&logo=htmx&logoColor=white": [
   81,
   28
@@ -1634,10 +1626,6 @@
  "https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white": [
   98,
   28
- ],
- "https://img.shields.io/badge/people's%20choice-8250DF?style=flat-square": [
-  93,
-  20
  ],
  "https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=black": [
   81,
@@ -1694,6 +1682,14 @@
  "https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white": [
   81,
   28
+ ],
+ "https://img.shields.io/badge/your%20placing-8250DF?style=flat-square": [
+  77,
+  20
+ ],
+ "https://img.shields.io/badge/your%20placing-F2C14E?style=flat-square": [
+  77,
+  20
  ],
  "https://img.shields.io/github/actions/workflow/status/TMHSDigital/Am-I-Hacked/ci.yml?style=for-the-badge&branch=main&label=ci&logo=githubactions": [
   138,
