@@ -200,7 +200,7 @@ const rows = 'IntersectionObserver' in window ? new IntersectionObserver((entrie
     const src = e.target.querySelector('noscript.rows');
     if (src) { buildRows(src); startStream(); }
   }
-}, { rootMargin: '600px 0px' }) : null;
+}, { rootMargin: '1500px 0px' }) : null;
 for (const src of $$('noscript.rows')) { if (rows) rows.observe(src.parentElement); else buildRows(src); }
 if ('IntersectionObserver' in window) {
   startStream();
