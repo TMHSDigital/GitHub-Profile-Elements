@@ -2,7 +2,7 @@
 // before any script runs: faster first paint, no layout shift, readable without JavaScript.
 // site/app.js only adds behaviour (copy, style switch, filter, builder) to this markup.
 
-import { THEMES, DEFAULTS } from '../src/svg.mjs';
+import { THEMES, DEFAULTS, GENERATORS } from '../src/svg.mjs';
 import { assemble, DEFAULT_STATE, defaultOrder } from '../src/assemble.mjs';
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -119,7 +119,10 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
   /* ---------- builder data ---------- */
   const custom = elements.filter((e) => e.custom).map((e) => ({ id: e.id, name: e.name, category: e.category, themes: e.themes.map((t) => t.theme) }));
   const options = ['headers', 'animated'].map((c) => `<optgroup label="${c === 'headers' ? 'Headers' : 'Animated'}">${custom.filter((x) => x.category === c).map((x) => `<option value="${x.id}"${x.id === 'header-blueprint' ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</optgroup>`).join('');
-  const firstUrl = `${raw}/assets/headers/header-blueprint-night.svg`;
+  // The first preview is inlined rather than an <img>: an SVG image is its own document, and setting
+  // up fonts for its text cost about 70 ms of main thread on a throttled phone. Inline, it shares the
+  // page's fonts. The builder swaps in an <img> once someone changes it.
+  const heroSvg = GENERATORS['header-blueprint']({ theme: 'night' }).replace('<svg ', '<svg style="display:block;width:100%;height:auto" ');
 
   /* ---------- badge maker ---------- */
   const slugs = [...new Set(elements.map((e) => (e.preview || '').match(/[?&]logo=([a-z0-9]+)/)?.[1]).filter(Boolean))].sort();
@@ -146,7 +149,7 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
     .replace('<!--INDEX-->', index)
     .replace('<!--SHELVES-->', shelves)
     .replace('<!--DESIGNS-->', options)
-    .replace('<!--BUILDER-IMG-->', `<img src="${local(firstUrl)}" alt="Live preview of your header"${dims(firstUrl)} fetchpriority="high">`)
+    .replace('<!--BUILDER-IMG-->', heroSvg)
     .replace('<!--BUILDER-DATA-->', `<script type="application/json" id="builder-data">${JSON.stringify(custom).replace(/</g, '\\u003c')}</script>`)
     .replace(/<!--COUNT-->/g, String(elements.length));
 }
