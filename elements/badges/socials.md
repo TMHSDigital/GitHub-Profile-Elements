@@ -7,7 +7,7 @@ Each one links to your profile there. Put your handle where it says `YOUR_HANDLE
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#socials)
 
 <details>
-<summary>All 56 at a glance</summary>
+<summary>All 79 at a glance</summary>
 <br>
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -66,12 +66,35 @@ Each one links to your profile there. Put your handle where it says `YOUR_HANDLE
 ![SourceHut](https://img.shields.io/badge/SourceHut-000000?style=for-the-badge&logo=sourcehut&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
 ![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
+![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)
+![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)
+![Keybase](https://img.shields.io/badge/Keybase-33A0FF?style=for-the-badge&logo=keybase&logoColor=white)
+![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)
+![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)
+![Codecademy](https://img.shields.io/badge/Codecademy-1F4056?style=for-the-badge&logo=codecademy&logoColor=white)
+![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
+![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
+![Peerlist](https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white)
+![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)
+![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)
+![Game Jolt](https://img.shields.io/badge/Game%20Jolt-CCFF00?style=for-the-badge&logo=gamejolt&logoColor=black)
+![Thingiverse](https://img.shields.io/badge/Thingiverse-248BFB?style=for-the-badge&logo=thingiverse&logoColor=white)
+![Instructables](https://img.shields.io/badge/Instructables-FABF15?style=for-the-badge&logo=instructables&logoColor=black)
+![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)
+![Lichess](https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white)
+![Chess.com](https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white)
+![Strava](https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white)
+![Letterboxd](https://img.shields.io/badge/Letterboxd-202830?style=for-the-badge&logo=letterboxd&logoColor=white)
+![Last.fm](https://img.shields.io/badge/Last.fm-D51007?style=for-the-badge&logo=lastdotfm&logoColor=white)
+![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)
+![Bandcamp](https://img.shields.io/badge/Bandcamp-408294?style=for-the-badge&logo=bandcamp&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-002991?style=for-the-badge&logo=paypal&logoColor=white)
 
 </details>
 
 ## Contents
 
-[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website) · [Codeberg](#codeberg) · [itch.io](#itchio) · [Steam](#steam) · [Spotify](#spotify) · [Product Hunt](#product-hunt) · [Hacker News](#hacker-news) · [npm](#npm) · [PyPI](#pypi) · [Docker Hub](#docker-hub) · [Hugging Face](#hugging-face) · [ORCID](#orcid) · [Google Scholar](#google-scholar) · [Exercism](#exercism) · [Codewars](#codewars) · [Codeforces](#codeforces) · [Matrix](#matrix) · [Google Play](#google-play) · [App Store](#app-store) · [ResearchGate](#researchgate) · [arXiv](#arxiv) · [Open Collective](#open-collective) · [Liberapay](#liberapay) · [Patreon](#patreon) · [Hackaday.io](#hackadayio) · [Printables](#printables) · [SourceHut](#sourcehut) · [Bitbucket](#bitbucket) · [HackerRank](#hackerrank)
+[GitHub](#github) · [GitLab](#gitlab) · [X](#x) · [Bluesky](#bluesky) · [Mastodon](#mastodon) · [Threads](#threads) · [YouTube](#youtube) · [Twitch](#twitch) · [Discord](#discord) · [Reddit](#reddit) · [DEV](#dev) · [Hashnode](#hashnode) · [Medium](#medium) · [Substack](#substack) · [Stack Overflow](#stack-overflow) · [Kaggle](#kaggle) · [LeetCode](#leetcode) · [CodePen](#codepen) · [Dribbble](#dribbble) · [Behance](#behance) · [Telegram](#telegram) · [Hack The Box](#hack-the-box) · [TryHackMe](#tryhackme) · [Ko-fi](#ko-fi) · [Buy Me a Coffee](#buy-me-a-coffee) · [GitHub Sponsors](#github-sponsors) · [Email](#email) · [Website](#website) · [Codeberg](#codeberg) · [itch.io](#itchio) · [Steam](#steam) · [Spotify](#spotify) · [Product Hunt](#product-hunt) · [Hacker News](#hacker-news) · [npm](#npm) · [PyPI](#pypi) · [Docker Hub](#docker-hub) · [Hugging Face](#hugging-face) · [ORCID](#orcid) · [Google Scholar](#google-scholar) · [Exercism](#exercism) · [Codewars](#codewars) · [Codeforces](#codeforces) · [Matrix](#matrix) · [Google Play](#google-play) · [App Store](#app-store) · [ResearchGate](#researchgate) · [arXiv](#arxiv) · [Open Collective](#open-collective) · [Liberapay](#liberapay) · [Patreon](#patreon) · [Hackaday.io](#hackadayio) · [Printables](#printables) · [SourceHut](#sourcehut) · [Bitbucket](#bitbucket) · [HackerRank](#hackerrank) · [HackerOne](#hackerone) · [Bugcrowd](#bugcrowd) · [Keybase](#keybase) · [Credly](#credly) · [freeCodeCamp](#freecodecamp) · [Codecademy](#codecademy) · [Coursera](#coursera) · [Udemy](#udemy) · [Peerlist](#peerlist) · [Modrinth](#modrinth) · [CurseForge](#curseforge) · [Game Jolt](#game-jolt) · [Thingiverse](#thingiverse) · [Instructables](#instructables) · [ArtStation](#artstation) · [Lichess](#lichess) · [Chess.com](#chesscom) · [Strava](#strava) · [Letterboxd](#letterboxd) · [Last.fm](#lastfm) · [SoundCloud](#soundcloud) · [Bandcamp](#bandcamp) · [PayPal](#paypal)
 
 ## GitHub
 
@@ -521,4 +544,188 @@ Simple Icons has no logo for this brand, so the badge is text only.
 
 ```md
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/YOUR_HANDLE)
+```
+
+## HackerOne
+
+![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)
+
+```md
+[![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/YOUR_HANDLE)
+```
+
+## Bugcrowd
+
+![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)
+
+```md
+[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/YOUR_HANDLE)
+```
+
+## Keybase
+
+![Keybase](https://img.shields.io/badge/Keybase-33A0FF?style=for-the-badge&logo=keybase&logoColor=white)
+
+```md
+[![Keybase](https://img.shields.io/badge/Keybase-33A0FF?style=for-the-badge&logo=keybase&logoColor=white)](https://keybase.io/YOUR_HANDLE)
+```
+
+## Credly
+
+![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)
+
+```md
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/YOUR_HANDLE)
+```
+
+## freeCodeCamp
+
+![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)
+
+```md
+[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/YOUR_HANDLE)
+```
+
+## Codecademy
+
+![Codecademy](https://img.shields.io/badge/Codecademy-1F4056?style=for-the-badge&logo=codecademy&logoColor=white)
+
+```md
+[![Codecademy](https://img.shields.io/badge/Codecademy-1F4056?style=for-the-badge&logo=codecademy&logoColor=white)](https://www.codecademy.com/profiles/YOUR_HANDLE)
+```
+
+## Coursera
+
+![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
+
+```md
+[![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://www.coursera.org/user/YOUR_ID)
+```
+
+## Udemy
+
+![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
+
+```md
+[![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/user/YOUR_HANDLE)
+```
+
+## Peerlist
+
+![Peerlist](https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white)
+
+```md
+[![Peerlist](https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white)](https://peerlist.io/YOUR_HANDLE)
+```
+
+## Modrinth
+
+![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)
+
+```md
+[![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/user/YOUR_HANDLE)
+```
+
+## CurseForge
+
+![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)
+
+```md
+[![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/YOUR_HANDLE/projects)
+```
+
+## Game Jolt
+
+![Game Jolt](https://img.shields.io/badge/Game%20Jolt-CCFF00?style=for-the-badge&logo=gamejolt&logoColor=black)
+
+```md
+[![Game Jolt](https://img.shields.io/badge/Game%20Jolt-CCFF00?style=for-the-badge&logo=gamejolt&logoColor=black)](https://gamejolt.com/@YOUR_HANDLE)
+```
+
+## Thingiverse
+
+![Thingiverse](https://img.shields.io/badge/Thingiverse-248BFB?style=for-the-badge&logo=thingiverse&logoColor=white)
+
+```md
+[![Thingiverse](https://img.shields.io/badge/Thingiverse-248BFB?style=for-the-badge&logo=thingiverse&logoColor=white)](https://www.thingiverse.com/YOUR_HANDLE)
+```
+
+## Instructables
+
+![Instructables](https://img.shields.io/badge/Instructables-FABF15?style=for-the-badge&logo=instructables&logoColor=black)
+
+```md
+[![Instructables](https://img.shields.io/badge/Instructables-FABF15?style=for-the-badge&logo=instructables&logoColor=black)](https://www.instructables.com/member/YOUR_HANDLE)
+```
+
+## ArtStation
+
+![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)
+
+```md
+[![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)](https://www.artstation.com/YOUR_HANDLE)
+```
+
+## Lichess
+
+![Lichess](https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white)
+
+```md
+[![Lichess](https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white)](https://lichess.org/@/YOUR_HANDLE)
+```
+
+## Chess.com
+
+![Chess.com](https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white)
+
+```md
+[![Chess.com](https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white)](https://www.chess.com/member/YOUR_HANDLE)
+```
+
+## Strava
+
+![Strava](https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white)
+
+```md
+[![Strava](https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white)](https://www.strava.com/athletes/YOUR_ID)
+```
+
+## Letterboxd
+
+![Letterboxd](https://img.shields.io/badge/Letterboxd-202830?style=for-the-badge&logo=letterboxd&logoColor=white)
+
+```md
+[![Letterboxd](https://img.shields.io/badge/Letterboxd-202830?style=for-the-badge&logo=letterboxd&logoColor=white)](https://letterboxd.com/YOUR_HANDLE)
+```
+
+## Last.fm
+
+![Last.fm](https://img.shields.io/badge/Last.fm-D51007?style=for-the-badge&logo=lastdotfm&logoColor=white)
+
+```md
+[![Last.fm](https://img.shields.io/badge/Last.fm-D51007?style=for-the-badge&logo=lastdotfm&logoColor=white)](https://www.last.fm/user/YOUR_HANDLE)
+```
+
+## SoundCloud
+
+![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)
+
+```md
+[![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)](https://soundcloud.com/YOUR_HANDLE)
+```
+
+## Bandcamp
+
+![Bandcamp](https://img.shields.io/badge/Bandcamp-408294?style=for-the-badge&logo=bandcamp&logoColor=white)
+
+```md
+[![Bandcamp](https://img.shields.io/badge/Bandcamp-408294?style=for-the-badge&logo=bandcamp&logoColor=white)](https://YOUR_HANDLE.bandcamp.com)
+```
+
+## PayPal
+
+![PayPal](https://img.shields.io/badge/PayPal-002991?style=for-the-badge&logo=paypal&logoColor=white)
+
+```md
+[![PayPal](https://img.shields.io/badge/PayPal-002991?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/YOUR_HANDLE)
 ```

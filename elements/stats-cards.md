@@ -8,7 +8,7 @@ Drawn by free services that other people run, so now and then one is slow or dow
 
 ## Contents
 
-[Stats card](#stats-card) · [Stats card, light, no rank](#stats-card-light-no-rank) · [Top languages, compact](#top-languages-compact) · [Pinned repo card](#pinned-repo-card) · [Contribution streak](#contribution-streak) · [Profile summary](#profile-summary) · [Repos per language](#repos-per-language) · [Commits by hour](#commits-by-hour) · [Contribution chart](#contribution-chart) · [Skill icon row](#skill-icon-row) · [Typing text (hosted)](#typing-text-hosted) · [Wave banner (hosted)](#wave-banner-hosted)
+[Stats card](#stats-card) · [Stats card, light, no rank](#stats-card-light-no-rank) · [Top languages, compact](#top-languages-compact) · [Top languages, donut](#top-languages-donut) · [Pinned repo card](#pinned-repo-card) · [Contribution streak](#contribution-streak) · [Profile summary](#profile-summary) · [Repos per language](#repos-per-language) · [Commits by hour](#commits-by-hour) · [Contribution chart](#contribution-chart) · [Skill icon row](#skill-icon-row) · [Typing text (hosted)](#typing-text-hosted) · [Wave banner (hosted)](#wave-banner-hosted)
 
 ## Stats card
 
@@ -38,6 +38,16 @@ Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stat
 
 ```html
 <a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_HANDLE&layout=compact&hide_border=true&theme=github_dark" alt="Top languages, compact" width="340"></a>
+```
+
+## Top languages, donut
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TMHSDigital&layout=donut&langs_count=6&hide_border=true" width="340" alt="Top languages, donut">
+
+Service: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
+
+```html
+<a href="https://github.com/YOUR_HANDLE"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_HANDLE&layout=donut&langs_count=6&hide_border=true" alt="Top languages, donut" width="340"></a>
 ```
 
 ## Pinned repo card

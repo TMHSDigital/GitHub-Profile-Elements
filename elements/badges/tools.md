@@ -7,7 +7,7 @@ Editors, databases, clouds, build tools and hardware.
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#tools)
 
 <details>
-<summary>All 150 at a glance</summary>
+<summary>All 160 at a glance</summary>
 <br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -160,12 +160,22 @@ Editors, databases, clouds, build tools and hardware.
 ![Logseq](https://img.shields.io/badge/Logseq-85C8C8?style=for-the-badge&logo=logseq&logoColor=black)
 ![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-000000?style=for-the-badge&logo=readthedocs&logoColor=white)
 ![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
+![Model Context Protocol](https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![LM Studio](https://img.shields.io/badge/LM%20Studio-000000?style=for-the-badge&logo=lmstudio&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-94A3B8?style=for-the-badge&logo=openrouter&logoColor=white)
+![Replicate](https://img.shields.io/badge/Replicate-000000?style=for-the-badge&logo=replicate&logoColor=white)
+![FiveM](https://img.shields.io/badge/FiveM-F40552?style=for-the-badge&logo=fivem&logoColor=white)
+![Roblox](https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white)
+![Epic Games](https://img.shields.io/badge/Epic%20Games-313131?style=for-the-badge&logo=epicgames&logoColor=white)
+![GitBook](https://img.shields.io/badge/GitBook-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black)
 
 </details>
 
 ## Contents
 
-[Git](#git) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Ollama](#ollama) · [Claude](#claude) · [Zed](#zed) · [tmux](#tmux) · [Zsh](#zsh) · [Podman](#podman) · [Helm](#helm) · [Argo](#argo) · [Jenkins](#jenkins) · [Sentry](#sentry) · [Proxmox](#proxmox) · [Home Assistant](#home-assistant) · [DuckDB](#duckdb) · [ClickHouse](#clickhouse) · [Kafka](#kafka) · [RabbitMQ](#rabbitmq) · [Elasticsearch](#elasticsearch) · [DigitalOcean](#digitalocean) · [Hetzner](#hetzner) · [Fly.io](#flyio) · [Kali Linux](#kali-linux) · [Wireshark](#wireshark) · [Burp Suite](#burp-suite) · [Aseprite](#aseprite) · [GitHub Copilot](#github-copilot) · [Cursor](#cursor) · [Android](#android) · [Xcode](#xcode) · [Android Studio](#android-studio) · [Fastlane](#fastlane) · [Gradle](#gradle) · [CMake](#cmake) · [Bazel](#bazel) · [PlatformIO](#platformio) · [ESP32](#esp32) · [STM32](#stm32) · [KiCad](#kicad) · [FreeCAD](#freecad) · [Fedora](#fedora) · [NixOS](#nixos) · [Vim](#vim) · [GNU Emacs](#gnu-emacs) · [Pulumi](#pulumi) · [OpenTofu](#opentofu) · [Vault](#vault) · [OpenTelemetry](#opentelemetry) · [Datadog](#datadog) · [PagerDuty](#pagerduty) · [Istio](#istio) · [K3s](#k3s) · [Flux](#flux) · [Trivy](#trivy) · [Dependabot](#dependabot) · [Renovate](#renovate) · [Cloudflare Workers](#cloudflare-workers) · [Apache Airflow](#apache-airflow) · [Snowflake](#snowflake) · [Jira](#jira) · [Mermaid](#mermaid) · [Zotero](#zotero) · [Overleaf](#overleaf) · [GraphQL](#graphql) · [Turborepo](#turborepo) · [Yarn](#yarn) · [Biome](#biome) · [Cypress](#cypress) · [CircleCI](#circleci) · [Codecov](#codecov) · [SonarQube](#sonarqube) · [Snyk](#snyk) · [Caddy](#caddy) · [Traefik](#traefik) · [WireGuard](#wireguard) · [OpenWrt](#openwrt) · [TrueNAS](#truenas) · [FreeBSD](#freebsd) · [Gitea](#gitea) · [Forgejo](#forgejo) · [Packer](#packer) · [Vagrant](#vagrant) · [Railway](#railway) · [Render](#render) · [IntelliJ IDEA](#intellij-idea) · [PyCharm](#pycharm) · [Helix](#helix) · [WezTerm](#wezterm) · [Alacritty](#alacritty) · [Fish](#fish) · [Nushell](#nushell) · [Neo4j](#neo4j) · [Kibana](#kibana) · [Apache Flink](#apache-flink) · [Databricks](#databricks) · [BigQuery](#bigquery) · [Airbyte](#airbyte) · [Prefect](#prefect) · [MLflow](#mlflow) · [Weights & Biases](#weights--biases) · [Metasploit](#metasploit) · [Parrot Security](#parrot-security) · [OWASP](#owasp) · [Inkscape](#inkscape) · [GIMP](#gimp) · [Krita](#krita) · [Excalidraw](#excalidraw) · [Logseq](#logseq) · [Read the Docs](#read-the-docs) · [Linear](#linear)
+[Git](#git) · [GitHub Actions](#github-actions) · [Docker](#docker) · [Kubernetes](#kubernetes) · [Terraform](#terraform) · [Ansible](#ansible) · [Linux](#linux) · [Ubuntu](#ubuntu) · [Arch Linux](#arch-linux) · [Debian](#debian) · [Neovim](#neovim) · [JetBrains](#jetbrains) · [Postman](#postman) · [Figma](#figma) · [Blender](#blender) · [PostgreSQL](#postgresql) · [MySQL](#mysql) · [SQLite](#sqlite) · [MongoDB](#mongodb) · [Redis](#redis) · [Supabase](#supabase) · [Firebase](#firebase) · [Vercel](#vercel) · [Netlify](#netlify) · [Cloudflare](#cloudflare) · [Google Cloud](#google-cloud) · [Vite](#vite) · [Webpack](#webpack) · [pnpm](#pnpm) · [ESLint](#eslint) · [Prettier](#prettier) · [Vitest](#vitest) · [Jest](#jest) · [Nginx](#nginx) · [Grafana](#grafana) · [Prometheus](#prometheus) · [Raspberry Pi](#raspberry-pi) · [Arduino](#arduino) · [Tailscale](#tailscale) · [Homebrew](#homebrew) · [Obsidian](#obsidian) · [Notion](#notion) · [Ollama](#ollama) · [Claude](#claude) · [Zed](#zed) · [tmux](#tmux) · [Zsh](#zsh) · [Podman](#podman) · [Helm](#helm) · [Argo](#argo) · [Jenkins](#jenkins) · [Sentry](#sentry) · [Proxmox](#proxmox) · [Home Assistant](#home-assistant) · [DuckDB](#duckdb) · [ClickHouse](#clickhouse) · [Kafka](#kafka) · [RabbitMQ](#rabbitmq) · [Elasticsearch](#elasticsearch) · [DigitalOcean](#digitalocean) · [Hetzner](#hetzner) · [Fly.io](#flyio) · [Kali Linux](#kali-linux) · [Wireshark](#wireshark) · [Burp Suite](#burp-suite) · [Aseprite](#aseprite) · [GitHub Copilot](#github-copilot) · [Cursor](#cursor) · [Android](#android) · [Xcode](#xcode) · [Android Studio](#android-studio) · [Fastlane](#fastlane) · [Gradle](#gradle) · [CMake](#cmake) · [Bazel](#bazel) · [PlatformIO](#platformio) · [ESP32](#esp32) · [STM32](#stm32) · [KiCad](#kicad) · [FreeCAD](#freecad) · [Fedora](#fedora) · [NixOS](#nixos) · [Vim](#vim) · [GNU Emacs](#gnu-emacs) · [Pulumi](#pulumi) · [OpenTofu](#opentofu) · [Vault](#vault) · [OpenTelemetry](#opentelemetry) · [Datadog](#datadog) · [PagerDuty](#pagerduty) · [Istio](#istio) · [K3s](#k3s) · [Flux](#flux) · [Trivy](#trivy) · [Dependabot](#dependabot) · [Renovate](#renovate) · [Cloudflare Workers](#cloudflare-workers) · [Apache Airflow](#apache-airflow) · [Snowflake](#snowflake) · [Jira](#jira) · [Mermaid](#mermaid) · [Zotero](#zotero) · [Overleaf](#overleaf) · [GraphQL](#graphql) · [Turborepo](#turborepo) · [Yarn](#yarn) · [Biome](#biome) · [Cypress](#cypress) · [CircleCI](#circleci) · [Codecov](#codecov) · [SonarQube](#sonarqube) · [Snyk](#snyk) · [Caddy](#caddy) · [Traefik](#traefik) · [WireGuard](#wireguard) · [OpenWrt](#openwrt) · [TrueNAS](#truenas) · [FreeBSD](#freebsd) · [Gitea](#gitea) · [Forgejo](#forgejo) · [Packer](#packer) · [Vagrant](#vagrant) · [Railway](#railway) · [Render](#render) · [IntelliJ IDEA](#intellij-idea) · [PyCharm](#pycharm) · [Helix](#helix) · [WezTerm](#wezterm) · [Alacritty](#alacritty) · [Fish](#fish) · [Nushell](#nushell) · [Neo4j](#neo4j) · [Kibana](#kibana) · [Apache Flink](#apache-flink) · [Databricks](#databricks) · [BigQuery](#bigquery) · [Airbyte](#airbyte) · [Prefect](#prefect) · [MLflow](#mlflow) · [Weights & Biases](#weights--biases) · [Metasploit](#metasploit) · [Parrot Security](#parrot-security) · [OWASP](#owasp) · [Inkscape](#inkscape) · [GIMP](#gimp) · [Krita](#krita) · [Excalidraw](#excalidraw) · [Logseq](#logseq) · [Read the Docs](#read-the-docs) · [Linear](#linear) · [Model Context Protocol](#model-context-protocol) · [Anthropic](#anthropic) · [Google Gemini](#google-gemini) · [LM Studio](#lm-studio) · [OpenRouter](#openrouter) · [Replicate](#replicate) · [FiveM](#fivem) · [Roblox](#roblox) · [Epic Games](#epic-games) · [GitBook](#gitbook)
 
 ## Git
 
@@ -1365,4 +1375,84 @@ Editors, databases, clouds, build tools and hardware.
 
 ```md
 ![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
+```
+
+## Model Context Protocol
+
+![Model Context Protocol](https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+
+```md
+![Model Context Protocol](https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+```
+
+## Anthropic
+
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+
+```md
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+```
+
+## Google Gemini
+
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+```md
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+```
+
+## LM Studio
+
+![LM Studio](https://img.shields.io/badge/LM%20Studio-000000?style=for-the-badge&logo=lmstudio&logoColor=white)
+
+```md
+![LM Studio](https://img.shields.io/badge/LM%20Studio-000000?style=for-the-badge&logo=lmstudio&logoColor=white)
+```
+
+## OpenRouter
+
+![OpenRouter](https://img.shields.io/badge/OpenRouter-94A3B8?style=for-the-badge&logo=openrouter&logoColor=white)
+
+```md
+![OpenRouter](https://img.shields.io/badge/OpenRouter-94A3B8?style=for-the-badge&logo=openrouter&logoColor=white)
+```
+
+## Replicate
+
+![Replicate](https://img.shields.io/badge/Replicate-000000?style=for-the-badge&logo=replicate&logoColor=white)
+
+```md
+![Replicate](https://img.shields.io/badge/Replicate-000000?style=for-the-badge&logo=replicate&logoColor=white)
+```
+
+## FiveM
+
+![FiveM](https://img.shields.io/badge/FiveM-F40552?style=for-the-badge&logo=fivem&logoColor=white)
+
+```md
+![FiveM](https://img.shields.io/badge/FiveM-F40552?style=for-the-badge&logo=fivem&logoColor=white)
+```
+
+## Roblox
+
+![Roblox](https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white)
+
+```md
+![Roblox](https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white)
+```
+
+## Epic Games
+
+![Epic Games](https://img.shields.io/badge/Epic%20Games-313131?style=for-the-badge&logo=epicgames&logoColor=white)
+
+```md
+![Epic Games](https://img.shields.io/badge/Epic%20Games-313131?style=for-the-badge&logo=epicgames&logoColor=white)
+```
+
+## GitBook
+
+![GitBook](https://img.shields.io/badge/GitBook-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black)
+
+```md
+![GitBook](https://img.shields.io/badge/GitBook-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black)
 ```

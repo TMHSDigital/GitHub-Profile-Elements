@@ -298,6 +298,18 @@ export const tools = [
   ['Logseq', '85C8C8', 'logseq'],
   ['Read the Docs', '000000', 'readthedocs'],
   ['Linear', '5E6AD2', 'linear'],
+  // AI agents and local models
+  ['Model Context Protocol', '000000', 'modelcontextprotocol'],
+  ['Anthropic', '191919', 'anthropic'],
+  ['Google Gemini', '8E75B2', 'googlegemini'],
+  ['LM Studio', '000000', 'lmstudio'],
+  ['OpenRouter', '94A3B8', 'openrouter'],
+  ['Replicate', '000000', 'replicate'],
+  // Game platforms and modding
+  ['FiveM', 'F40552', 'fivem'],
+  ['Roblox', '000000', 'roblox'],
+  ['Epic Games', '313131', 'epicgames'],
+  ['GitBook', 'BBDDE5', 'gitbook'],
 ];
 
 // [label, color, logo, profile URL pattern]. YOUR_HANDLE is the placeholder to replace.
@@ -358,6 +370,33 @@ export const socials = [
   ['SourceHut', '000000', 'sourcehut', 'https://sr.ht/~YOUR_HANDLE'],
   ['Bitbucket', '0052CC', 'bitbucket', 'https://bitbucket.org/YOUR_HANDLE'],
   ['HackerRank', '00EA64', 'hackerrank', 'https://www.hackerrank.com/profile/YOUR_HANDLE'],
+  // Security research
+  ['HackerOne', '494649', 'hackerone', 'https://hackerone.com/YOUR_HANDLE'],
+  ['Bugcrowd', 'F26822', 'bugcrowd', 'https://bugcrowd.com/YOUR_HANDLE'],
+  ['Keybase', '33A0FF', 'keybase', 'https://keybase.io/YOUR_HANDLE'],
+  // Learning and certificates
+  ['Credly', 'FF6B00', 'credly', 'https://www.credly.com/users/YOUR_HANDLE'],
+  ['freeCodeCamp', '0A0A23', 'freecodecamp', 'https://www.freecodecamp.org/YOUR_HANDLE'],
+  ['Codecademy', '1F4056', 'codecademy', 'https://www.codecademy.com/profiles/YOUR_HANDLE'],
+  ['Coursera', '0056D2', 'coursera', 'https://www.coursera.org/user/YOUR_ID'],
+  ['Udemy', 'A435F0', 'udemy', 'https://www.udemy.com/user/YOUR_HANDLE'],
+  ['Peerlist', '00AA45', 'peerlist', 'https://peerlist.io/YOUR_HANDLE'],
+  // Mods and makers
+  ['Modrinth', '00AF5C', 'modrinth', 'https://modrinth.com/user/YOUR_HANDLE'],
+  ['CurseForge', 'F16436', 'curseforge', 'https://www.curseforge.com/members/YOUR_HANDLE/projects'],
+  ['Game Jolt', 'CCFF00', 'gamejolt', 'https://gamejolt.com/@YOUR_HANDLE'],
+  ['Thingiverse', '248BFB', 'thingiverse', 'https://www.thingiverse.com/YOUR_HANDLE'],
+  ['Instructables', 'FABF15', 'instructables', 'https://www.instructables.com/member/YOUR_HANDLE'],
+  ['ArtStation', '13AFF0', 'artstation', 'https://www.artstation.com/YOUR_HANDLE'],
+  // Off the keyboard
+  ['Lichess', '000000', 'lichess', 'https://lichess.org/@/YOUR_HANDLE'],
+  ['Chess.com', '81B64C', 'chessdotcom', 'https://www.chess.com/member/YOUR_HANDLE'],
+  ['Strava', 'FC4C02', 'strava', 'https://www.strava.com/athletes/YOUR_ID'],
+  ['Letterboxd', '202830', 'letterboxd', 'https://letterboxd.com/YOUR_HANDLE'],
+  ['Last.fm', 'D51007', 'lastdotfm', 'https://www.last.fm/user/YOUR_HANDLE'],
+  ['SoundCloud', 'FF5500', 'soundcloud', 'https://soundcloud.com/YOUR_HANDLE'],
+  ['Bandcamp', '408294', 'bandcamp', 'https://YOUR_HANDLE.bandcamp.com'],
+  ['PayPal', '002991', 'paypal', 'https://paypal.me/YOUR_HANDLE'],
 ];
 
 // Status badges. `live` ones read GitHub data through shields.io and use DEMO_USER / DEMO_REPO in previews.
@@ -384,6 +423,13 @@ export const status = [
   { name: 'Closed issues', path: 'github/issues-closed/{repo}', query: {}, link: 'https://github.com/{repo}/issues?q=is%3Aclosed', live: true },
   { name: 'Created', path: 'github/created-at/{repo}', query: {}, link: 'https://github.com/{repo}', live: true },
   { name: 'Sponsors', path: 'github/sponsors/{user}', query: { logo: 'githubsponsors' }, link: 'https://github.com/sponsors/{user}', live: true, note: 'Shows 0 until you join GitHub Sponsors.' },
+  // Package registries. {pkg} is YOUR_PACKAGE in the snippet; the preview shows a well-known package.
+  { name: 'npm version', path: 'npm/v/{pkg}', demoPkg: 'typescript', query: { logo: 'npm' }, link: 'https://www.npmjs.com/package/{pkg}', live: true, note: 'The preview shows typescript. Put your package name where it says YOUR_PACKAGE.' },
+  { name: 'PyPI version', path: 'pypi/v/{pkg}', demoPkg: 'requests', query: { logo: 'pypi', logoColor: 'white' }, link: 'https://pypi.org/project/{pkg}/', live: true, note: 'The preview shows requests. Put your package name where it says YOUR_PACKAGE.' },
+  { name: 'crates.io version', path: 'crates/v/{pkg}', demoPkg: 'serde', query: { logo: 'rust' }, link: 'https://crates.io/crates/{pkg}', live: true, note: 'The preview shows serde. Put your crate name where it says YOUR_PACKAGE.' },
+  { name: 'Docker pulls', path: 'docker/pulls/{pkg}', demoPkg: 'library/postgres', query: { logo: 'docker', logoColor: 'white' }, link: 'https://hub.docker.com/r/{pkg}', live: true, note: 'The preview shows the official postgres image. Use your image as YOUR_HANDLE/YOUR_IMAGE.' },
+  { name: 'Homebrew version', path: 'homebrew/v/{pkg}', demoPkg: 'git', query: { logo: 'homebrew' }, link: 'https://formulae.brew.sh/formula/{pkg}', live: true, note: 'The preview shows git. Put your formula name where it says YOUR_PACKAGE.' },
+  { name: 'Release downloads', path: 'github/downloads/{repo}/total', query: { logo: 'github' }, link: 'https://github.com/{repo}/releases', live: true, note: 'Counts downloads of files attached to your GitHub releases.' },
   // Static status badges: [label, message, color]
   { name: 'Open to work', static: ['status', 'open to work', '2DA44E'] },
   { name: 'Currently busy', static: ['status', 'heads down', 'BF8700'] },
@@ -415,6 +461,10 @@ export const cards = [
   {
     id: 'top-langs', name: 'Top languages, compact', service: 'github-readme-stats', serviceUrl: 'https://github.com/anuraghazra/github-readme-stats',
     url: 'https://github-readme-stats.vercel.app/api/top-langs/?username={user}&layout=compact&hide_border=true&theme=github_dark', width: 340,
+  },
+  {
+    id: 'top-langs-donut', name: 'Top languages, donut', service: 'github-readme-stats', serviceUrl: 'https://github.com/anuraghazra/github-readme-stats',
+    url: 'https://github-readme-stats.vercel.app/api/top-langs/?username={user}&layout=donut&langs_count=6&hide_border=true', width: 340,
   },
   {
     id: 'pin', name: 'Pinned repo card', service: 'github-readme-stats', serviceUrl: 'https://github.com/anuraghazra/github-readme-stats',

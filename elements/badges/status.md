@@ -7,7 +7,7 @@ Live counts that shields.io reads from GitHub, and a few fixed labels. The previ
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#status)
 
 <details>
-<summary>All 35 at a glance</summary>
+<summary>All 41 at a glance</summary>
 <br>
 
 ![Followers](https://img.shields.io/github/followers/TMHSDigital?style=for-the-badge&label=followers&logo=github)
@@ -31,6 +31,12 @@ Live counts that shields.io reads from GitHub, and a few fixed labels. The previ
 ![Closed issues](https://img.shields.io/github/issues-closed/TMHSDigital/Am-I-Hacked?style=for-the-badge)
 ![Created](https://img.shields.io/github/created-at/TMHSDigital/Am-I-Hacked?style=for-the-badge)
 ![Sponsors](https://img.shields.io/github/sponsors/TMHSDigital?style=for-the-badge&logo=githubsponsors)
+![npm version](https://img.shields.io/npm/v/typescript?style=for-the-badge&logo=npm)
+![PyPI version](https://img.shields.io/pypi/v/requests?style=for-the-badge&logo=pypi&logoColor=white)
+![crates.io version](https://img.shields.io/crates/v/serde?style=for-the-badge&logo=rust)
+![Docker pulls](https://img.shields.io/docker/pulls/library/postgres?style=for-the-badge&logo=docker&logoColor=white)
+![Homebrew version](https://img.shields.io/homebrew/v/git?style=for-the-badge&logo=homebrew)
+![Release downloads](https://img.shields.io/github/downloads/TMHSDigital/Am-I-Hacked/total?style=for-the-badge&logo=github)
 ![Open to work](https://img.shields.io/badge/status-open%20to%20work-2DA44E?style=for-the-badge)
 ![Currently busy](https://img.shields.io/badge/status-heads%20down-BF8700?style=for-the-badge)
 ![Not taking requests](https://img.shields.io/badge/status-not%20taking%20requests-8C959F?style=for-the-badge)
@@ -50,7 +56,7 @@ Live counts that shields.io reads from GitHub, and a few fixed labels. The previ
 
 ## Contents
 
-[Followers](#followers) · [Stars across repos](#stars-across-repos) · [Repo stars](#repo-stars) · [Forks](#forks) · [Open issues](#open-issues) · [Open pull requests](#open-pull-requests) · [Last commit](#last-commit) · [Commit activity](#commit-activity) · [Latest release](#latest-release) · [Workflow status](#workflow-status) · [License](#license) · [Top language](#top-language) · [Repo size](#repo-size) · [Contributors](#contributors) · [Watchers](#watchers) · [Release date](#release-date) · [Commits since release](#commits-since-release) · [Code size](#code-size) · [Closed issues](#closed-issues) · [Created](#created) · [Sponsors](#sponsors) · [Open to work](#open-to-work) · [Currently busy](#currently-busy) · [Not taking requests](#not-taking-requests) · [Maintained](#maintained) · [Archived](#archived) · [PRs welcome](#prs-welcome) · [Currently learning](#currently-learning) · [Currently building](#currently-building) · [Time zone](#time-zone) · [Response time](#response-time) · [Pronouns](#pronouns) · [Speaks](#speaks) · [Hacktoberfest](#hacktoberfest) · [Mentoring](#mentoring)
+[Followers](#followers) · [Stars across repos](#stars-across-repos) · [Repo stars](#repo-stars) · [Forks](#forks) · [Open issues](#open-issues) · [Open pull requests](#open-pull-requests) · [Last commit](#last-commit) · [Commit activity](#commit-activity) · [Latest release](#latest-release) · [Workflow status](#workflow-status) · [License](#license) · [Top language](#top-language) · [Repo size](#repo-size) · [Contributors](#contributors) · [Watchers](#watchers) · [Release date](#release-date) · [Commits since release](#commits-since-release) · [Code size](#code-size) · [Closed issues](#closed-issues) · [Created](#created) · [Sponsors](#sponsors) · [npm version](#npm-version) · [PyPI version](#pypi-version) · [crates.io version](#cratesio-version) · [Docker pulls](#docker-pulls) · [Homebrew version](#homebrew-version) · [Release downloads](#release-downloads) · [Open to work](#open-to-work) · [Currently busy](#currently-busy) · [Not taking requests](#not-taking-requests) · [Maintained](#maintained) · [Archived](#archived) · [PRs welcome](#prs-welcome) · [Currently learning](#currently-learning) · [Currently building](#currently-building) · [Time zone](#time-zone) · [Response time](#response-time) · [Pronouns](#pronouns) · [Speaks](#speaks) · [Hacktoberfest](#hacktoberfest) · [Mentoring](#mentoring)
 
 ## Followers
 
@@ -222,6 +228,66 @@ Shows 0 until you join GitHub Sponsors.
 
 ```md
 [![Sponsors](https://img.shields.io/github/sponsors/YOUR_HANDLE?style=for-the-badge&logo=githubsponsors)](https://github.com/sponsors/YOUR_HANDLE)
+```
+
+## npm version
+
+![npm version](https://img.shields.io/npm/v/typescript?style=for-the-badge&logo=npm)
+
+The preview shows typescript. Put your package name where it says YOUR_PACKAGE.
+
+```md
+[![npm version](https://img.shields.io/npm/v/YOUR_PACKAGE?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/YOUR_PACKAGE)
+```
+
+## PyPI version
+
+![PyPI version](https://img.shields.io/pypi/v/requests?style=for-the-badge&logo=pypi&logoColor=white)
+
+The preview shows requests. Put your package name where it says YOUR_PACKAGE.
+
+```md
+[![PyPI version](https://img.shields.io/pypi/v/YOUR_PACKAGE?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/YOUR_PACKAGE/)
+```
+
+## crates.io version
+
+![crates.io version](https://img.shields.io/crates/v/serde?style=for-the-badge&logo=rust)
+
+The preview shows serde. Put your crate name where it says YOUR_PACKAGE.
+
+```md
+[![crates.io version](https://img.shields.io/crates/v/YOUR_PACKAGE?style=for-the-badge&logo=rust)](https://crates.io/crates/YOUR_PACKAGE)
+```
+
+## Docker pulls
+
+![Docker pulls](https://img.shields.io/docker/pulls/library/postgres?style=for-the-badge&logo=docker&logoColor=white)
+
+The preview shows the official postgres image. Use your image as YOUR_HANDLE/YOUR_IMAGE.
+
+```md
+[![Docker pulls](https://img.shields.io/docker/pulls/YOUR_HANDLE/YOUR_IMAGE?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/r/YOUR_HANDLE/YOUR_IMAGE)
+```
+
+## Homebrew version
+
+![Homebrew version](https://img.shields.io/homebrew/v/git?style=for-the-badge&logo=homebrew)
+
+The preview shows git. Put your formula name where it says YOUR_PACKAGE.
+
+```md
+[![Homebrew version](https://img.shields.io/homebrew/v/YOUR_PACKAGE?style=for-the-badge&logo=homebrew)](https://formulae.brew.sh/formula/YOUR_PACKAGE)
+```
+
+## Release downloads
+
+![Release downloads](https://img.shields.io/github/downloads/TMHSDigital/Am-I-Hacked/total?style=for-the-badge&logo=github)
+
+Counts downloads of files attached to your GitHub releases.
+
+```md
+[![Release downloads](https://img.shields.io/github/downloads/YOUR_HANDLE/YOUR_REPO/total?style=for-the-badge&logo=github)](https://github.com/YOUR_HANDLE/YOUR_REPO/releases)
 ```
 
 ## Open to work

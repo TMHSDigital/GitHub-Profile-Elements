@@ -26,7 +26,7 @@ const urls = new Map(); // url -> Set(where)
 const note = (url, where) => {
   url = url.replace(/&amp;/g, '&').trim();
   if (!/^https?:\/\//.test(url)) return;
-  if (/YOUR_HANDLE|YOUR_REPO|REPO_ONE|REPO_TWO|YOUR_ID/.test(url)) return; // placeholders; their previews are checked instead
+  if (/YOUR_HANDLE|YOUR_REPO|REPO_ONE|REPO_TWO|YOUR_ID|YOUR_PACKAGE|YOUR_IMAGE/.test(url)) return; // placeholders; their previews are checked instead
   if (!urls.has(url)) urls.set(url, new Set());
   urls.get(url).add(where);
 };
