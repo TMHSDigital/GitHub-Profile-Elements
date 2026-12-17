@@ -135,9 +135,11 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 
 .grid { display: grid; gap: 14px; }
 .shelf-badge .grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px; }
-.shelf-image .grid, .shelf-svg .grid { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); }
+.shelf-image .grid, .shelf-svg .grid { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 40px 32px; }
+#dividers .grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+#cards .grid { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
 #layouts .grid { grid-template-columns: minmax(0, 1fr); }
-#headers .grid { grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); }
+#headers .grid { grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); gap: 40px 32px; }
 #sections .grid { grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); align-items: start; }
 
 .tile { min-width: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 0; overflow: hidden; display: flex; flex-direction: column; }
@@ -145,8 +147,17 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 .tile .stage { grid-template-columns: minmax(0, 1fr); justify-items: center; }
 .tile .stage img { height: auto; max-width: min(100%, var(--w, 100%)); }
 .tile .stage { display: grid; place-items: center; padding: 18px 14px; min-height: 76px; border-bottom: 1px solid var(--rule); }
-.tile-image .stage { min-height: 150px; padding: 20px; }
-.tile-dividers .stage { min-height: 90px; }
+.tile-image .stage { min-height: 150px; padding: 20px; border: 1px solid var(--gh-light-border); }
+html[data-stage="dark"] .tile-image .stage { border-color: var(--gh-dark-border); }
+/* Image parts are figures, not cards: the GitHub stage, then one spec line with the name, theme,
+   actions and what it is. The snippet waits behind a toggle. */
+.tile-image { background: none; border: 0; overflow: visible; }
+.spec { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 0 0; }
+.spec h3 { font-size: 1rem; font-weight: 700; margin-right: auto; }
+.spec .blurb { flex-basis: 100%; }
+.spec .source { flex-basis: 100%; }
+.spec .snippet { margin-top: 6px; }
+.tile-dividers .stage { min-height: 70px; }
 .tile-dividers .stage img, .tile-headers .stage img { width: 100%; }
 /* Badges are rows, not boxes: the badge on its GitHub stage, its name under it, the two copy buttons
    at the right, a note if it needs one. A hairline separates rows. */

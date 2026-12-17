@@ -91,10 +91,9 @@ ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
     const service = e.service ? `<p class="blurb">Served by <a href="${esc(e.serviceUrl)}">${esc(e.service)}</a>. Public instance; you can deploy your own.</p>` : '';
     return `<article class="tile tile-image tile-${e.category}" id="${e.id}" data-name="${esc(`${e.name} ${e.service || ''} ${e.blurb || ''}`.toLowerCase())}" data-first="${esc(themes[0]?.url || '')}">
 <div class="stage"><img src="${esc(local(e.preview))}" alt=""${dims(e.preview)} loading="lazy" decoding="async"${e.width ? ` style="--w:${e.width}px"` : ''}></div>
-<div class="tile-body"><div class="tile-title"><h3>${esc(e.name)}</h3>${chips}</div>
+<div class="spec"><h3>${esc(e.name)}</h3>${chips}<div class="actions">${actions}</div>
 ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
-<pre class="snippet"><code>${esc(e.markdown)}</code></pre>
-<div class="actions">${actions}</div></div></article>`;
+<details class="source"><summary>Show snippet</summary><pre class="snippet"><code>${esc(e.markdown)}</code></pre></details></div></article>`;
   };
 
   const rewriteRendered = makeRewriter({ raw, sizes });
