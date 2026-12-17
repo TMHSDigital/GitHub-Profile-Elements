@@ -99,10 +99,10 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
   const rewriteRendered = makeRewriter({ raw, sizes });
 
   const blockTile = (e) => `<article class="tile tile-block tile-${e.kind}" id="${e.id}" data-name="${esc(`${e.name} ${e.blurb}`.toLowerCase())}">
-<div class="tile-body tile-body-top"><div class="tile-title"><h3>${esc(e.name)}</h3><button type="button" class="btn btn-sm" data-copy="source" aria-label="Copy Markdown for ${esc(e.name)}">Copy Markdown</button></div>
+<div class="spec"><h3>${esc(e.name)}</h3><button type="button" class="btn btn-sm" data-copy="source" aria-label="Copy Markdown for ${esc(e.name)}">Copy Markdown</button>
 <p class="blurb">${esc(e.blurb)}</p></div>
 <div class="stage stage-doc"><div class="markdown-body">${rewriteRendered(e.rendered)}</div></div>
-<div class="tile-body"><details class="source"><summary>Show source</summary><pre class="snippet"><code>${esc(e.markdown)}</code></pre></details></div></article>`;
+<details class="source"><summary>Show source</summary><pre class="snippet"><code>${esc(e.markdown)}</code></pre></details></article>`;
 
   const tile = (e) => (e.kind === 'badge' ? badgeTile(e) : e.kind === 'block' || e.kind === 'layout' ? blockTile(e) : imageTile(e));
 
