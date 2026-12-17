@@ -136,7 +136,21 @@ setStage(document.documentElement.dataset.stage || 'light', false);
 
 const tiles = $$('.tile');
 const root = document.documentElement;
+// Build a template preview from its <noscript> source (see scripts/site.mjs) when its tile comes
+// within reach of the viewport, and point its <picture> sources at the current stage.
+const inflate = (t) => {
+  const src = t.querySelector('noscript.doc');
+  if (!src) return;
+  src.insertAdjacentHTML('afterend', src.textContent);
+  src.remove();
+  const stage = document.documentElement.dataset.stage || 'light';
+  for (const s of t.querySelectorAll('source[data-scheme]')) s.media = s.dataset.scheme === stage ? 'all' : 'not all';
+};
 const release = (t) => { t.classList.add('on'); t.classList.remove('wait'); };
+const docs = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+  for (const e of entries) if (e.isIntersecting) { inflate(e.target); docs.unobserve(e.target); }
+}, { rootMargin: '1000px 0px' }) : null;
+for (const t of tiles) if (t.querySelector('noscript.doc')) { if (docs) docs.observe(t); else inflate(t); }
 const idle = window.requestIdleCallback || ((cb) => setTimeout(() => cb({ timeRemaining: () => 6 }), 40));
 let stream = null;
 // Release the shown tiles near the viewport now and the rest in idle batches. Called at load and
@@ -160,7 +174,7 @@ function startStream() {
   idle(step);
   stream = { stop() { stopped = true; near.disconnect(); } };
 }
-const releaseAll = () => { if (stream) stream.stop(); tiles.forEach(release); root.classList.add('ready'); };
+const releaseAll = () => { if (stream) stream.stop(); tiles.forEach((t) => { release(t); inflate(t); }); root.classList.add('ready'); };
 if ('IntersectionObserver' in window) {
   startStream();
   addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') releaseAll(); });
