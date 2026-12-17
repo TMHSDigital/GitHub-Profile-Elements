@@ -1,23 +1,15 @@
-<div align="center">
-
 <img src="assets/repo-header.svg" width="100%" alt="GitHub Profile Elements: badges, cards, banners and templates for your profile README.">
 
-[![Gallery](https://img.shields.io/badge/gallery-live%20previews-2F5BEA?style=for-the-badge&labelColor=0D1117&logo=githubpages&logoColor=E6EDF3)](https://tmhsdigital.github.io/GitHub-Profile-Elements/)
-[![Check](https://img.shields.io/github/actions/workflow/status/TMHSDigital/GitHub-Profile-Elements/check.yml?branch=main&style=for-the-badge&label=links%20checked&labelColor=0D1117&logo=githubactions&logoColor=E6EDF3)](https://github.com/TMHSDigital/GitHub-Profile-Elements/actions/workflows/check.yml)
-[![License](https://img.shields.io/github/license/TMHSDigital/GitHub-Profile-Elements?style=for-the-badge&labelColor=0D1117&color=3FD0B6)](LICENSE)
-
-</div>
-
 A parts bin for the README on your GitHub profile: badges sorted by category, stats cards,
-header banners, dividers, animated SVGs, section templates and complete layouts.
-Every element has a rendered preview next to the snippet you paste, and every image URL
-in the library is checked on a schedule so you don't paste a broken one.
+header banners, dividers, animated SVGs, section templates and complete layouts. Each one is
+shown the way GitHub renders it, next to the snippet you paste, and every image URL is checked
+weekly so you don't paste a broken one.
 
-**[Open the gallery](https://tmhsdigital.github.io/GitHub-Profile-Elements/)** to switch badge styles,
-preview on GitHub's light and dark themes, build a header with your own name, or make a custom
-badge with the badge maker. The **[README assembler](https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html)**
-puts a whole profile README together from a header, the sections you pick in the order you want,
-your badges and a divider, then lets you copy it or download `README.md`.
+The [gallery](https://tmhsdigital.github.io/GitHub-Profile-Elements/) has live previews on
+GitHub's light and dark backgrounds, a builder that puts your name on a header, and a badge
+maker. The [README assembler](https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html)
+puts a whole profile README together from a header, the sections you pick, your badges and a
+divider, and gives you `README.md` to copy or download.
 
 <img src="assets/dividers/divider-trace.svg" width="100%" alt="">
 
@@ -50,22 +42,24 @@ Make your own version with the gallery's builder, save the `.svg` into your prof
 (for example `assets/header.svg`), and point the `<img>` at that file. Dividers and the commit
 graph have no text and are fine to link straight from this repository.
 
-## A few things worth knowing
+## Before you paste
 
-- **Stats cards come from other people's servers.** The free public instances of
-  github-readme-stats and friends are rate-limited and sometimes go down. The
-  [stats cards page](elements/stats-cards.md) links each project; most explain how to deploy
-  your own instance in a few minutes. Services that were failing when this library was last
-  checked (profile trophies, the activity graph, the visitor counter) are left out.
-- **Animations in an `<img>` work, scripts don't.** GitHub serves images through a proxy and
-  browsers render SVG images without JavaScript or web fonts. Everything here uses CSS animation
-  and system font stacks, and stops moving when a visitor's OS asks for reduced motion.
-- **Light and dark readers.** Use `<picture>` with `prefers-color-scheme` to send each reader a
-  matching image. The [theme-aware image](elements/sections.md#theme-aware-image) section shows how.
+Stats cards come from other people's servers. The free public instances of github-readme-stats
+and the rest are rate-limited and sometimes go down. The [stats cards page](elements/stats-cards.md)
+links each project, and most explain how to run your own copy in a few minutes. Services that were
+failing when the library was last checked (profile trophies, the activity graph, the visitor
+counter) are left out.
+
+Animations work inside an `<img>`; scripts don't. GitHub serves images through a proxy, and
+browsers render SVG images without JavaScript or web fonts. Everything here uses CSS animation
+and system fonts, and holds still when a visitor's system asks for reduced motion.
+
+To give light and dark readers a matching image, use `<picture>` with `prefers-color-scheme`.
+The [theme-aware image](elements/sections.md#theme-aware-image) section shows how.
 
 ## How the library is built
 
-Everything is generated from two files, so adding an element means editing data, not markdown.
+The catalog and the SVG generators are data and code; everything you browse is generated from them, so adding an element means editing data, not Markdown.
 
 | File | Role |
 |---|---|
