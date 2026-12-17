@@ -42,21 +42,21 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 /* ---------- builder: a drawing sheet with its title block ---------- */
 .builder { max-width: 1320px; margin: 0 auto; padding: 22px 28px 48px; }
 .site-line { margin: 0 0 18px; max-width: 70ch; color: var(--muted); }
-.sheet { display: grid; grid-template-columns: minmax(0, 1fr) 360px; border: 1.5px solid var(--ink); }
+.sheet { display: grid; grid-template-columns: minmax(0, 1fr) 22.5rem; border: 1.5px solid var(--ink); }
 .sheet-view {
   padding: 28px; border-right: 1.5px solid var(--ink); display: grid; align-content: center;
   background: linear-gradient(var(--rule-faint) 1px, transparent 1px) 0 0 / 24px 24px, linear-gradient(90deg, var(--rule-faint) 1px, transparent 1px) 0 0 / 24px 24px, var(--page);
 }
 .titleblock { display: flex; flex-direction: column; background: var(--page); }
 .titleblock h1 { font-size: 1.125rem; line-height: 1.3; margin: 0; padding: 12px 12px 10px; border-bottom: 1px solid var(--ink); }
-.titleblock .field, .titleblock .field-row { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0; border-bottom: 1px solid var(--ink); font-weight: 400; }
+.titleblock .field, .titleblock .field-row { display: grid; grid-template-columns: 7.25rem minmax(0, 1fr); gap: 0; border-bottom: 1px solid var(--ink); font-weight: 400; }
 .titleblock .field > span, .titleblock .field-label { padding: 10px; border-right: 1px solid var(--ink); color: var(--muted); font-size: 0.8125rem; font-weight: 400; }
 .titleblock .field input, .titleblock .field textarea, .titleblock .field select { border: 0; background: transparent; padding: 9px 10px; min-width: 0; }
 .titleblock .field input:hover, .titleblock .field textarea:hover, .titleblock .field select:hover { box-shadow: none; background: var(--surface); }
 .titleblock .field :focus-visible { outline-offset: -2px; }
 /* The theme row keeps its label in the label column however many themes wrap beside it. */
-.titleblock .field-row { position: relative; display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 10px 6px 126px; align-items: center; min-height: 44px; }
-.titleblock .field-row .field-label { position: absolute; left: 0; top: 0; bottom: 0; width: 116px; display: flex; align-items: center; margin: 0; }
+.titleblock .field-row { position: relative; display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 10px 6px calc(7.25rem + 10px); align-items: center; min-height: 44px; }
+.titleblock .field-row .field-label { position: absolute; left: 0; top: 0; bottom: 0; width: 7.25rem; display: flex; align-items: center; margin: 0; }
 #fields { display: grid; gap: 0; }
 .builder-actions { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--ink); }
 .builder-actions .btn { border: 0; justify-content: center; padding: 13px 10px; }
@@ -272,9 +272,9 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
   .masthead-links .wide-only { display: none; }
   .sheet-view { padding: 10px; }
   .stage-lg { padding: 10px; min-height: 0; }
-  .titleblock .field { grid-template-columns: 96px minmax(0, 1fr); }
-  .titleblock .field-row { padding-left: 106px; }
-  .titleblock .field-row .field-label { width: 96px; }
+  .titleblock .field { grid-template-columns: 6rem minmax(0, 1fr); }
+  .titleblock .field-row { padding-left: calc(6rem + 10px); }
+  .titleblock .field-row .field-label { width: 6rem; }
   .bench-search { margin-left: 0; flex-basis: 100%; }
   .shelf-image .grid, .shelf-svg .grid, #sections .grid, #headers .grid { grid-template-columns: 1fr; }
   .shelf-badge .grid { grid-template-columns: 1fr; }
