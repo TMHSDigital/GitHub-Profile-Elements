@@ -590,6 +590,10 @@ export const sections = [
   { id: 'good-first-issues', name: 'Good first issues', blurb: 'A live count of good first issues across your repositories, then one row per project with where to start.' },
   { id: 'hackathons', name: 'Hackathons and awards', blurb: 'Year, event, placing and project, with the placing as a small badge.' },
   { id: 'spoken-languages', name: 'Languages I speak', blurb: 'The human languages you read and write, with CEFR levels and what you are happy to do in each.' },
+  { id: 'contribution-snake', name: 'Contribution snake', blurb: 'A snake that eats your contribution graph, in light and dark, with the nightly workflow that draws it.' },
+  { id: 'keys', name: 'Keys', blurb: 'Where to find your GPG and SSH public keys on GitHub, so people can check that signed work is yours.' },
+  { id: 'disclosure', name: 'Report a vulnerability', blurb: 'How to report a security problem privately, and what you promise in return.' },
+  { id: 'mcp-servers', name: 'MCP servers', blurb: 'The MCP servers you maintain, what each lets an agent do, live releases, and the line that installs one.' },
 ];
 
 export const layouts = [
@@ -612,4 +616,6 @@ export const layouts = [
   { id: 'devrel', name: 'Developer advocate and writer', blurb: 'For people whose product is explanation: writing, talks, the docs tooling you run, and office hours for anyone stuck.' },
   { id: 'freelancer', name: 'Freelancer', blurb: 'Says you are available and what you can be hired for, how long each kind of job takes, and how to book a call.' },
   { id: 'educator', name: 'Educator', blurb: 'For teachers and course authors: free courses with live stars, what you are learning alongside your students, and issues they can fix first.' },
+  { id: 'ai-tools', name: 'AI agent tooling', blurb: 'For people who build MCP servers and editor plugins: what each server lets an agent do, the agents it works with, and the rules you build by.' },
+  { id: 'modder', name: 'Game modder', blurb: 'Mods with live download counts, install steps a server owner can follow, and the mod sites you publish on.' },
 ];

@@ -263,6 +263,10 @@
   107,
   28
  ],
+ "https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white": [
+  65,
+  20
+ ],
  "https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white": [
   96,
   28
@@ -326,6 +330,10 @@
  "https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white": [
   131,
   28
+ ],
+ "https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white": [
+  65,
+  20
  ],
  "https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white": [
   98,
@@ -519,6 +527,10 @@
   76,
   28
  ],
+ "https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white": [
+  59,
+  20
+ ],
  "https://img.shields.io/badge/FiveM-F40552?style=for-the-badge&logo=fivem&logoColor=white": [
   85,
   28
@@ -626,6 +638,10 @@
  "https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white": [
   63,
   28
+ ],
+ "https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white": [
+  61,
+  20
  ],
  "https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white": [
   90,
@@ -875,6 +891,10 @@
   55,
   20
  ],
+ "https://img.shields.io/badge/LM%20Studio-000000?style=flat-square&logo=lmstudio&logoColor=white": [
+  83,
+  20
+ ],
  "https://img.shields.io/badge/LM%20Studio-000000?style=for-the-badge&logo=lmstudio&logoColor=white": [
   118,
   28
@@ -927,6 +947,10 @@
   97,
   28
  ],
+ "https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white": [
+  47,
+  20
+ ],
  "https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white": [
   70,
   28
@@ -978,6 +1002,10 @@
  "https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white": [
   143,
   28
+ ],
+ "https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white": [
+  155,
+  20
  ],
  "https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white": [
   231,
@@ -1086,6 +1114,10 @@
  "https://img.shields.io/badge/Odin-3882D2?style=for-the-badge&logo=odin&logoColor=white": [
   79,
   28
+ ],
+ "https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white": [
+  67,
+  20
  ],
  "https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white": [
   98,
@@ -1855,9 +1887,17 @@
   170,
   28
  ],
+ "https://img.shields.io/github/downloads/TMHSDigital/Am-I-Hacked/total?style=flat-square&label=": [
+  17,
+  20
+ ],
  "https://img.shields.io/github/downloads/TMHSDigital/Am-I-Hacked/total?style=for-the-badge&logo=github": [
   152,
   28
+ ],
+ "https://img.shields.io/github/downloads/TMHSDigital/subenum/total?style=flat-square&label=": [
+  35,
+  20
  ],
  "https://img.shields.io/github/followers/TMHSDigital?style=for-the-badge&label=followers&logo=github": [
   155,
@@ -2014,6 +2054,10 @@
  "https://img.shields.io/pypi/v/requests?style=for-the-badge&logo=pypi&logoColor=white": [
   144,
   28
+ ],
+ "https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg": [
+  880,
+  192
  ],
  "https://skillicons.dev/icons?i=ts,py,go,rust,docker,linux,postgres,neovim&perline=8": [
   442,

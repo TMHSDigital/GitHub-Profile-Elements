@@ -8,7 +8,7 @@ Rendered here by GitHub, with the source underneath. Replace `YOUR_HANDLE`, `REP
 
 ## Contents
 
-[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq) · [Upstream contributions](#upstream-contributions) · [Publications](#publications) · [What I use](#what-i-use) · [Certifications](#certifications) · [Support my work](#support-my-work) · [Bookshelf](#bookshelf) · [Away notice](#away-notice) · [Office hours](#office-hours) · [Good first issues](#good-first-issues) · [Hackathons and awards](#hackathons-and-awards) · [Languages I speak](#languages-i-speak)
+[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq) · [Upstream contributions](#upstream-contributions) · [Publications](#publications) · [What I use](#what-i-use) · [Certifications](#certifications) · [Support my work](#support-my-work) · [Bookshelf](#bookshelf) · [Away notice](#away-notice) · [Office hours](#office-hours) · [Good first issues](#good-first-issues) · [Hackathons and awards](#hackathons-and-awards) · [Languages I speak](#languages-i-speak) · [Contribution snake](#contribution-snake) · [Keys](#keys) · [Report a vulnerability](#report-a-vulnerability) · [MCP servers](#mcp-servers)
 
 ## Intro
 
@@ -855,6 +855,210 @@ The human languages you read and write, with CEFR levels and what you are happy 
 | Japanese | A2, learning | read along, reply slowly |
 
 <sub>Levels use the CEFR scale, A1 to C2. Open issues in any of these and I will answer in the same language.</sub>
+```
+
+</details>
+
+## Contribution snake
+
+A snake that eats your contribution graph, in light and dark, with the nightly workflow that draws it.
+
+#### Contribution snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
+  <img alt="A snake eating the squares of my contribution graph" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
+</picture>
+
+<details>
+<summary>The workflow that draws it</summary>
+
+Save this as `.github/workflows/snake.yml` in your profile repository. It redraws the snake every night into a branch called `output`, which the image above reads from.
+
+```yaml
+name: snake
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+</details>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Contribution snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_HANDLE/YOUR_HANDLE/output/github-contribution-grid-snake-dark.svg">
+  <img alt="A snake eating the squares of my contribution graph" src="https://raw.githubusercontent.com/YOUR_HANDLE/YOUR_HANDLE/output/github-contribution-grid-snake.svg">
+</picture>
+
+<details>
+<summary>The workflow that draws it</summary>
+
+Save this as `.github/workflows/snake.yml` in your profile repository. It redraws the snake every night into a branch called `output`, which the image above reads from.
+
+```yaml
+name: snake
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+</details>
+```
+
+</details>
+
+## Keys
+
+Where to find your GPG and SSH public keys on GitHub, so people can check that signed work is yours.
+
+#### Keys
+My commits and release tags are signed. To check that something really came from me:
+
+| What | Where |
+|---|---|
+| GPG public keys | [github.com/TMHSDigital.gpg](https://github.com/TMHSDigital.gpg) |
+| SSH public keys | [github.com/TMHSDigital.keys](https://github.com/TMHSDigital.keys) |
+| GPG fingerprint | `[your key's fingerprint, from gpg --fingerprint]` |
+
+<a href="https://keybase.io/TMHSDigital"><img src="https://img.shields.io/badge/Keybase-33A0FF?style=for-the-badge&logo=keybase&logoColor=white" alt="Keybase"></a>
+
+<sub>If a message says it is from me and is not signed, ask me through one of the links above before you trust it.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Keys
+My commits and release tags are signed. To check that something really came from me:
+
+| What | Where |
+|---|---|
+| GPG public keys | [github.com/YOUR_HANDLE.gpg](https://github.com/YOUR_HANDLE.gpg) |
+| SSH public keys | [github.com/YOUR_HANDLE.keys](https://github.com/YOUR_HANDLE.keys) |
+| GPG fingerprint | `[your key's fingerprint, from gpg --fingerprint]` |
+
+<a href="https://keybase.io/YOUR_HANDLE"><img src="https://img.shields.io/badge/Keybase-33A0FF?style=for-the-badge&logo=keybase&logoColor=white" alt="Keybase"></a>
+
+<sub>If a message says it is from me and is not signed, ask me through one of the links above before you trust it.</sub>
+```
+
+</details>
+
+## Report a vulnerability
+
+How to report a security problem privately, and what you promise in return.
+
+#### Found a security problem?
+Please don't open a public issue. Report it privately instead:
+
+1. On the repository, go to **Security**, then **Report a vulnerability**. For [Am-I-Hacked](https://github.com/TMHSDigital/Am-I-Hacked) that is [this form](https://github.com/TMHSDigital/Am-I-Hacked/security/advisories/new).
+2. Or email you@example.com, encrypted to [my GPG key](https://github.com/TMHSDigital.gpg) if you can.
+
+I reply within [how many working days], fix confirmed issues before saying anything in public, and credit you in the advisory unless you would rather I didn't.
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Found a security problem?
+Please don't open a public issue. Report it privately instead:
+
+1. On the repository, go to **Security**, then **Report a vulnerability**. For [REPO_ONE](https://github.com/YOUR_HANDLE/REPO_ONE) that is [this form](https://github.com/YOUR_HANDLE/REPO_ONE/security/advisories/new).
+2. Or email you@example.com, encrypted to [my GPG key](https://github.com/YOUR_HANDLE.gpg) if you can.
+
+I reply within [how many working days], fix confirmed issues before saying anything in public, and credit you in the advisory unless you would rather I didn't.
+```
+
+</details>
+
+## MCP servers
+
+The MCP servers you maintain, what each lets an agent do, live releases, and the line that installs one.
+
+#### MCP servers
+Servers that give AI agents narrow, local access to real tools. Each one lists every tool it exposes in its README, so you can see what an agent may call before you install it.
+
+| Server | What an agent can do with it | Latest |
+|---|---|---|
+| [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked) | Read the state of a local service and change it only when you allow writes. | ![Release](https://img.shields.io/github/v/release/TMHSDigital/Am-I-Hacked?style=flat-square&label=) |
+| [**subenum**](https://github.com/TMHSDigital/subenum) | Search and summarize, read-only. | ![Release](https://img.shields.io/github/v/release/TMHSDigital/subenum?style=flat-square&label=) |
+
+Add one to Claude Code:
+
+```sh
+claude mcp add Am-I-Hacked -- npx -y Am-I-Hacked
+```
+
+Or to any client that reads an `mcpServers` config:
+
+```json
+{ "mcpServers": { "Am-I-Hacked": { "command": "npx", "args": ["-y", "Am-I-Hacked"] } } }
+```
+
+<details>
+<summary>Source</summary>
+
+```md
+#### MCP servers
+Servers that give AI agents narrow, local access to real tools. Each one lists every tool it exposes in its README, so you can see what an agent may call before you install it.
+
+| Server | What an agent can do with it | Latest |
+|---|---|---|
+| [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE) | Read the state of a local service and change it only when you allow writes. | ![Release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) |
+| [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO) | Search and summarize, read-only. | ![Release](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) |
+
+Add one to Claude Code:
+
+```sh
+claude mcp add REPO_ONE -- npx -y REPO_ONE
+```
+
+Or to any client that reads an `mcpServers` config:
+
+```json
+{ "mcpServers": { "REPO_ONE": { "command": "npx", "args": ["-y", "REPO_ONE"] } } }
+```
 ```
 
 </details>
