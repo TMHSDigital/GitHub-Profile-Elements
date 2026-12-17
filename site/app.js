@@ -148,7 +148,7 @@ function startStream() {
   let next = 0, stopped = false;
   const near = new IntersectionObserver((entries) => {
     for (const e of entries) if (e.isIntersecting) { release(e.target); near.unobserve(e.target); }
-  }, { rootMargin: '1200px 0px' });
+  }, { rootMargin: '400px 0px' });
   list.forEach((t) => near.observe(t));
   const step = (deadline) => {
     if (stopped) return;
