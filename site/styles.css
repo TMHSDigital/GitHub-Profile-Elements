@@ -134,7 +134,7 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 .empty { color: var(--muted); font-style: italic; }
 
 .grid { display: grid; gap: 14px; }
-.shelf-badge .grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.shelf-badge .grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px; }
 .shelf-image .grid, .shelf-svg .grid { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); }
 #layouts .grid { grid-template-columns: minmax(0, 1fr); }
 #headers .grid { grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); }
@@ -148,10 +148,20 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 .tile-image .stage { min-height: 150px; padding: 20px; }
 .tile-dividers .stage { min-height: 90px; }
 .tile-dividers .stage img, .tile-headers .stage img { width: 100%; }
-.tile-foot { display: flex; align-items: center; gap: 8px; padding: 10px 12px; flex-wrap: wrap; }
-.tile-foot h3 { flex: 1 1 100%; min-width: 0; }
-.tile-badge .tile-foot { gap: 8px 6px; }
-.tag { font: 600 0.6875rem/1 var(--sans); color: #0B6E4F; background: #D8F3E7; border-radius: 0; padding: 4px 6px; }
+/* Badges are rows, not boxes: the badge on its GitHub stage, its name under it, the two copy buttons
+   at the right, a note if it needs one. A hairline separates rows. */
+.tile-badge {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; grid-template-areas: "stage stage md html" "name tag md html" "note note note note";
+  align-items: center; gap: 2px 6px; padding: 10px 0; background: none; border: 0; border-bottom: 1px solid var(--rule-faint); overflow: visible;
+}
+.tile-badge .stage { grid-area: stage; justify-self: start; display: block; min-height: 0; padding: 5px 7px; border: 0; line-height: 0; }
+.tile-badge .stage img { height: 28px; width: auto; max-width: 100%; }
+.tile-badge h3 { grid-area: name; font-size: 0.875rem; font-weight: 400; color: var(--muted); }
+.tile-badge .tag { grid-area: tag; }
+.tile-badge [data-copy="md"] { grid-area: md; }
+.tile-badge [data-copy="html"] { grid-area: html; }
+.tile-badge .note { grid-area: note; padding: 4px 0 0; }
+.tag { font: 600 0.75rem/1 var(--sans); color: #0B6E4F; }
 .note { margin: 0; padding: 0 12px 10px; font-size: 0.8125rem; color: var(--muted); }
 .tile-body { padding: 14px 16px; display: grid; gap: 10px; }
 .tile-body-top { border-bottom: 1px solid var(--rule); }
@@ -212,8 +222,8 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
    anchors land where expected. */
 .tile { content-visibility: auto; contain-intrinsic-size: auto 440px; }
 .tile-dividers { contain-intrinsic-size: auto 320px; }
-.tile-badge { contain-intrinsic-size: auto 155px; }
-.tile-noted { contain-intrinsic-size: auto 205px; }
+.tile-badge { contain-intrinsic-size: auto 72px; }
+.tile-noted { contain-intrinsic-size: auto 110px; }
 .tile-block { contain-intrinsic-size: auto 525px; }
 .tile-layout { contain-intrinsic-size: auto 920px; }
 /* content-visibility: auto still lays each tile out once before it knows it is off screen, which on a
@@ -244,7 +254,7 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
 @media (max-width: 640px) {
   :root { --bench-h: 0px; }
   .bench { position: static; }
-  .tile-badge .btn-sm { padding: 6px 8px; font-size: 0.75rem; }
+  .tile-badge .btn-sm { padding: 6px 8px; font-size: 0.8125rem; }
   .masthead-inner, .builder, .bench-inner, .catalog { padding-left: 16px; padding-right: 16px; }
   .masthead-links .wide-only { display: none; }
   .sheet-view { padding: 10px; }
@@ -253,7 +263,7 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
   .titleblock .field-row .field-label { width: 84px; }
   .bench-search { margin-left: 0; flex-basis: 100%; }
   .shelf-image .grid, .shelf-svg .grid, #sections .grid, #headers .grid { grid-template-columns: 1fr; }
-  .shelf-badge .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+  .shelf-badge .grid { grid-template-columns: 1fr; }
   .tile .stage-doc { padding: 16px; }
   .brand { font-size: 0.9375rem; }
 }

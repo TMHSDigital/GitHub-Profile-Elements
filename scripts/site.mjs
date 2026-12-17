@@ -74,7 +74,7 @@ export function renderSite({ template, raw, elements, categories, sizes }) {
     const snippetSrc = e.markdown.match(/!\[[^\]]*\]\(([^)]+)\)/)[1];
     return `<article class="tile tile-badge${e.note ? ' tile-noted' : ''}" id="${e.id}" data-name="${esc(e.name.toLowerCase())}" data-alt="${esc(e.name)}" data-src="${esc(snippetSrc)}"${link ? ` data-link="${esc(link[1])}"` : ''}>
 <div class="stage"><img src="${esc(e.preview)}" alt=""${dims(e.preview)} loading="lazy" decoding="async" data-shields></div>
-<div class="tile-foot"><h3>${esc(e.name)}</h3>${e.live ? '<span class="tag" title="Reads live data from GitHub">live</span>' : ''}<button type="button" class="btn btn-sm" data-copy="md" aria-label="Copy Markdown for ${esc(e.name)}">Markdown</button><button type="button" class="btn btn-sm btn-quiet" data-copy="html" aria-label="Copy HTML for ${esc(e.name)}">HTML</button></div>
+<h3>${esc(e.name)}</h3>${e.live ? '<span class="tag" title="Reads live data from GitHub">live</span>' : ''}<button type="button" class="btn btn-sm" data-copy="md" aria-label="Copy Markdown for ${esc(e.name)}">Markdown</button><button type="button" class="btn btn-sm btn-quiet" data-copy="html" aria-label="Copy HTML for ${esc(e.name)}">HTML</button>
 ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
   };
 
