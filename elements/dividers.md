@@ -2,7 +2,7 @@
 
 # Dividers
 
-Thin 1200×40 rules in mid-tone colors that read on both light and dark GitHub themes. Safe to hotlink.
+1200 by 40, in mid-tones that read on light and dark GitHub. Link them straight from this repository.
 
 [Back to the index](../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#dividers)
 

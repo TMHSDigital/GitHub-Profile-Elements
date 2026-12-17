@@ -2,7 +2,7 @@
 
 # Stats cards and hosted services
 
-Cards rendered by free public services. They are run by other people: public instances can rate-limit or go offline, and each project explains how to deploy your own copy. Every URL here is checked by `scripts/check.mjs`. Previews use the TMHSDigital account; snippets use `YOUR_HANDLE`.
+Drawn by free services that other people run, so now and then one is slow or down. Each project explains how to host your own. The previews use the TMHSDigital account; the snippets say `YOUR_HANDLE`.
 
 [Back to the index](../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#cards)
 

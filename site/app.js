@@ -81,7 +81,7 @@ styleSel.addEventListener('change', () => {
   state.style = styleSel.value;
   try { localStorage.setItem('gpe-style', state.style); } catch {}
   applyStyle();
-  say(`Badges now use style=${state.style}`);
+  say(`Badges now in the ${state.style} style`);
 });
 
 /* ---------- catalog actions (one delegated listener) ---------- */
@@ -178,6 +178,7 @@ $('#filter').addEventListener('input', (ev) => {
     if (!own.length) continue;
     const any = own.some((t) => !t.hidden);
     $('.empty', s).hidden = any;
+    if (!any) $('.empty', s).textContent = `No parts here match “${q}”. Try another word, or make one in the badge maker.`;
     s.classList.toggle('is-empty', !any);
   }
   clearTimeout(filterTimer);

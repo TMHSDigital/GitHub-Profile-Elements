@@ -2,7 +2,7 @@
 
 # Section templates
 
-Building blocks for a profile README. Each preview below is the template rendered by GitHub, followed by the source to copy. Replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+Rendered here by GitHub, with the source underneath. Replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
 
 [Back to the index](../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#sections)
 

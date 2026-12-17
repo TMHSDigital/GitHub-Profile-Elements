@@ -201,16 +201,16 @@ write(CACHE_FILE, JSON.stringify(used, null, 1));
 /* ---------- markdown pages ---------- */
 
 const CATS = [
-  { key: 'languages', title: 'Language badges', file: 'elements/badges/languages.md', intro: 'Programming and markup languages. Brand colors from each project; logos from Simple Icons.' },
+  { key: 'languages', title: 'Language badges', file: 'elements/badges/languages.md', intro: 'Brand colors from each project, logos from Simple Icons.' },
   { key: 'frameworks', title: 'Framework and runtime badges', file: 'elements/badges/frameworks.md', intro: 'Frameworks, runtimes, engines and libraries.' },
   { key: 'tools', title: 'Tool and platform badges', file: 'elements/badges/tools.md', intro: 'Editors, databases, clouds, build tools and hardware.' },
-  { key: 'socials', title: 'Social and contact badges', file: 'elements/badges/socials.md', intro: 'Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR_INVITE`) in the link.' },
-  { key: 'status', title: 'Status and repo stat badges', file: 'elements/badges/status.md', intro: `Live counts read from GitHub by shields.io, plus static status labels. Previews show [${C.DEMO_REPO}](https://github.com/${C.DEMO_REPO}); the snippets use \`YOUR_HANDLE/YOUR_REPO\`.` },
-  { key: 'cards', title: 'Stats cards and hosted services', file: 'elements/stats-cards.md', intro: 'Cards rendered by free public services. They are run by other people: public instances can rate-limit or go offline, and each project explains how to deploy your own copy. Every URL here is checked by `scripts/check.mjs`. Previews use the TMHSDigital account; snippets use `YOUR_HANDLE`.' },
-  { key: 'headers', title: 'Header banners', file: 'elements/headers.md', intro: 'Original 1200×300 SVG banners in three themes. They contain your name, so make your own copy: use the builder on the [gallery site](PAGES), or download the SVG, edit the text, and commit it to your profile repo as `assets/header.svg`.' },
-  { key: 'dividers', title: 'Dividers', file: 'elements/dividers.md', intro: 'Thin 1200×40 rules in mid-tone colors that read on both light and dark GitHub themes. Safe to hotlink.' },
-  { key: 'animated', title: 'Animated SVGs', file: 'elements/animated.md', intro: 'CSS and SMIL animations that GitHub plays inside an `<img>`. Each one stops moving for visitors who ask their OS for reduced motion. The ones with your text in them can be customized on the gallery site.' },
-  { key: 'sections', title: 'Section templates', file: 'elements/sections.md', intro: 'Building blocks for a profile README. Each preview below is the template rendered by GitHub, followed by the source to copy. Replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.' },
+  { key: 'socials', title: 'Social and contact badges', file: 'elements/badges/socials.md', intro: 'Each one links to your profile there. Put your handle where it says `YOUR_HANDLE`; a few want `YOUR_ID` or `YOUR_INVITE` instead.' },
+  { key: 'status', title: 'Status and repo stat badges', file: 'elements/badges/status.md', intro: `Live counts that shields.io reads from GitHub, and a few fixed labels. The previews show [${C.DEMO_REPO}](https://github.com/${C.DEMO_REPO}); the snippets say \`YOUR_HANDLE/YOUR_REPO\`.` },
+  { key: 'cards', title: 'Stats cards and hosted services', file: 'elements/stats-cards.md', intro: 'Drawn by free services that other people run, so now and then one is slow or down. Each project explains how to host your own. The previews use the TMHSDigital account; the snippets say `YOUR_HANDLE`.' },
+  { key: 'headers', title: 'Header banners', file: 'elements/headers.md', intro: '1200 by 300, in three themes. They carry your name, so make your own copy in the [header builder](PAGES) and save it in your profile repository as `assets/header.svg`.' },
+  { key: 'dividers', title: 'Dividers', file: 'elements/dividers.md', intro: '1200 by 40, in mid-tones that read on light and dark GitHub. Link them straight from this repository.' },
+  { key: 'animated', title: 'Animated SVGs', file: 'elements/animated.md', intro: 'GitHub plays these inside an `<img>`, and every one holds still for visitors who turn on reduced motion. The ones with words in them can be changed in the [header builder](PAGES).' },
+  { key: 'sections', title: 'Section templates', file: 'elements/sections.md', intro: 'Rendered here by GitHub, with the source underneath. Replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.' },
 ];
 
 // GitHub heading anchors: lowercase, punctuation dropped, spaces to hyphens, duplicates numbered.
@@ -228,7 +228,7 @@ const relFromElements = (file) => '../'.repeat(file.split('/').length - 1);
 for (const cat of CATS) {
   const list = groups[cat.key];
   const up = relFromElements(cat.file);
-  let out = `${GEN_NOTE}\n\n# ${cat.title}\n\n${cat.intro.replace('(PAGES)', `(${C.PAGES})`)}\n\n[Back to the index](${up}README.md) · [Browse with live previews](${C.PAGES}/#${cat.key})\n\n`;
+  let out = `${GEN_NOTE}\n\n# ${cat.title}\n\n${cat.intro.replace('(PAGES)', `(${C.PAGES}/#builder)`)}\n\n[Back to the index](${up}README.md) · [Browse with live previews](${C.PAGES}/#${cat.key})\n\n`;
   if (list[0].kind === 'badge') {
     out += `<details>\n<summary>All ${list.length} at a glance</summary>\n<br>\n\n${list.map((e) => `![${e.name}](${e.preview})`).join('\n')}\n\n</details>\n\n`;
   }
@@ -261,8 +261,8 @@ write('assets/repo-header.svg', GENERATORS['header-blueprint']({ name: 'GitHub P
 mkdirSync(p('site'), { recursive: true });
 copyFileSync(p('src/svg.mjs'), p('site/svg.js'));
 copyFileSync(p('src/assemble.mjs'), p('site/assemble-lib.js'));
-const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('the [gallery site](PAGES)', 'the [builder at the top of this page](#builder)').replace('on the gallery site', 'with the builder at the top of this page') })),
-  { key: 'layouts', title: 'Complete profile layouts', intro: 'Whole profile READMEs to start from. Copy one into the README of the repository named after your username.' }];
+const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('[header builder](PAGES)', '[header builder](#builder) at the top of this page') })),
+  { key: 'layouts', title: 'Complete profile layouts', intro: 'Whole READMEs to start from, one per kind of profile. Copy one into the repository named after your username.' }];
 write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.DEMO_USER, categories, elements }));
 
 // Intrinsic sizes for every preview image, so the page can reserve space before images load.

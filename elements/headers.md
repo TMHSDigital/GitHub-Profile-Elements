@@ -2,7 +2,7 @@
 
 # Header banners
 
-Original 1200×300 SVG banners in three themes. They contain your name, so make your own copy: use the builder on the [gallery site](https://tmhsdigital.github.io/GitHub-Profile-Elements), or download the SVG, edit the text, and commit it to your profile repo as `assets/header.svg`.
+1200 by 300, in three themes. They carry your name, so make your own copy in the [header builder](https://tmhsdigital.github.io/GitHub-Profile-Elements/#builder) and save it in your profile repository as `assets/header.svg`.
 
 [Back to the index](../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#headers)
 

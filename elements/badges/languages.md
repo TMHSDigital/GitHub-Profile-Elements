@@ -2,7 +2,7 @@
 
 # Language badges
 
-Programming and markup languages. Brand colors from each project; logos from Simple Icons.
+Brand colors from each project, logos from Simple Icons.
 
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#languages)
 

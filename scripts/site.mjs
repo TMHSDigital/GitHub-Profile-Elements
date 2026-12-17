@@ -88,7 +88,7 @@ ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
       e.custom ? `<button type="button" class="btn btn-sm btn-quiet" data-customize="${e.id}">Put my text in it<span class="visually-hidden">: ${esc(e.name)}</span></button>` : '',
       !e.custom && themes.length ? `<a class="btn btn-sm btn-quiet" href="${esc(local(themes[0].url))}" download="${e.id}.svg" data-download>Download<span class="visually-hidden"> ${esc(e.name)}</span></a>` : '',
     ].join('');
-    const service = e.service ? `<p class="blurb">Served by <a href="${esc(e.serviceUrl)}">${esc(e.service)}</a>. Public instance; you can deploy your own.</p>` : '';
+    const service = e.service ? `<p class="blurb">Served by <a href="${esc(e.serviceUrl)}">${esc(e.service)}</a>, which you can also host yourself.</p>` : '';
     return `<article class="tile tile-image tile-${e.category}" id="${e.id}" data-name="${esc(`${e.name} ${e.service || ''} ${e.blurb || ''}`.toLowerCase())}" data-first="${esc(themes[0]?.url || '')}">
 <div class="stage"><img src="${esc(local(e.preview))}" alt=""${dims(e.preview)} loading="lazy" decoding="async"${e.width ? ` style="--w:${e.width}px"` : ''}></div>
 <div class="spec"><h3>${esc(e.name)}</h3>${chips}<div class="actions">${actions}</div>
@@ -113,7 +113,7 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
     shelves += `<section class="shelf shelf-${kind}" id="${cat.key}" aria-labelledby="${cat.key}-h">
 <header class="shelf-head"><h2 id="${cat.key}-h">${esc(cat.title)}</h2><span class="shelf-count">${list.length} ${UNIT[cat.key] || 'parts'}</span><p>${inlineMd(cat.intro)}</p></header>
 <div class="grid">${list.map(tile).join('\n')}</div>
-<p class="empty" hidden>Nothing on this shelf matches the filter.</p></section>\n`;
+<p class="empty" hidden>No parts here match the filter.</p></section>\n`;
   }
 
   /* ---------- builder data ---------- */
@@ -124,7 +124,7 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
   /* ---------- badge maker ---------- */
   const slugs = [...new Set(elements.map((e) => (e.preview || '').match(/[?&]logo=([a-z0-9]+)/)?.[1]).filter(Boolean))].sort();
   const maker = `<section class="shelf shelf-maker" id="badge-maker" aria-labelledby="badge-maker-h">
-<header class="shelf-head"><h2 id="badge-maker-h">Badge maker</h2><p>Make a static badge for anything that isn't in the catalog. Logos are <a href="https://simpleicons.org">Simple Icons</a> slugs; the list suggests the ${slugs.length} used in this library.</p></header>
+<header class="shelf-head"><h2 id="badge-maker-h">Badge maker</h2><p>For anything not in the drawers above. The logo field takes a <a href="https://simpleicons.org">Simple Icons</a> slug and suggests the ${slugs.length} used here.</p></header>
 <form class="maker" id="maker" autocomplete="off">
 <div class="maker-fields">
 <label class="field"><span>Label</span><input name="label" type="text" value="currently" spellcheck="false"></label>

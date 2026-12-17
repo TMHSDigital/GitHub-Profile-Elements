@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>README assembler: build a whole GitHub profile README from parts</title>
-<meta name="description" content="Pick a header, the sections you want, their order and your badges, then copy or download a complete GitHub profile README.">
+<meta name="description" content="Pick a header, sections and badges, put them in order, and copy or download a complete GitHub profile README.">
 <link rel="canonical" href="https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html">
 <meta name="theme-color" content="#FBFCFD">
 <meta property="og:type" content="website">
@@ -42,15 +42,15 @@
 
 <main class="asm">
   <div class="asm-intro">
-    <h1>Assemble a whole README.</h1>
-    <p class="lede">Choose a header, the sections you want and the order they go in, and the badges for your stack. What you get is a complete profile README: paste it into the repository named after your username.</p>
+    <h1>Put a whole README together</h1>
+    <p class="lede">Pick a header, the sections you want in the order you want them, and your badges. Then copy the result into the repository named after your username.</p>
     <p class="narrow-only"><a href="#asm-out">Jump to your README</a></p>
   </div>
 
   <form class="asm-form" id="asm-form" autocomplete="off" tabindex="-1" aria-label="README parts">
     <fieldset class="asm-group">
       <legend>About you</legend>
-      <p class="asm-help">Fills the placeholders in every section. Leave a field empty to keep its placeholder.</p>
+      <p class="asm-help">Used in every section. Leave a field empty to keep the placeholder.</p>
       <div class="asm-pair">
         <label class="field"><span>Name</span><input name="name" type="text" placeholder="Your Name" spellcheck="false"></label>
         <label class="field"><span>GitHub handle</span><input name="handle" type="text" placeholder="YOUR_HANDLE" spellcheck="false"></label>
@@ -75,7 +75,7 @@
 
     <fieldset class="asm-group">
       <legend>Sections, in order</legend>
-      <p class="asm-help">Tick the 27 sections you want, then move them into order. The preview follows.</p>
+      <p class="asm-help">Tick the sections you want and move them into order.</p>
       <ol class="parts" id="parts"><li class="part" data-id="away"><label class="part-pick"><input type="checkbox" aria-labelledby="pn-away" aria-describedby="pb-away"><span class="part-text"><span class="part-name" id="pn-away">Away notice</span><span class="part-blurb" id="pb-away">A GitHub alert box saying when you are back and where to go meanwhile. It renders as a colored callout on github.com.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Away notice up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Away notice down">Down</button></span></li>
 <li class="part" data-id="intro"><label class="part-pick"><input type="checkbox" checked aria-labelledby="pn-intro" aria-describedby="pb-intro"><span class="part-text"><span class="part-name" id="pn-intro">Intro</span><span class="part-blurb" id="pb-intro">A short opening: who you are and what you work on.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Intro up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Intro down">Down</button></span></li>
 <li class="part" data-id="badges"><label class="part-pick"><input type="checkbox" checked aria-labelledby="pn-badges" aria-describedby="pb-badges"><span class="part-text"><span class="part-name" id="pn-badges">Your badges</span><span class="part-blurb" id="pb-badges">The badges you pick below, under one heading.</span></span></label><span class="part-move"><button type="button" class="btn btn-sm btn-quiet" data-move="-1" aria-label="Move Your badges up">Up</button><button type="button" class="btn btn-sm btn-quiet" data-move="1" aria-label="Move Your badges down">Down</button></span></li>
@@ -111,7 +111,7 @@
       <legend>Badges</legend>
       <label class="field"><span>Heading above them</span><input name="badgesTitle" type="text" value="Tools I use" spellcheck="false"></label>
       <label class="field"><span>Find a badge</span><input id="badge-q" type="search" placeholder="Search 364 badges: rust, docker, mastodon…" spellcheck="false" aria-describedby="badge-hint" aria-controls="badge-results"></label>
-      <p class="asm-help" id="badge-hint">Choose one from the results to add it. Links in social badges use your handle.</p>
+      <p class="asm-help" id="badge-hint">Pick a result to add it. Social badges link to your handle.</p>
       <ul class="badge-results" id="badge-results" aria-label="Matching badges"></ul>
       <ul class="badge-chosen" id="badge-chosen" aria-label="Badges you picked"><li><span>TypeScript</span><button type="button" class="chip-x" data-remove="languages-typescript" aria-label="Remove TypeScript">×</button></li><li><span>Go</span><button type="button" class="chip-x" data-remove="languages-go" aria-label="Remove Go">×</button></li><li><span>PostgreSQL</span><button type="button" class="chip-x" data-remove="tools-postgresql" aria-label="Remove PostgreSQL">×</button></li><li><span>Docker</span><button type="button" class="chip-x" data-remove="tools-docker" aria-label="Remove Docker">×</button></li><li><span>Neovim</span><button type="button" class="chip-x" data-remove="tools-neovim" aria-label="Remove Neovim">×</button></li></ul>
     </fieldset>
@@ -251,16 +251,16 @@ Prefer plain links? GitHub: [@YOUR_HANDLE](https://github.com/YOUR_HANDLE) · Em
 
 &lt;p align=&quot;center&quot;&gt;&lt;sub&gt;Thanks for reading. Issues and pull requests on any of my repos are welcome.&lt;/sub&gt;&lt;/p&gt;
 </code></pre>
-    <p class="asm-help">Cards and links in the preview use sample data from the TMHSDigital account; the Markdown uses your handle and repositories.</p>
+    <p class="asm-help">The preview shows cards for the TMHSDigital account. The Markdown uses your handle and repositories.</p>
   </section>
 </main>
 
 <footer class="foot">
-  <p>Made by <a href="https://github.com/TMHSDigital">TMHSDigital</a>. MIT licensed. Every part comes from the <a href="./">GitHub Profile Elements</a> catalog.</p>
+  <p>Made by <a href="https://github.com/TMHSDigital">TMHSDigital</a>, MIT licensed. Every part comes from the <a href="./">catalog</a>.</p>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<noscript><p class="asm-noscript">Changing parts needs JavaScript. Without it, this page shows the default README; every part is also on the <a href="./">catalog</a> with its Markdown.</p></noscript>
+<noscript><p class="asm-noscript">Changing parts needs JavaScript. Without it you get the default README above, and every part is on the <a href="./">catalog</a> with its Markdown.</p></noscript>
 <script type="module" src="assemble.js"></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 # Animated SVGs
 
-CSS and SMIL animations that GitHub plays inside an `<img>`. Each one stops moving for visitors who ask their OS for reduced motion. The ones with your text in them can be customized on the gallery site.
+GitHub plays these inside an `<img>`, and every one holds still for visitors who turn on reduced motion. The ones with words in them can be changed in the [header builder](https://tmhsdigital.github.io/GitHub-Profile-Elements/#builder).
 
 [Back to the index](../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#animated)
 

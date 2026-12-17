@@ -2,7 +2,7 @@
 
 # Social and contact badges
 
-Linked badges for profiles elsewhere. Replace `YOUR_HANDLE` (or `YOUR_ID`, `YOUR_INVITE`) in the link.
+Each one links to your profile there. Put your handle where it says `YOUR_HANDLE`; a few want `YOUR_ID` or `YOUR_INVITE` instead.
 
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#socials)
 

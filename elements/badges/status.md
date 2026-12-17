@@ -2,7 +2,7 @@
 
 # Status and repo stat badges
 
-Live counts read from GitHub by shields.io, plus static status labels. Previews show [TMHSDigital/Am-I-Hacked](https://github.com/TMHSDigital/Am-I-Hacked); the snippets use `YOUR_HANDLE/YOUR_REPO`.
+Live counts that shields.io reads from GitHub, and a few fixed labels. The previews show [TMHSDigital/Am-I-Hacked](https://github.com/TMHSDigital/Am-I-Hacked); the snippets say `YOUR_HANDLE/YOUR_REPO`.
 
 [Back to the index](../../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#status)
 
