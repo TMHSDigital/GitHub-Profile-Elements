@@ -54,9 +54,9 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 .titleblock .field input, .titleblock .field textarea, .titleblock .field select { border: 0; background: transparent; padding: 9px 10px; min-width: 0; }
 .titleblock .field input:hover, .titleblock .field textarea:hover, .titleblock .field select:hover { box-shadow: none; background: var(--surface); }
 .titleblock .field :focus-visible { outline-offset: -2px; }
-.titleblock .field-row { display: flex; flex-wrap: wrap; gap: 6px; padding-right: 10px; align-items: center; }
-.titleblock .field-row .field-label { width: 116px; align-self: stretch; display: flex; align-items: center; margin-right: 4px; }
-.titleblock .field-row .chip { margin: 6px 0; }
+/* The theme row keeps its label in the label column however many themes wrap beside it. */
+.titleblock .field-row { position: relative; display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 10px 6px 126px; align-items: center; min-height: 44px; }
+.titleblock .field-row .field-label { position: absolute; left: 0; top: 0; bottom: 0; width: 116px; display: flex; align-items: center; margin: 0; }
 #fields { display: grid; gap: 0; }
 .builder-actions { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--ink); }
 .builder-actions .btn { border: 0; justify-content: center; padding: 13px 10px; }
@@ -272,8 +272,9 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
   .masthead-links .wide-only { display: none; }
   .sheet-view { padding: 10px; }
   .stage-lg { padding: 10px; min-height: 0; }
-  .titleblock .field, .titleblock .field-row .field-label { grid-template-columns: 84px minmax(0, 1fr); }
-  .titleblock .field-row .field-label { width: 84px; }
+  .titleblock .field { grid-template-columns: 96px minmax(0, 1fr); }
+  .titleblock .field-row { padding-left: 106px; }
+  .titleblock .field-row .field-label { width: 96px; }
   .bench-search { margin-left: 0; flex-basis: 100%; }
   .shelf-image .grid, .shelf-svg .grid, #sections .grid, #headers .grid { grid-template-columns: 1fr; }
   .shelf-badge .grid { grid-template-columns: 1fr; }
