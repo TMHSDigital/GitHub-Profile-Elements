@@ -243,6 +243,8 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
    and the rest in small idle-time batches, then marks the page ready. Without JavaScript nothing is
    hidden. */
 .js:not(.ready) .tile:not(.on) { content-visibility: hidden; }
+/* Tiles shown again after a filter change wait the same way, one class at a time. */
+.tile.wait { content-visibility: hidden; }
 
 /* ---------- toast, footer ---------- */
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 0; font-size: 0.875rem; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s; border-left: 4px solid var(--red); }

@@ -135,22 +135,34 @@ setStage(document.documentElement.dataset.stage || 'light', false);
 // immediately if someone reaches for find-in-page.
 
 const tiles = $$('.tile');
-const release = (t) => t.classList.add('on');
-const releaseAll = () => { tiles.forEach(release); document.documentElement.classList.add('ready'); };
-if ('IntersectionObserver' in window) {
+const root = document.documentElement;
+const release = (t) => { t.classList.add('on'); t.classList.remove('wait'); };
+const idle = window.requestIdleCallback || ((cb) => setTimeout(() => cb({ timeRemaining: () => 6 }), 40));
+let stream = null;
+// Release the shown tiles near the viewport now and the rest in idle batches. Called at load and
+// again after every filter change: showing hundreds of tiles at once would otherwise lay each one
+// out in a single long task, the same cost the streaming state avoids at load.
+function startStream() {
+  if (stream) stream.stop();
+  const list = tiles.filter((t) => !t.hidden && (!t.classList.contains('on') || t.classList.contains('wait')));
+  let next = 0, stopped = false;
   const near = new IntersectionObserver((entries) => {
     for (const e of entries) if (e.isIntersecting) { release(e.target); near.unobserve(e.target); }
   }, { rootMargin: '1200px 0px' });
-  tiles.forEach((t) => near.observe(t));
-  const idle = window.requestIdleCallback || ((cb) => setTimeout(() => cb({ timeRemaining: () => 6 }), 40));
-  let next = 0;
+  list.forEach((t) => near.observe(t));
   const step = (deadline) => {
+    if (stopped) return;
     let n = 0;
-    while (next < tiles.length && n < 24 && deadline.timeRemaining() > 2) { const t = tiles[next++]; release(t); near.unobserve(t); n++; }
-    if (next < tiles.length) idle(step);
-    else { near.disconnect(); document.documentElement.classList.add('ready'); }
+    while (next < list.length && n < 24 && deadline.timeRemaining() > 2) { const t = list[next++]; release(t); near.unobserve(t); n++; }
+    if (next < list.length) idle(step);
+    else { near.disconnect(); root.classList.add('ready'); }
   };
   idle(step);
+  stream = { stop() { stopped = true; near.disconnect(); } };
+}
+const releaseAll = () => { if (stream) stream.stop(); tiles.forEach(release); root.classList.add('ready'); };
+if ('IntersectionObserver' in window) {
+  startStream();
   addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') releaseAll(); });
   // A link to one tile needs every tile above it at its real size, or the target drifts as they render.
   const linked = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
@@ -166,12 +178,23 @@ if ('IntersectionObserver' in window) {
 
 const filterStatus = $('#filter-status');
 let filterTimer;
+let filterFrame;
+// Coalesce fast typing into one update per pause, then hide and show tiles in the streaming state so
+// only the ones near the viewport are laid out straight away.
 $('#filter').addEventListener('input', (ev) => {
-  const q = ev.target.value.trim().toLowerCase();
+  clearTimeout(filterFrame);
+  filterFrame = setTimeout(() => applyFilter(ev.target.value.trim().toLowerCase()), 90);
+});
+function applyFilter(q) {
+  if (stream) stream.stop();
   let shown = 0;
   for (const t of tiles) {
-    t.hidden = !!q && !t.dataset.name.includes(q);
-    if (!t.hidden) { shown++; if (q) release(t); }
+    const hide = !!q && !t.dataset.name.includes(q);
+    // Tiles coming back wait to be released, like at load; tiles that stay keep their rendering.
+    // (A class on the tile, not on <html>: changing <html> would restyle the whole document.)
+    if (t.hidden && !hide) t.classList.add('wait');
+    t.hidden = hide;
+    if (!hide) shown++;
   }
   for (const s of $$('.shelf')) {
     const own = $$('.tile', s);
@@ -181,9 +204,10 @@ $('#filter').addEventListener('input', (ev) => {
     if (!any) $('.empty', s).textContent = `No parts here match “${q}”. Try another word, or make one in the badge maker.`;
     s.classList.toggle('is-empty', !any);
   }
+  if ('IntersectionObserver' in window) startStream(); else releaseAll();
   clearTimeout(filterTimer);
   filterTimer = setTimeout(() => { filterStatus.textContent = q ? `${shown} of ${tiles.length} elements match “${q}”` : `Showing all ${tiles.length} elements`; }, 400);
-});
+}
 
 /* ---------- index highlight ---------- */
 
