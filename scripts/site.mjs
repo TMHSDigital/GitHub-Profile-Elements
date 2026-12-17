@@ -109,13 +109,17 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
 
   const tile = (e) => (e.kind === 'badge' ? badgeTile(e) : e.kind === 'block' || e.kind === 'layout' ? blockTile(e) : imageTile(e));
 
+  // Badge rows below the first shelf are most of the page's elements. They ship inside one <noscript>
+  // per shelf: with scripting on that is plain text, and app.js builds the rows when the shelf comes
+  // near the viewport; with scripting off the browser shows them as usual.
+  const deferRows = (key) => BADGE_CATS.has(key) && key !== 'languages';
   let shelves = '';
   for (const cat of categories) {
     const list = byCat[cat.key] || [];
     const kind = list[0]?.kind || 'misc';
     shelves += `<section class="shelf shelf-${kind}" id="${cat.key}" aria-labelledby="${cat.key}-h">
 <header class="shelf-head"><h2 id="${cat.key}-h">${esc(cat.title)}</h2><span class="shelf-count">${list.length} ${UNIT[cat.key] || 'parts'}</span><p>${inlineMd(cat.intro)}</p></header>
-<div class="grid">${list.map(tile).join('\n')}</div>
+${deferRows(cat.key) ? `<div class="grid" style="--h:${list.reduce((n, e) => n + (e.note ? 131 : 84), 0)}px"><noscript class="rows">${list.map(tile).join('\n')}</noscript></div>` : `<div class="grid">${list.map(tile).join('\n')}</div>`}
 <p class="empty" hidden>No parts here match the filter.</p></section>\n`;
   }
 

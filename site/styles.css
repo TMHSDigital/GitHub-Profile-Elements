@@ -135,6 +135,12 @@ html[data-stage="dark"] .stage :focus-visible { outline-color: #FF7A8A; }
 
 .grid { display: grid; gap: 14px; }
 .shelf-badge .grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px; }
+/* Rows still waiting in their <noscript> (see scripts/site.mjs): without JavaScript the noscript is
+   shown and must not become a grid item; with it, the shelf reserves about its built height. */
+html:not(.js) noscript.rows { display: contents; }
+.js noscript.rows { display: none; }
+.shelf-badge .grid { --cols: 3; }
+.shelf-badge .grid:has(> noscript.rows) { min-height: calc(var(--h) / var(--cols)); }
 .shelf-image .grid, .shelf-svg .grid { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 40px 32px; }
 #dividers .grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 #cards .grid { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
@@ -233,8 +239,8 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
    anchors land where expected. */
 .tile { content-visibility: auto; contain-intrinsic-size: auto 440px; }
 .tile-dividers { contain-intrinsic-size: auto 320px; }
-.tile-badge { contain-intrinsic-size: auto 72px; }
-.tile-noted { contain-intrinsic-size: auto 110px; }
+.tile-badge { contain-intrinsic-size: auto 84px; }
+.tile-noted { contain-intrinsic-size: auto 131px; }
 .tile-block { contain-intrinsic-size: auto 525px; }
 .tile-layout { contain-intrinsic-size: auto 920px; }
 /* content-visibility: auto still lays each tile out once before it knows it is off screen, which on a
@@ -264,7 +270,9 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
   .index a { border-left: 0; }
   .index a[aria-current="location"] { border-left: 0; padding-left: 10px; text-decoration: underline 2px var(--red); text-underline-offset: 4px; }
 }
+@media (max-width: 900px) { .shelf-badge .grid { --cols: 2; } }
 @media (max-width: 640px) {
+  .shelf-badge .grid { --cols: 1; }
   :root { --bench-h: 0px; }
   .bench { position: static; }
   .tile-badge .btn-sm { padding: 6px 8px; font-size: 0.8125rem; }

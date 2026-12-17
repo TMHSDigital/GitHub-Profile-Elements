@@ -134,8 +134,26 @@ setStage(document.documentElement.dataset.stage || 'light', false);
 // ones near the viewport at once, the rest in batches when the browser is idle, and everything
 // immediately if someone reaches for find-in-page.
 
-const tiles = $$('.tile');
+let tiles = $$('.tile');
 const root = document.documentElement;
+// Tells the fallback timer in the page head that this script is running and builds rows itself.
+root.dataset.app = '1';
+// Badge rows of later shelves ship inside <noscript class="rows"> (see scripts/site.mjs). Build them
+// when their shelf comes near the viewport, in the waiting state so they are released like the rest.
+function buildRows(src) {
+  const tpl = document.createElement('template');
+  tpl.innerHTML = src.textContent;
+  for (const t of tpl.content.querySelectorAll('.tile')) t.classList.add('wait');
+  src.replaceWith(tpl.content);
+  tiles = $$('.tile');
+  if (state.style !== 'for-the-badge') applyStyle();
+}
+// Build every shelf still waiting; returns whether there was any.
+function buildAllRows() {
+  const left = $$('noscript.rows');
+  left.forEach(buildRows);
+  return left.length > 0;
+}
 // Build a template preview from its <noscript> source (see scripts/site.mjs) when its tile comes
 // within reach of the viewport, and point its <picture> sources at the current stage.
 const inflate = (t) => {
@@ -174,12 +192,23 @@ function startStream() {
   idle(step);
   stream = { stop() { stopped = true; near.disconnect(); } };
 }
-const releaseAll = () => { if (stream) stream.stop(); tiles.forEach((t) => { release(t); inflate(t); }); root.classList.add('ready'); };
+const releaseAll = () => { if (stream) stream.stop(); buildAllRows(); tiles.forEach((t) => { release(t); inflate(t); }); root.classList.add('ready'); };
+const rows = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    if (!e.isIntersecting) continue;
+    rows.unobserve(e.target);
+    const src = e.target.querySelector('noscript.rows');
+    if (src) { buildRows(src); startStream(); }
+  }
+}, { rootMargin: '600px 0px' }) : null;
+for (const src of $$('noscript.rows')) { if (rows) rows.observe(src.parentElement); else buildRows(src); }
 if ('IntersectionObserver' in window) {
   startStream();
   addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') releaseAll(); });
   // A link to one tile needs every tile above it at its real size, or the target drifts as they render.
-  const linked = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  const id = decodeURIComponent(location.hash.slice(1));
+  let linked = id && document.getElementById(id);
+  if (id && !linked && buildAllRows()) linked = document.getElementById(id);
   if (linked && linked.closest('.shelf')) {
     releaseAll();
     requestAnimationFrame(() => linked.scrollIntoView());
@@ -201,6 +230,7 @@ $('#filter').addEventListener('input', (ev) => {
 });
 function applyFilter(q) {
   if (stream) stream.stop();
+  if (q) buildAllRows();
   let shown = 0;
   for (const t of tiles) {
     const hide = !!q && !t.dataset.name.includes(q);
