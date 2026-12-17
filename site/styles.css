@@ -295,14 +295,16 @@ html[data-stage="dark"] .stage-maker { border-color: var(--gh-dark-border); }
 @media (max-width: 480px) { .maker-fields { grid-template-columns: 1fr; } }
 
 /* ---------- README assembler page ---------- */
-.asm { max-width: 1320px; margin: 0 auto; padding: 48px 28px 72px; display: grid; grid-template-columns: minmax(320px, 440px) minmax(0, 1fr); gap: 20px 48px; align-items: start; }
+.asm { max-width: 1320px; margin: 0 auto; padding: 22px 28px 72px; display: grid; grid-template-columns: minmax(320px, 420px) minmax(0, 1fr); gap: 18px 40px; align-items: start; }
 .asm-intro { grid-column: 1 / -1; max-width: 70ch; }
-.asm h1 { font-size: clamp(32px, 3.8vw, 48px); line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; margin: 0 0 14px; }
-.asm .lede { margin-bottom: 12px; max-width: 60ch; color: var(--muted); font-size: 1.0625rem; }
-.asm-form { display: grid; gap: 18px; }
+.asm h1 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.01em; font-weight: 700; margin: 0 0 6px; }
+.asm .lede { margin: 0 0 4px; max-width: 70ch; color: var(--muted); }
+.asm-form { display: grid; gap: 0; border-bottom: 2px solid var(--ink); }
 .asm-form:focus { outline: none; }
-.asm-group { margin: 0; padding: 16px 18px 18px; border: 1px solid var(--rule); border-radius: 0; background: var(--surface); display: grid; gap: 12px; min-width: 0; }
-.asm-group legend { font-weight: 700; font-size: 1.0625rem; padding: 0 6px; margin-left: -6px; }
+/* The form is one sheet of ruled steps, not a stack of cards. */
+.asm-group { margin: 0; padding: 0 0 18px; border: 0; border-top: 2px solid var(--ink); display: grid; gap: 12px; min-width: 0; }
+.asm-group legend { float: left; width: 100%; padding: 10px 0 0; margin: 0; font-weight: 700; font-size: 1.0625rem; }
+.asm-group > legend + * { clear: both; }
 .asm-help { margin: 0; color: var(--muted); font-size: 0.875rem; }
 .asm-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .asm-radios { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -314,8 +316,8 @@ html[data-stage="dark"] .stage-maker { border-color: var(--gh-dark-border); }
 .asm-choice label { display: flex; gap: 8px; align-items: baseline; }
 .asm-choice input, .part-pick input { accent-color: var(--ink); }
 
-.parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border: 1px solid var(--rule); border-radius: 0; background: #fff; }
-.part { display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 10px; border-top: 1px solid var(--rule); }
+.parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border: 1px solid var(--ink); background: var(--surface); }
+.part { display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 10px; border-top: 1px solid var(--rule-faint); }
 .part:first-child { border-top: 0; }
 .part:has(input:checked) { background: var(--rule-faint); }
 .part-pick { flex: 1; min-width: 0; display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
@@ -324,7 +326,8 @@ html[data-stage="dark"] .stage-maker { border-color: var(--gh-dark-border); }
 .part-name { font-weight: 600; font-size: 0.9375rem; }
 .part-blurb { color: var(--muted); font-size: 0.8125rem; line-height: 1.4; }
 .part-move { display: flex; gap: 2px; flex: none; }
-.part-move .btn { padding: 6px 8px; font-size: 0.75rem; }
+.part-move .btn { padding: 6px 8px; font-size: 0.8125rem; border-color: transparent; text-decoration: underline; text-underline-offset: 3px; }
+.part-move .btn:hover { box-shadow: none; text-decoration-thickness: 2px; }
 
 .badge-results, .badge-chosen { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .badge-results:empty, .badge-chosen:empty { display: none; }
@@ -337,7 +340,7 @@ html[data-stage="dark"] .stage-maker { border-color: var(--gh-dark-border); }
 .asm-out { position: sticky; top: 16px; display: grid; gap: 12px; min-width: 0; }
 .asm-out-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .asm-actions { display: flex; gap: 8px; margin-left: auto; }
-.asm-preview { display: block; padding: 28px 32px; border: 1px solid var(--gh-light-border); border-radius: 0; max-height: calc(100vh - 140px); overflow: auto; }
+.asm-preview { display: block; padding: 28px 32px; border: 1px solid var(--gh-light-border); max-height: calc(100vh - 140px); overflow: auto; }
 html[data-stage="dark"] .asm-preview { border-color: var(--gh-dark-border); }
 .asm-md { max-height: calc(100vh - 140px); margin: 0; }
 .asm-noscript { max-width: 1320px; margin: 0 auto; padding: 0 28px 24px; color: var(--muted); }
