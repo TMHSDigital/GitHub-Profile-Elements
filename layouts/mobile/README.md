@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Mobile developer.** Keycaps header, apps with store badges, a kanban board and a native stack. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Mobile developer.** For app developers: the apps themselves with store badges, what is on the board this week, and the native stack. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
 
 ---
 

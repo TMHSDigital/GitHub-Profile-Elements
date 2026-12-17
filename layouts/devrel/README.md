@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Developer advocate and writer.** Crossword header, writing and talks, the docs tools you run, a merged pull request and office hours. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Developer advocate and writer.** For people whose product is explanation: writing, talks, the docs tooling you run, and office hours for anyone stuck. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
 
 ---
 

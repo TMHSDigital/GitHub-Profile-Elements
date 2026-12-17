@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Student and learner.** Learning meters, a now section and a streak card. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Student and learner.** Honest about being early: what you are learning and how far along, what you are building now, and a streak card to keep you at it. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
 
 ---
 

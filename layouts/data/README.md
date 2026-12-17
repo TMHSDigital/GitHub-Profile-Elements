@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Data scientist.** Skyline header, notebook stack and analyses with the question each answers. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Data scientist.** A skyline of a year of commits, the notebook stack, and each analysis listed with the question it answered. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
 
 ---
 

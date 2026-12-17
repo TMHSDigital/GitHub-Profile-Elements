@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Site reliability engineer.** Diff header, uptime strip, a departures board of deploys and how you write postmortems. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Site reliability engineer.** Shows the job the way it feels: a diff header, an uptime strip, deploys on a departures board, and how you write a postmortem. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
 
 ---
 
