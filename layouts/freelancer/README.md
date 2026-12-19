@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Freelancer.** Says you are available and what you can be hired for, how long each kind of job takes, and how to book a call. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Freelancer.** Says you are available and what you can be hired for, how long each kind of job takes, and how to book a call. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE` and `you@example.com`. Its images that say “Your Name” are this repository's: make your own in the [header builder](https://tmhsdigital.github.io/GitHub-Profile-Elements/#builder), save it in your profile repository and point the `<img>` at your copy.
 
 ---
 

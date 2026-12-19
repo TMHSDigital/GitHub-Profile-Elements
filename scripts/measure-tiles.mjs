@@ -4,11 +4,12 @@
 // its tile as the space the tile reserves before it renders (styles.css, contain-intrinsic-size), so
 // tiles keep their size when they come into view, however fast someone scrolls.
 //
-// Run it after adding or changing templates or SVGs, with the gallery served and Playwright
-// installed somewhere Node can import it from:
-//   node scripts/build.mjs --offline && node scripts/serve.mjs 8080
-//   node scripts/measure-tiles.mjs [base url]      (default http://127.0.0.1:8080/)
-//   node scripts/build.mjs --offline
+// Run it after adding or changing templates or SVGs, with Playwright installed somewhere Node can
+// import it from:
+//   1. node scripts/build.mjs                       (online: a new or changed template has to be rendered)
+//   2. node scripts/serve.mjs 8080                  (leave it running)
+//   3. in a second terminal: node scripts/measure-tiles.mjs [base url]   (default http://127.0.0.1:8080/)
+//   4. node scripts/build.mjs --offline             (writes the new heights onto the tiles)
 // Set PLAYWRIGHT to the path of a playwright package if it is not installed here, and CHROME to a
 // Chrome or Chromium executable if Playwright has not downloaded its own.
 

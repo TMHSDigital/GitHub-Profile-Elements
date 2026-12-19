@@ -2,7 +2,7 @@
 
 # Section templates
 
-Rendered here by GitHub, with the source underneath. Replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+Rendered here by GitHub, with the source underneath. Replace the placeholders a section has: `YOUR_HANDLE`, `REPO_ONE`, `REPO_TWO`, “Your Name”, `you@example.com` and the example.com links.
 
 [Back to the index](../README.md) · [Browse with live previews](https://tmhsdigital.github.io/GitHub-Profile-Elements/#sections)
 

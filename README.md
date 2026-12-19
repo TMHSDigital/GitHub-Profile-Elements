@@ -35,7 +35,10 @@ divider, and gives you `README.md` to copy or download.
    GitHub shows its `README.md` on your profile.
 2. Pick elements from the [gallery](https://tmhsdigital.github.io/GitHub-Profile-Elements/) or the pages above
    and paste the snippets into that README. Or start from one of the [layouts](layouts/).
-3. Replace the placeholders: `YOUR_HANDLE`, `YOUR_REPO`, `REPO_ONE`, `REPO_TWO`, and the example links.
+3. Replace the placeholders: `YOUR_HANDLE`, `YOUR_REPO`, `REPO_ONE`, `REPO_TWO`, `YOUR_ID` (your ID on
+   sites such as ORCID or Hack The Box), "Your Name" in the text, and the example.com links and addresses.
+   The [README assembler](https://tmhsdigital.github.io/GitHub-Profile-Elements/assemble.html) fills
+   the first four for you and lists whatever is left.
 
 Headers and the animated SVGs with text in them carry placeholder copy ("Your Name").
 Make your own version with the gallery's builder and save the `.svg` into your profile repository:
@@ -71,29 +74,51 @@ The catalog and the SVG generators are data and code; everything you browse is g
 | [`scripts/build.mjs`](scripts/build.mjs) | Writes `assets/`, `elements/`, the layout previews, the pre-rendered gallery page and the table above |
 | [`scripts/site.mjs`](scripts/site.mjs) | Renders the gallery and the assembler to static HTML from [`site/template.html`](site/template.html) and [`site/assemble-template.html`](site/assemble-template.html) |
 | [`scripts/check.mjs`](scripts/check.mjs) | Fetches every image URL and fails if one is broken, renders an error card, or lost its logo; also fails if an animated SVG ignores reduced motion or an `<img>` of one of our SVGs has alt text that differs from the SVG's own label |
+| [`scripts/image-problem.mjs`](scripts/image-problem.mjs), [`scripts/well-formed.mjs`](scripts/well-formed.mjs) | Shared tests: whether an image response is a working image (used by the build and the check), and whether an SVG is well formed |
+| [`scripts/measure-tiles.mjs`](scripts/measure-tiles.mjs) | Measures each gallery tile's rendered height at desktop and phone widths into `site/tile-heights.json`, so tiles reserve their real size before they render. Needs [Playwright](https://playwright.dev); run it after adding or changing a template or SVG |
 | [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
+| [`test/`](test/) | Unit tests for the SVG generators, the assembler, the build's HTML rewriting and the SVG check, run with `node --test` |
 | [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |
 
 The whole catalog is also published as [`data.json`](https://tmhsdigital.github.io/GitHub-Profile-Elements/data.json)
 if you want to build your own tool on top of it.
 
 ```sh
-node scripts/build.mjs   # regenerate (needs network and the gh CLI only for new templates or images)
-node scripts/check.mjs   # verify every image URL and SVG
-node --test              # unit tests for the SVG generators, the assembler and the build's HTML rewriting
-node scripts/serve.mjs   # preview the gallery at http://127.0.0.1:8080/
+node scripts/build.mjs             # regenerate everything; a new template is rendered by GitHub, so run
+                                   # `gh auth login` once, and a new image is fetched to record its size
+node scripts/build.mjs --offline   # regenerate from the caches only (what CI runs); fails on a new template
+node scripts/check.mjs             # verify every image URL and SVG; --remote also fetches this repo's own SVGs
+node --test                        # unit tests
+node scripts/serve.mjs             # preview the gallery at http://127.0.0.1:8080/
+node scripts/measure-tiles.mjs     # with the preview running: re-measure tile heights (see the file for the steps)
 ```
 
 The social preview image (`site/og.png`, `assets/social-preview.png`) is a 1280×640 screenshot of
 [`scripts/social-preview.html`](scripts/social-preview.html), served by `serve.mjs` at `/social-preview.html`.
 
-Node 20 or newer, no npm dependencies.
+Node 22 or newer (CI runs 22). No npm dependencies; the gh CLI is needed only to render new templates,
+and Playwright only to re-measure tile heights.
 
 ## Contributing
 
-Add a badge by adding one line to the matching list in `src/catalog.mjs`, then run the build and
-the check. The check catches a Simple Icons slug that doesn't exist, which otherwise renders as a
-badge with a silently missing logo. Keep new SVGs original and readable on both GitHub themes.
+Everything under `elements/`, `assets/`, `layouts/*/README.md` and most of `site/` is generated, so
+change the sources and run the build. Then commit the generated files with your change: CI rebuilds
+offline and fails if they differ.
+
+- **A badge:** add one line to the matching list in `src/catalog.mjs` (the comment above each list
+  gives its format), run `node scripts/build.mjs`, then `node scripts/check.mjs`. The check catches a
+  Simple Icons slug that doesn't exist, which would otherwise render as a badge with a silently
+  missing logo.
+- **A section:** write `sections/<id>.md` and add `{ id, name, blurb }` to `sections` in
+  `src/catalog.mjs`. Use `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO` where the reader's own details go;
+  the previews fill them with a sample account. Run `node scripts/build.mjs` (signed in with
+  `gh auth login`, since GitHub renders the preview), then the check, `node --test`, and
+  `scripts/measure-tiles.mjs` for the new tile's height.
+- **A layout:** write `layouts/<id>/template.md` (not `README.md`, which the build overwrites with a
+  preview) and add `{ id, name, blurb }` to `layouts` in `src/catalog.mjs`. Then the same steps as a
+  section.
+
+Keep new SVGs original and readable on both GitHub themes.
 
 ## License
 

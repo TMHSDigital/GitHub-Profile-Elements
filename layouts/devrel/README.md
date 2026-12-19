@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Developer advocate and writer.** For people whose product is explanation: writing, talks, the docs tooling you run, and office hours for anyone stuck. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Developer advocate and writer.** For people whose product is explanation: writing, talks, the docs tooling you run, and office hours for anyone stuck. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE` and the example.com links. Its images that say “Your Name” are this repository's: make your own in the [header builder](https://tmhsdigital.github.io/GitHub-Profile-Elements/#builder), save it in your profile repository and point the `<img>` at your copy.
 
 ---
 

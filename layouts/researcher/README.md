@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Researcher.** For academics who write code. ORCID, Scholar and arXiv up top, then papers with their code, then teaching. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Researcher.** For academics who write code. ORCID, Scholar and arXiv up top, then papers with their code, then teaching. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE`, `REPO_TWO`, `YOUR_ID` and “Your Name”. Its images that say “Your Name” are this repository's: make your own in the [header builder](https://tmhsdigital.github.io/GitHub-Profile-Elements/#builder), save it in your profile repository and point the `<img>` at your copy.
 
 ---
 

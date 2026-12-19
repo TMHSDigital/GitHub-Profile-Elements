@@ -1,6 +1,6 @@
 <!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->
 
-> **Frontend developer.** Opens on your color as a paint chip, then the standards you hold your interfaces to, and the components you build with. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.
+> **Frontend developer.** Opens on your color as a paint chip, then the standards you hold your interfaces to, and the components you build with. Copy [`template.md`](template.md) into your profile repository's README and replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`. Its images that say “Your Name” are this repository's: make your own in the [header builder](https://tmhsdigital.github.io/GitHub-Profile-Elements/#builder), save it in your profile repository and point the `<img>` at your copy.
 
 ---
 

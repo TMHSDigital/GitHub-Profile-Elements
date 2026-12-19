@@ -1,9 +1,13 @@
 #!/usr/bin/env node
-// Generates everything derived from src/catalog.mjs, src/svg.mjs, sections/ and layouts/:
-//   assets/**.svg, elements/**.md, layouts/*/README.md, site/data.json, site/svg.mjs, README index.
-// Section and layout previews are rendered with GitHub's own Markdown API (through the gh CLI)
-// and cached in site/render-cache.json, so the build only needs the network when a template changes.
-// Usage: node scripts/build.mjs [--offline]
+// Generates everything derived from src/catalog.mjs, src/svg.mjs, sections/*.md and layouts/*/template.md:
+//   assets/**.svg (and assets/repo-header.svg), elements/**.md, layouts/*/README.md (previews), the README index,
+//   site/data.json, site/svg.js and site/assemble-lib.js (browser copies of src/svg.mjs and src/assemble.mjs),
+//   site/index.html and site/assemble.html (from site/template.html and site/assemble-template.html),
+//   site/assemble.json, and the caches site/render-cache.json and site/image-sizes.json.
+// Section and layout previews are rendered with GitHub's own Markdown API (through the gh CLI, signed in
+// with `gh auth login`) and cached in site/render-cache.json; sizes of remote images are cached in
+// site/image-sizes.json. So the build only needs the network when a template or an image is new.
+// Usage: node scripts/build.mjs [--offline]   (--offline uses the caches only, and fails on a new template)
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync, readdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -194,10 +198,23 @@ groups.sections = C.sections.map((s) => {
   return add({ id: `section-${s.id}`, category: 'sections', group: 'Templates', name: s.name, kind: 'block', blurb: s.blurb, markdown: md, html: md, rendered: renderGfm(demo(md)) });
 });
 
+// The placeholders a template asks people to replace, for the notes on the generated pages.
+// "Your Name" counts only in the text: inside an image it comes from this repository's SVG, which
+// find-and-replace can't change (see imagesSayYourName).
+const PLACEHOLDERS = [
+  ['`YOUR_HANDLE`', /YOUR_HANDLE/], ['`REPO_ONE`', /REPO_ONE/], ['`REPO_TWO`', /REPO_TWO/], ['`YOUR_REPO`', /YOUR_REPO/],
+  ['`YOUR_ID`', /YOUR_ID/], ['`YOUR_PACKAGE`', /YOUR_PACKAGE/], ['“Your Name”', /Your Name/], ['`you@example.com`', /you@example\.com/],
+  ['the example.com links', /https?:\/\/(?:[\w-]+\.)*example(?:\.com)?\b/],
+];
+const listOf = (items) => (items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`);
+const toReplace = (md) => { const text = md.replace(/<img [^>]*>/g, ''); return listOf(PLACEHOLDERS.filter(([, re]) => re.test(text)).map(([t]) => t)); };
+const imagesSayYourName = (md) => /<img [^>]*alt="[^"]*Your Name/.test(md);
+
 groups.layouts = C.layouts.map((l) => {
   const md = read(`layouts/${l.id}/template.md`).trimEnd();
   const preview = demo(md);
-  write(`layouts/${l.id}/README.md`, `<!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->\n\n> **${l.name}.** ${l.blurb} Copy [\`template.md\`](template.md) into your profile repository's README and replace \`YOUR_HANDLE\`, \`REPO_ONE\` and \`REPO_TWO\`.\n\n---\n\n${preview}`);
+  const header = imagesSayYourName(md) ? ` Its images that say “Your Name” are this repository's: make your own in the [header builder](${C.PAGES}/#builder), save it in your profile repository and point the \`<img>\` at your copy.` : '';
+  write(`layouts/${l.id}/README.md`, `<!-- Preview of template.md with the placeholders filled in. Copy template.md, not this file. -->\n\n> **${l.name}.** ${l.blurb} Copy [\`template.md\`](template.md) into your profile repository's README${toReplace(md) ? ` and replace ${toReplace(md)}` : ''}.${header}\n\n---\n\n${preview}`);
   return add({ id: `layout-${l.id}`, category: 'layouts', group: 'Templates', name: l.name, kind: 'layout', blurb: l.blurb, markdown: md, html: md, rendered: renderGfm(preview) });
 });
 
@@ -215,7 +232,7 @@ const CATS = [
   { key: 'headers', title: 'Header banners', file: 'elements/headers.md', intro: '1200 by 300, in three themes. They carry your name, so make your own copy in the [header builder](PAGES) and save it in your profile repository as `assets/header.svg`.' },
   { key: 'dividers', title: 'Dividers', file: 'elements/dividers.md', intro: '1200 by 40, in mid-tones that read on light and dark GitHub. Link them straight from this repository.' },
   { key: 'animated', title: 'Animated SVGs', file: 'elements/animated.md', intro: 'GitHub plays these inside an `<img>`, and every one holds still for visitors who turn on reduced motion. The ones with words in them can be changed in the [header builder](PAGES).' },
-  { key: 'sections', title: 'Section templates', file: 'elements/sections.md', intro: 'Rendered here by GitHub, with the source underneath. Replace `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO`.' },
+  { key: 'sections', title: 'Section templates', file: 'elements/sections.md', intro: `Rendered here by GitHub, with the source underneath. Replace the placeholders a section has: ${toReplace(groups.sections.map((e) => e.markdown).join('\n'))}.` },
 ];
 
 // GitHub heading anchors: lowercase, punctuation dropped, spaces to hyphens, duplicates numbered.

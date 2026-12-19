@@ -312,7 +312,8 @@ export const tools = [
   ['GitBook', 'BBDDE5', 'gitbook'],
 ];
 
-// [label, color, logo, profile URL pattern]. YOUR_HANDLE is the placeholder to replace.
+// [label, color, logo, profile URL pattern, logoColor?]. YOUR_HANDLE is the placeholder to replace
+// (a few use YOUR_ID or YOUR_INVITE). logoColor defaults to white or black, whichever reads on the color.
 export const socials = [
   ['GitHub', '181717', 'github', 'https://github.com/YOUR_HANDLE'],
   ['GitLab', 'FC6D26', 'gitlab', 'https://gitlab.com/YOUR_HANDLE'],
@@ -400,7 +401,9 @@ export const socials = [
 ];
 
 // Status badges. `live` ones read GitHub data through shields.io and use DEMO_USER / DEMO_REPO in previews.
-// Each entry: { name, path (shields path, after img.shields.io/), query, link, note }
+// Each entry is either live, { name, path (shields path, after img.shields.io/), query, link, note?, demoPkg? }
+// (demoPkg: the package the preview shows for a {pkg} path), or a fixed label,
+// { name, static: [label, message, color], note? }.
 export const status = [
   { name: 'Followers', path: 'github/followers/{user}', query: { label: 'followers', logo: 'github' }, link: 'https://github.com/{user}?tab=followers', live: true },
   { name: 'Stars across repos', path: 'github/stars/{user}', query: { label: 'stars', logo: 'github' }, link: 'https://github.com/{user}?tab=repositories', live: true },
@@ -561,7 +564,8 @@ export const svgs = {
   ],
 };
 
-// Hand-written markdown section templates live in sections/*.md, layouts in layouts/*/README.md.
+// Hand-written markdown section templates live in sections/*.md, layouts in layouts/*/template.md
+// (layouts/*/README.md is a preview the build writes; edits there are overwritten).
 export const sections = [
   { id: 'intro', name: 'Intro', blurb: 'A short opening: who you are and what you work on.' },
   { id: 'tech-stack', name: 'Tech stack', blurb: 'Badges grouped by what you use them for.' },
