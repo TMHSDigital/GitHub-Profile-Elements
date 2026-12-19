@@ -19,6 +19,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Every script parses
+        # The browser scripts are ES modules that nothing in the build imports, so check them here.
+        run: for f in site/app.js site/assemble.js scripts/*.mjs src/*.mjs; do node --input-type=module --check < "$f" || { echo "::error file=$f::Syntax error in $f"; exit 1; }; done
       - name: Generated files are up to date
         run: |
           node scripts/build.mjs --offline
