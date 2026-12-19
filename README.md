@@ -72,13 +72,14 @@ The catalog and the SVG generators are data and code; everything you browse is g
 | [`src/assemble.mjs`](src/assemble.mjs) | Puts a README together from parts, shared by the build and the README assembler |
 | [`sections/`](sections/), [`layouts/*/template.md`](layouts/) | Hand-written markdown templates |
 | [`scripts/build.mjs`](scripts/build.mjs) | Writes `assets/`, `elements/`, the layout previews, the pre-rendered gallery page and the table above |
+| [`scripts/build-lib.mjs`](scripts/build-lib.mjs) | The build's logic without its file access: badge URLs and snippets, the element list, the pages under `elements/` and the README table |
 | [`scripts/site.mjs`](scripts/site.mjs) | Renders the gallery and the assembler to static HTML from [`site/template.html`](site/template.html) and [`site/assemble-template.html`](site/assemble-template.html) |
 | [`scripts/check.mjs`](scripts/check.mjs) | Fetches every image URL and fails if one is broken, renders an error card, or lost its logo; also fails if an animated SVG ignores reduced motion or an `<img>` of one of our SVGs has alt text that differs from the SVG's own label |
 | [`scripts/image-problem.mjs`](scripts/image-problem.mjs), [`scripts/well-formed.mjs`](scripts/well-formed.mjs) | Shared tests: whether an image response is a working image (used by the build and the check), and whether an SVG is well formed |
 | [`scripts/measure-tiles.mjs`](scripts/measure-tiles.mjs) | Measures each gallery tile's rendered height at desktop and phone widths into `site/tile-heights.json`, so tiles reserve their real size before they render. Needs [Playwright](https://playwright.dev); run it after adding or changing a template or SVG |
 | [`scripts/actions.mjs`](scripts/actions.mjs) | Fails if a workflow uses an action that isn't pinned to a commit SHA; with `--updates` (the weekly CI run) it warns about actions with a newer release |
 | [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
-| [`test/`](test/) | Unit tests for the SVG generators, the assembler, the build's HTML rewriting and the SVG check, run with `node --test` |
+| [`test/`](test/) | Unit tests for the SVG generators, the assembler, the build and its HTML rewriting, the SVG check and the action pins, run with `node --test` |
 | [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |
 
 The whole catalog is also published as [`data.json`](https://tmhsdigital.github.io/GitHub-Profile-Elements/data.json)
