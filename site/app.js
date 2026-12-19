@@ -197,6 +197,31 @@ function startStream() {
   idle(step);
   stream = { stop() { stopped = true; near.disconnect(); } };
 }
+// A link to a shelf or a tile needs everything above the target at its real size, or the target
+// drifts as those tiles render. Build the deferred shelves up to the one that holds the target, and
+// release the tiles before it; what lies below streams in as usual. Returns the target, or null when
+// the link points outside the shelves.
+const follows = (a, b) => !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING); // b comes after a
+function openLink(id) {
+  let target = document.getElementById(id);
+  const waiting = $$('noscript.rows');
+  // A tile not in the document yet is in one shelf's source text; looking there costs far less than
+  // building shelves to find out.
+  if (!target && !waiting.some((s) => s.textContent.includes(`id="${id}"`))) return null;
+  for (const src of waiting) {
+    if (target && !follows(src, target) && !target.contains(src)) break;
+    buildRows(src);
+    target ||= document.getElementById(id);
+  }
+  if (!target || !target.closest('.shelf')) return null;
+  if (stream) stream.stop();
+  for (const t of tiles) {
+    if (t !== target && !follows(t, target)) break;
+    release(t);
+    inflate(t);
+  }
+  return target;
+}
 const releaseAll = () => { if (stream) stream.stop(); buildAllRows(); tiles.forEach((t) => { release(t); inflate(t); }); root.classList.add('ready'); };
 const rows = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
   for (const e of entries) {
@@ -210,14 +235,8 @@ for (const src of $$('noscript.rows')) { if (rows) rows.observe(src.parentElemen
 if ('IntersectionObserver' in window) {
   startStream();
   addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') releaseAll(); });
-  // A link to one tile needs every tile above it at its real size, or the target drifts as they render.
-  const id = hashId;
-  let linked = id && document.getElementById(id);
-  if (id && !linked && buildAllRows()) linked = document.getElementById(id);
-  if (linked && linked.closest('.shelf')) {
-    releaseAll();
-    requestAnimationFrame(() => linked.scrollIntoView());
-  }
+  const linked = hashId && openLink(hashId);
+  if (linked) requestAnimationFrame(() => { linked.scrollIntoView(); startStream(); });
 } else {
   releaseAll();
 }
