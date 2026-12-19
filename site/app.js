@@ -202,13 +202,15 @@ const rows = 'IntersectionObserver' in window ? new IntersectionObserver((entrie
   }
 }, { rootMargin: '1500px 0px' }) : null;
 for (const src of $$('noscript.rows')) { if (rows) rows.observe(src.parentElement); else buildRows(src); }
+const hashFragment = location.hash.slice(1);
+let hashId = hashFragment;
+try { hashId = decodeURIComponent(hashFragment); } catch { /* malformed % sequence: use the raw fragment */ }
 if ('IntersectionObserver' in window) {
   startStream();
   addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') releaseAll(); });
   // A link to one tile needs every tile above it at its real size, or the target drifts as they render.
-  const id = decodeURIComponent(location.hash.slice(1));
-  let linked = id && document.getElementById(id);
-  if (id && !linked && buildAllRows()) linked = document.getElementById(id);
+  let linked = hashId && document.getElementById(hashId);
+  if (hashId && !linked && buildAllRows()) linked = document.getElementById(hashId);
   if (linked && linked.closest('.shelf')) {
     releaseAll();
     requestAnimationFrame(() => linked.scrollIntoView());
@@ -476,6 +478,5 @@ if (maker) {
 /* ---------- deep links to customizable SVGs ---------- */
 
 if (location.hash) {
-  const id = location.hash.slice(1);
-  if (CUSTOM.some((c) => c.id === id)) openBuilder(id);
+  if (CUSTOM.some((c) => c.id === hashId)) openBuilder(hashId);
 }
