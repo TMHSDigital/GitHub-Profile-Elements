@@ -79,7 +79,7 @@ The catalog and the SVG generators are data and code; everything you browse is g
 | [`scripts/measure-tiles.mjs`](scripts/measure-tiles.mjs) | Measures each gallery tile's rendered height at desktop and phone widths into `site/tile-heights.json`, so tiles reserve their real size before they render. Needs [Playwright](https://playwright.dev); run it after adding or changing a template or SVG |
 | [`scripts/actions.mjs`](scripts/actions.mjs) | Fails if a workflow uses an action that isn't pinned to a commit SHA; with `--updates` (the weekly CI run) it warns about actions with a newer release |
 | [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
-| [`test/`](test/) | Unit tests for the SVG generators, the assembler, the build and its HTML rewriting, the SVG check and the action pins, run with `node --test` |
+| [`test/`](test/) | Unit tests for the SVG generators and builder fields, the assembler, the build and its HTML rewriting, the SVG check and the action pins, run with `node --test` |
 | [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |
 
 The whole catalog is also published as [`data.json`](https://tmhsdigital.github.io/GitHub-Profile-Elements/data.json)

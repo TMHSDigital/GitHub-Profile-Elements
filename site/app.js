@@ -311,33 +311,6 @@ $('#builder').addEventListener('pointerover', svgLib, { once: true });
 $('#builder').addEventListener('focusin', svgLib, { once: true });
 
 const CUSTOM = JSON.parse($('#builder-data').textContent);
-const FIELDS = {
-  base: [['name', 'Name', 'text'], ['handle', 'GitHub handle', 'text'], ['tagline', 'One line about you', 'text']],
-  'header-spectrum': [['langs', 'Languages, one per line as name #color percent', 'langs']],
-  'header-receipt': [['items', 'Line items, one per line as name percent', 'skills']],
-  'header-transit': [['stops', 'Stations, oldest first, one per line (up to six)', 'lines']],
-  'header-diff': [['was', 'What you used to say', 'text']],
-  'header-postmark': [['location', 'Posted from', 'text'], ['timezone', 'Time zone', 'text']],
-  'header-crossword': [['role', 'Down: a word for what you do (up to eight letters, sharing one with your name)', 'text'], ['roleClue', 'Clue for that word', 'text']],
-  'header-saveslot': [['level', 'Level', 'text'], ['playtime', 'Play time', 'text'], ['location', 'Saved at', 'text']],
-  'header-swatch': [['color', 'Your color, as a hex code like 2F5BEA', 'text']],
-  'anim-typing': [['lines', 'Lines to type, one per line (up to four)', 'lines']],
-  'anim-available': [['status', 'Status', 'text'], ['detail', 'Detail', 'text']],
-  'anim-marquee': [['stack', 'Tools, comma separated', 'list']],
-  'anim-equalizer': [['playingLabel', 'Label', 'text'], ['playing', 'What you are listening to', 'text']],
-  'anim-progress': [['skills', 'Subjects, one per line as name and how far along you are, 0 to 100', 'skills']],
-  'anim-buildlog': [['steps', 'Build steps, one per line', 'lines'], ['handle', 'GitHub handle', 'text']],
-  'anim-uptime': [['uptimeLabel', 'Label', 'text'], ['uptime', 'Figure', 'text']],
-  'anim-radar': [['location', 'Where you are', 'text'], ['timezone', 'Time zone', 'text']],
-  'anim-splitflap': [['board', 'Board lines, up to five, 24 characters each', 'lines'], ['handle', 'GitHub handle', 'text']],
-  'anim-kanban': [['tasks', 'Tasks, one per line (up to four). The first is done, the second in progress.', 'lines']],
-  'anim-focus': [['playing', 'Focusing on', 'text']],
-  'anim-blocks': [['week', 'Commits per day, Monday first, comma separated', 'list'], ['handle', 'GitHub handle', 'text']],
-  'anim-pullrequest': [['prTitle', 'Pull request title', 'text'], ['prRepo', 'Repository', 'text'], ['prNumber', 'Number', 'text']],
-  'anim-odometer': [['count', 'Your number', 'text'], ['countLabel', 'What it counts', 'text']],
-  'anim-fetch': [['handle', 'GitHub handle', 'text'], ['fetch', 'Lines as key: value, up to seven', 'lines']],
-  'anim-gitlog': [['log', 'Commits, newest first, up to seven', 'lines']],
-};
 const builder = { id: 'header-blueprint', theme: 'night', values: null };
 const designSel = $('#f-design');
 
@@ -420,7 +393,7 @@ async function renderThemes() {
 async function renderFields() {
   const vals = await forDesign(await values());
   await renderThemes();
-  const list = [...(builder.id.startsWith('header-') ? FIELDS.base : []), ...(FIELDS[builder.id] || [])];
+  const list = (await svgLib()).fieldsFor(builder.id);
   $('#fields').replaceChildren(...list.map(([key, label, type]) => {
     const multi = !['text', 'list'].includes(type);
     const input = multi ? el('textarea', { rows: type === 'lines' ? 4 : 3, spellcheck: 'false' }) : el('input', { type: 'text', spellcheck: 'false' });
