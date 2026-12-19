@@ -65,6 +65,7 @@
  "layout-devrel": [865, 939],
  "layout-educator": [865, 910],
  "layout-embedded": [865, 888],
+ "layout-engineering-lead": [865, 888],
  "layout-freelancer": [865, 910],
  "layout-frontend": [865, 910],
  "layout-gamedev": [865, 821],
@@ -76,6 +77,7 @@
  "layout-organization": [865, 910],
  "layout-researcher": [865, 910],
  "layout-security": [854, 859],
+ "layout-self-hoster": [865, 910],
  "layout-sre": [865, 910],
  "layout-terminal": [783, 560],
  "layout-theme-aware": [698, 629],
@@ -90,8 +92,10 @@
  "section-faq": [259, 266],
  "section-featured-projects": [330, 316],
  "section-footer": [221, 232],
+ "section-gists": [567, 863],
  "section-good-first-issues": [524, 580],
  "section-hackathons": [421, 501],
+ "section-home-lab": [643, 889],
  "section-intro": [356, 412],
  "section-keys": [611, 643],
  "section-mcp-servers": [718, 846],
@@ -100,6 +104,7 @@
  "section-publications": [399, 454],
  "section-reading": [497, 552],
  "section-services": [480, 559],
+ "section-shipped": [394, 452],
  "section-spoken-languages": [431, 511],
  "section-stats": [485, 462],
  "section-support": [494, 502],
@@ -109,5 +114,6 @@
  "section-timeline": [437, 493],
  "section-toc": [249, 283],
  "section-two-column": [426, 506],
- "section-uses": [533, 613]
+ "section-uses": [533, 613],
+ "section-working-with-me": [502, 604]
 }

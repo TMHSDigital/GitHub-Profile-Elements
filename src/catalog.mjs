@@ -594,6 +594,10 @@ export const sections = [
   { id: 'keys', name: 'Keys', blurb: 'Where to find your GPG and SSH public keys on GitHub, so people can check that signed work is yours.' },
   { id: 'disclosure', name: 'Report a vulnerability', blurb: 'How to report a security problem privately, and what you promise in return.' },
   { id: 'mcp-servers', name: 'MCP servers', blurb: 'The MCP servers you maintain, what each lets an agent do, live releases, and the line that installs one.' },
+  { id: 'working-with-me', name: 'Working with me', blurb: 'How you work, in five lines: how fast you reply and review, your hours, how you like feedback, and what you are bad at.' },
+  { id: 'home-lab', name: 'Home lab', blurb: 'What you run at home, on what, and why, with the configs linked.' },
+  { id: 'shipped', name: 'Shipped lately', blurb: 'Your latest release and its date for each project, both live, and how to be told about the next one.' },
+  { id: 'gists', name: 'Gists', blurb: 'The small scripts and config files you keep as gists, one line on what each does.' },
 ];
 
 export const layouts = [
@@ -618,4 +622,6 @@ export const layouts = [
   { id: 'educator', name: 'Educator', blurb: 'For teachers and course authors: free courses with live stars, what you are learning alongside your students, and issues they can fix first.' },
   { id: 'ai-tools', name: 'AI agent tooling', blurb: 'For people who build MCP servers and editor plugins: what each server lets an agent do, the agents it works with, and the rules you build by.' },
   { id: 'modder', name: 'Game modder', blurb: 'Mods with live download counts, install steps a server owner can follow, and the mod sites you publish on.' },
+  { id: 'engineering-lead', name: 'Engineering lead', blurb: 'For people who run a team: what the team looks after, how to work with you, and the role you are hiring for.' },
+  { id: 'self-hoster', name: 'Self-hoster', blurb: 'What runs on the machines at home and why, the repositories that hold the configs, and advice for someone starting out.' },
 ];

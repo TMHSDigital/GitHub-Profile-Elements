@@ -67,6 +67,10 @@
   118,
   28
  ],
+ "https://img.shields.io/badge/All%20my%20gists-181717?style=for-the-badge&logo=github&logoColor=white": [
+  137,
+  28
+ ],
  "https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black": [
   164,
   28
@@ -125,6 +129,10 @@
  ],
  "https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white": [
   109,
+  28
+ ],
+ "https://img.shields.io/badge/Ask%20about%20the%20role-1F883D?style=for-the-badge": [
+  170,
   28
  ],
  "https://img.shields.io/badge/Ask%20in%20discussions-181717?style=for-the-badge&logo=github&logoColor=white": [
@@ -251,6 +259,10 @@
   69,
   28
  ],
+ "https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white": [
+  63,
+  20
+ ],
  "https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white": [
   88,
   28
@@ -371,6 +383,10 @@
   108,
   28
  ],
+ "https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white": [
+  67,
+  20
+ ],
  "https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white": [
   96,
   28
@@ -398,6 +414,10 @@
  "https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white": [
   130,
   28
+ ],
+ "https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white": [
+  67,
+  20
  ],
  "https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white": [
   98,
@@ -735,6 +755,10 @@
   105,
   28
  ],
+ "https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white": [
+  115,
+  20
+ ],
  "https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=black": [
   162,
   28
@@ -786,6 +810,10 @@
  "https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white": [
   92,
   28
+ ],
+ "https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white": [
+  65,
+  20
  ],
  "https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white": [
   102,
@@ -1211,6 +1239,10 @@
   105,
   28
  ],
+ "https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pihole&logoColor=white": [
+  65,
+  20
+ ],
  "https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white": [
   87,
   20
@@ -1270,6 +1302,10 @@
  "https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white": [
   134,
   28
+ ],
+ "https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white": [
+  77,
+  20
  ],
  "https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white": [
   109,
@@ -1535,6 +1571,10 @@
   87,
   28
  ],
+ "https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white": [
+  75,
+  20
+ ],
  "https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white": [
   116,
   28
@@ -1686,6 +1726,10 @@
  "https://img.shields.io/badge/WezTerm-4E49EE?style=for-the-badge&logo=wezterm&logoColor=white": [
   108,
   28
+ ],
+ "https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white": [
+  87,
+  20
  ],
  "https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white": [
   126,
@@ -1975,9 +2019,17 @@
   102,
   20
  ],
+ "https://img.shields.io/github/release-date/TMHSDigital/Am-I-Hacked?style=flat-square&label=": [
+  65,
+  20
+ ],
  "https://img.shields.io/github/release-date/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
   211,
   28
+ ],
+ "https://img.shields.io/github/release-date/TMHSDigital/subenum?style=flat-square&label=": [
+  73,
+  20
  ],
  "https://img.shields.io/github/repo-size/TMHSDigital/Am-I-Hacked?style=for-the-badge": [
   167,

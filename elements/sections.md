@@ -8,7 +8,7 @@ Rendered here by GitHub, with the source underneath. Replace `YOUR_HANDLE`, `REP
 
 ## Contents
 
-[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq) · [Upstream contributions](#upstream-contributions) · [Publications](#publications) · [What I use](#what-i-use) · [Certifications](#certifications) · [Support my work](#support-my-work) · [Bookshelf](#bookshelf) · [Away notice](#away-notice) · [Office hours](#office-hours) · [Good first issues](#good-first-issues) · [Hackathons and awards](#hackathons-and-awards) · [Languages I speak](#languages-i-speak) · [Contribution snake](#contribution-snake) · [Keys](#keys) · [Report a vulnerability](#report-a-vulnerability) · [MCP servers](#mcp-servers)
+[Intro](#intro) · [Tech stack](#tech-stack) · [Now](#now) · [Featured projects](#featured-projects) · [Stats row](#stats-row) · [Contact](#contact) · [Collapsible details](#collapsible-details) · [Theme-aware image](#theme-aware-image) · [Auto-updating list](#auto-updating-list) · [Footer](#footer) · [Table of contents](#table-of-contents) · [Timeline](#timeline) · [Talks and writing](#talks-and-writing) · [Two-column intro](#two-column-intro) · [Services](#services) · [FAQ](#faq) · [Upstream contributions](#upstream-contributions) · [Publications](#publications) · [What I use](#what-i-use) · [Certifications](#certifications) · [Support my work](#support-my-work) · [Bookshelf](#bookshelf) · [Away notice](#away-notice) · [Office hours](#office-hours) · [Good first issues](#good-first-issues) · [Hackathons and awards](#hackathons-and-awards) · [Languages I speak](#languages-i-speak) · [Contribution snake](#contribution-snake) · [Keys](#keys) · [Report a vulnerability](#report-a-vulnerability) · [MCP servers](#mcp-servers) · [Working with me](#working-with-me) · [Home lab](#home-lab) · [Shipped lately](#shipped-lately) · [Gists](#gists)
 
 ## Intro
 
@@ -1059,6 +1059,128 @@ Or to any client that reads an `mcpServers` config:
 ```json
 { "mcpServers": { "REPO_ONE": { "command": "npx", "args": ["-y", "REPO_ONE"] } } }
 ```
+```
+
+</details>
+
+## Working with me
+
+How you work, in five lines: how fast you reply and review, your hours, how you like feedback, and what you are bad at.
+
+#### Working with me
+- **Async first.** Write it down in an issue or a message. I answer within a working day and rarely need a meeting to do it.
+- **Reviews.** Pull requests get a review within two working days, small ones sooner. If one of mine is blocking you, say so.
+- **Hours.** Roughly 09:00 to 17:00, UTC−5, Monday to Thursday. On Fridays I check messages once, at noon.
+- **Feedback.** Tell me directly and early. Blunt and written down beats polite and three weeks late.
+- **Not good at.** Remembering what was said only in a meeting. If it matters, put it in the issue.
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Working with me
+- **Async first.** Write it down in an issue or a message. I answer within a working day and rarely need a meeting to do it.
+- **Reviews.** Pull requests get a review within two working days, small ones sooner. If one of mine is blocking you, say so.
+- **Hours.** Roughly 09:00 to 17:00, UTC−5, Monday to Thursday. On Fridays I check messages once, at noon.
+- **Feedback.** Tell me directly and early. Blunt and written down beats polite and three weeks late.
+- **Not good at.** Remembering what was said only in a meeting. If it matters, put it in the issue.
+```
+
+</details>
+
+## Home lab
+
+What you run at home, on what, and why, with the configs linked.
+
+#### Home lab
+Two mini PCs and a Raspberry Pi in the hall cupboard:
+
+| Service | Runs on | Why |
+|---|---|---|
+| ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white) | Mini PC 1 | Virtual machines for everything else, snapshotted before every upgrade |
+| ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white) | Raspberry Pi | Lights and heating, no cloud account needed |
+| ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white) | Mini PC 2 | Films and music for the TV |
+| ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pihole&logoColor=white) | Raspberry Pi | Blocks ads and trackers for the whole house |
+| ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white) | All of it | Gets me in from outside without opening a port |
+
+<sub>The configs are in [homelab](https://github.com/TMHSDigital/homelab), minus the secrets. It has been down twice this year, both times my fault.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Home lab
+Two mini PCs and a Raspberry Pi in the hall cupboard:
+
+| Service | Runs on | Why |
+|---|---|---|
+| ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white) | Mini PC 1 | Virtual machines for everything else, snapshotted before every upgrade |
+| ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white) | Raspberry Pi | Lights and heating, no cloud account needed |
+| ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white) | Mini PC 2 | Films and music for the TV |
+| ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pihole&logoColor=white) | Raspberry Pi | Blocks ads and trackers for the whole house |
+| ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white) | All of it | Gets me in from outside without opening a port |
+
+<sub>The configs are in [homelab](https://github.com/YOUR_HANDLE/homelab), minus the secrets. It has been down twice this year, both times my fault.</sub>
+```
+
+</details>
+
+## Shipped lately
+
+Your latest release and its date for each project, both live, and how to be told about the next one.
+
+#### Shipped lately
+| Project | Latest release | Released |
+|---|---|---|
+| [**Am-I-Hacked**](https://github.com/TMHSDigital/Am-I-Hacked/releases) | ![Latest release of Am-I-Hacked](https://img.shields.io/github/v/release/TMHSDigital/Am-I-Hacked?style=flat-square&label=) | ![Release date of Am-I-Hacked](https://img.shields.io/github/release-date/TMHSDigital/Am-I-Hacked?style=flat-square&label=) |
+| [**subenum**](https://github.com/TMHSDigital/subenum/releases) | ![Latest release of subenum](https://img.shields.io/github/v/release/TMHSDigital/subenum?style=flat-square&label=) | ![Release date of subenum](https://img.shields.io/github/release-date/TMHSDigital/subenum?style=flat-square&label=) |
+
+<sub>Both columns update themselves. To hear about the next release, open a repository and choose **Watch**, then **Custom**, then **Releases**.</sub>
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Shipped lately
+| Project | Latest release | Released |
+|---|---|---|
+| [**REPO_ONE**](https://github.com/YOUR_HANDLE/REPO_ONE/releases) | ![Latest release of REPO_ONE](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) | ![Release date of REPO_ONE](https://img.shields.io/github/release-date/YOUR_HANDLE/REPO_ONE?style=flat-square&label=) |
+| [**REPO_TWO**](https://github.com/YOUR_HANDLE/REPO_TWO/releases) | ![Latest release of REPO_TWO](https://img.shields.io/github/v/release/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) | ![Release date of REPO_TWO](https://img.shields.io/github/release-date/YOUR_HANDLE/REPO_TWO?style=flat-square&label=) |
+
+<sub>Both columns update themselves. To hear about the next release, open a repository and choose **Watch**, then **Custom**, then **Releases**.</sub>
+```
+
+</details>
+
+## Gists
+
+The small scripts and config files you keep as gists, one line on what each does.
+
+#### Gists
+Small things that never needed a repository:
+
+| Gist | What it does |
+|---|---|
+| [`git-undo.sh`](https://gist.github.com/TMHSDigital) | Undoes the last commit, keeps the changes staged, and prints what it did |
+| [`.editorconfig`](https://gist.github.com/TMHSDigital) | The one I copy into every new project |
+| [`pull_request_template.md`](https://gist.github.com/TMHSDigital) | A pull request template short enough that people fill it in |
+
+[![All my gists](https://img.shields.io/badge/All%20my%20gists-181717?style=for-the-badge&logo=github&logoColor=white)](https://gist.github.com/TMHSDigital)
+
+<details>
+<summary>Source</summary>
+
+```md
+#### Gists
+Small things that never needed a repository:
+
+| Gist | What it does |
+|---|---|
+| [`git-undo.sh`](https://gist.github.com/YOUR_HANDLE) | Undoes the last commit, keeps the changes staged, and prints what it did |
+| [`.editorconfig`](https://gist.github.com/YOUR_HANDLE) | The one I copy into every new project |
+| [`pull_request_template.md`](https://gist.github.com/YOUR_HANDLE) | A pull request template short enough that people fill it in |
+
+[![All my gists](https://img.shields.io/badge/All%20my%20gists-181717?style=for-the-badge&logo=github&logoColor=white)](https://gist.github.com/YOUR_HANDLE)
 ```
 
 </details>
