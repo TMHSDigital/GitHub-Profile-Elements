@@ -85,13 +85,11 @@ export function renderSite({ template, raw, elements, categories, sizes, heights
 
   /* ---------- tiles ---------- */
   const badgeTile = (e) => {
-    // Only a linked badge ([![alt](img)](link)) has a link; a plain one ends in its own image URL.
-    const link = e.markdown.startsWith('[![') && e.markdown.match(/\]\((https?:[^)]+|mailto:[^)]+)\)$/);
-    const snippetSrc = e.markdown.match(/!\[[^\]]*\]\(([^)]+)\)/)[1];
+    // app.js formats the snippets from these attributes with src/snippet.mjs, as the build does.
     // Rows are a large share of the page, so nothing is repeated: the snippet URL is only written out
     // when it differs from the preview (live badges preview a demo repository), and the filter reads
     // the name from data-alt.
-    return `<article class="tile tile-badge${e.note ? ' tile-noted' : ''}" id="${e.id}" data-alt="${esc(e.name)}"${snippetSrc !== e.preview ? ` data-src="${esc(snippetSrc)}"` : ''}${link ? ` data-link="${esc(link[1])}"` : ''}>
+    return `<article class="tile tile-badge${e.note ? ' tile-noted' : ''}" id="${e.id}" data-alt="${esc(e.name)}"${e.snippetUrl !== e.preview ? ` data-src="${esc(e.snippetUrl)}"` : ''}${e.link ? ` data-link="${esc(e.link)}"` : ''}>
 <div class="stage"><img src="${esc(e.preview)}" alt=""${dims(e.preview)} loading="lazy" data-shields></div>
 <h3>${esc(e.name)}</h3>${e.live ? '<span class="tag" title="Reads live data from GitHub">live</span>' : ''}<button type="button" class="btn btn-sm" data-copy="md" aria-label="Copy Markdown for ${esc(e.name)}">Markdown</button><button type="button" class="btn btn-sm btn-quiet" data-copy="html" aria-label="Copy HTML for ${esc(e.name)}">HTML</button>
 ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;

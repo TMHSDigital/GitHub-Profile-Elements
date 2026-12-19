@@ -2,6 +2,8 @@
 // badge URLs and snippets, the element list built from the catalog, the generated Markdown pages and
 // the README index. build.mjs passes in the renderer and the file access.
 
+import { mdImg, htmlImg } from '../src/snippet.mjs';
+
 /* ---------- helpers ---------- */
 
 export const slug = (s) => s.toLowerCase().replace(/\+/g, 'plus').replace(/#/g, 'sharp').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -36,11 +38,8 @@ export function badgeUrl({ label, color, logo, logoColor, style = 'for-the-badge
   return `https://img.shields.io/badge/${shieldsLabel(label)}-${color}?${q}`;
 }
 
-export const mdImg = (alt, url, link) => (link ? `[![${alt}](${url})](${link})` : `![${alt}](${url})`);
-export const htmlImg = (alt, url, link, extra = '') => {
-  const img = `<img src="${url}" alt="${alt}"${extra}>`;
-  return link ? `<a href="${link}">${img}</a>` : img;
-};
+// Snippets come from the formatter the gallery's copy buttons and badge maker use too.
+export { mdImg, htmlImg } from '../src/snippet.mjs';
 
 // GitHub's renderer proxies images through camo; map them back so previews stay live.
 export function uncamo(html) {
@@ -85,7 +84,9 @@ export const imagesSayYourName = (md) => /<img [^>]*alt="[^"]*Your Name/.test(md
 
 /* ---------- elements ---------- */
 
-// Everything the site shows, built from the catalog. Side effects go through the hooks:
+// Everything the site shows, built from the catalog. A badge carries what its snippets are made of
+// (snippetUrl, link; the name is the alt text), so the gallery formats them without parsing markdown.
+// Side effects go through the hooks:
 //   render(md)            GitHub's HTML for a template
 //   read(rel)             a source file (sections/*.md, layouts/*/template.md)
 //   write(rel, text)      a generated file (assets/**.svg, layouts/*/README.md)
@@ -104,7 +105,7 @@ export function buildElements(C, { render, read, write, generators, themes }) {
       const url = badgeUrl({ label, color, logo, logoColor });
       return add({
         id: `${category}-${slug(label)}`, category, group, name: label, kind: 'badge',
-        preview: url, markdown: mdImg(label, url, link), html: htmlImg(label, url, link),
+        preview: url, snippetUrl: url, ...(link ? { link } : {}), markdown: mdImg(label, url, link), html: htmlImg(label, url, link),
         ...(logo ? {} : { note: 'Simple Icons has no logo for this brand, so the badge is text only.' }),
       });
     });
@@ -132,7 +133,7 @@ export function buildElements(C, { render, read, write, generators, themes }) {
     }
     return add({
       id: `status-${slug(s.name)}`, category: 'status', group: 'Badges', name: s.name, kind: 'badge',
-      preview: previewUrl, markdown: mdImg(s.name, snippetUrl, link), html: htmlImg(s.name, snippetUrl, link),
+      preview: previewUrl, snippetUrl, ...(link ? { link } : {}), markdown: mdImg(s.name, snippetUrl, link), html: htmlImg(s.name, snippetUrl, link),
       live: !s.static, note: s.note,
     });
   });

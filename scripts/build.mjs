@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Generates everything derived from src/catalog.mjs, src/svg.mjs, sections/*.md and layouts/*/template.md:
 //   assets/**.svg (and assets/repo-header.svg), elements/**.md, layouts/*/README.md (previews), the README index,
-//   site/data.json, site/svg.js and site/assemble-lib.js (browser copies of src/svg.mjs and src/assemble.mjs),
+//   site/data.json, site/svg.js, site/assemble-lib.js and site/snippet.js (browser copies of src/svg.mjs,
+//   src/assemble.mjs and src/snippet.mjs),
 //   site/index.html and site/assemble.html (from site/template.html and site/assemble-template.html),
 //   site/assemble.json, and the caches site/render-cache.json and site/image-sizes.json.
 // Section and layout previews are rendered with GitHub's own Markdown API (through the gh CLI, signed in
@@ -74,6 +75,7 @@ write('assets/repo-header.svg', GENERATORS['header-blueprint']({ name: 'GitHub P
 mkdirSync(p('site'), { recursive: true });
 copyFileSync(p('src/svg.mjs'), p('site/svg.js'));
 copyFileSync(p('src/assemble.mjs'), p('site/assemble-lib.js'));
+copyFileSync(p('src/snippet.mjs'), p('site/snippet.js'));
 const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('[header builder](PAGES)', '[header builder](#builder) at the top of this page') })),
   { key: 'layouts', title: 'Complete profile layouts', intro: 'Whole READMEs to start from, one per kind of profile. Copy one into the repository named after your username.' }];
 write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.DEMO_USER, categories, elements }));

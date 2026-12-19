@@ -2,6 +2,8 @@
 // Nothing here builds the catalog; it copies snippets, switches styles and themes, filters,
 // and drives the SVG builder and badge maker.
 
+import { mdImg, htmlImg } from './snippet.js';
+
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const RAW = 'https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/';
@@ -53,14 +55,11 @@ function restyle(url) {
   return u.toString();
 }
 
+// The same formatter (src/snippet.mjs) as the build's pages, so a copied snippet matches them.
 function badgeSnippets(tile) {
   const src = restyle(tile.dataset.src || $('img', tile).getAttribute('src'));
-  const alt = tile.dataset.alt;
-  const link = tile.dataset.link;
-  return {
-    md: link ? `[![${alt}](${src})](${link})` : `![${alt}](${src})`,
-    html: link ? `<a href="${link}"><img src="${src}" alt="${alt}"></a>` : `<img src="${src}" alt="${alt}">`,
-  };
+  const { alt, link } = tile.dataset;
+  return { md: mdImg(alt, src, link), html: htmlImg(alt, src, link) };
 }
 
 function applyStyle() {
@@ -494,18 +493,10 @@ if (maker) {
     return `https://img.shields.io/badge/${path}?${q}`;
   };
   const alt = () => [f.label.value.trim(), f.message.value.trim()].filter(Boolean).join(': ') || 'badge';
-  // What people type goes into the snippets escaped, so quotes and brackets can't break them:
-  // HTML-escaped in the HTML form; in Markdown, brackets and <> escaped in the alt text and a link with
-  // spaces or parentheses wrapped in <...>.
-  const escHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  const mdAlt = (s) => s.replace(/[\\[\]<>]/g, '\\$&');
-  const mdLink = (s) => (/[\s()<>]/.test(s) ? `<${s.replace(/[<>]/g, encodeURIComponent)}>` : s);
+  // What people type is escaped by the shared formatter, so quotes and brackets can't break the snippets.
   const snippets = () => {
     const url = makeUrl(), link = f.link.value.trim(), a = alt();
-    return {
-      md: link ? `[![${mdAlt(a)}](${url})](${mdLink(link)})` : `![${mdAlt(a)}](${url})`,
-      html: link ? `<a href="${escHtml(link)}"><img src="${escHtml(url)}" alt="${escHtml(a)}"></a>` : `<img src="${escHtml(url)}" alt="${escHtml(a)}">`,
-    };
+    return { md: mdImg(a, url, link), html: htmlImg(a, url, link) };
   };
   let t;
   const update = () => {
