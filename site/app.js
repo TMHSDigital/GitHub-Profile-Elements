@@ -441,19 +441,26 @@ const maker = $('#maker');
 if (maker) {
   const enc = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
   const f = maker.elements;
+  const hexColor = () => /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.test(f.color.value.trim());
   const makeUrl = () => {
-    const color = f.color.value.replace('#', '') || '555555';
+    const color = encodeURIComponent(f.color.value.trim().replace('#', '')) || '555555';
     const path = f.label.value.trim() ? `${enc(f.label.value)}-${enc(f.message.value || ' ')}-${color}` : `${enc(f.message.value || ' ')}-${color}`;
     const q = new URLSearchParams({ style: f.style.value });
     if (f.logo.value.trim()) { q.set('logo', f.logo.value.trim().toLowerCase()); q.set('logoColor', f.logoColor.value.trim() || 'white'); }
     return `https://img.shields.io/badge/${path}?${q}`;
   };
   const alt = () => [f.label.value.trim(), f.message.value.trim()].filter(Boolean).join(': ') || 'badge';
+  // What people type goes into the snippets escaped, so quotes and brackets can't break them:
+  // HTML-escaped in the HTML form; in Markdown, brackets and <> escaped in the alt text and a link with
+  // spaces or parentheses wrapped in <...>.
+  const escHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const mdAlt = (s) => s.replace(/[\\[\]<>]/g, '\\$&');
+  const mdLink = (s) => (/[\s()<>]/.test(s) ? `<${s.replace(/[<>]/g, encodeURIComponent)}>` : s);
   const snippets = () => {
-    const url = makeUrl(), link = f.link.value.trim();
+    const url = makeUrl(), link = f.link.value.trim(), a = alt();
     return {
-      md: link ? `[![${alt()}](${url})](${link})` : `![${alt()}](${url})`,
-      html: link ? `<a href="${link}"><img src="${url}" alt="${alt()}"></a>` : `<img src="${url}" alt="${alt()}">`,
+      md: link ? `[![${mdAlt(a)}](${url})](${mdLink(link)})` : `![${mdAlt(a)}](${url})`,
+      html: link ? `<a href="${escHtml(link)}"><img src="${escHtml(url)}" alt="${escHtml(a)}"></a>` : `<img src="${escHtml(url)}" alt="${escHtml(a)}">`,
     };
   };
   let t;
@@ -466,6 +473,7 @@ if (maker) {
       img.src = makeUrl();
       img.alt = `Preview: ${alt()}`;
       $('#maker-code').textContent = snippets().md;
+      $('#maker-color-hint').hidden = hexColor();
     }, 250);
   };
   maker.addEventListener('input', (ev) => {
