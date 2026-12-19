@@ -37,7 +37,16 @@ export function makeRewriter({ raw, sizes }) {
       const d = sizes[url];
       let size = '';
       if (!/\b(width|height)=/.test(attrs)) size = dims(url);
-      else if (d && !/\bheight=/.test(attrs)) size = ` style="aspect-ratio:${d[0]}/${d[1]};height:auto"`; // width only, e.g. width="100%"
+      else if (d && !/\bheight=/.test(attrs)) {
+        // Width only, e.g. width="100%": reserve the height with the image's ratio. GitHub already puts
+        // style="max-width: 100%;" on every image, and browsers ignore a second style attribute, so the
+        // ratio goes into that one.
+        const ratio = `aspect-ratio:${d[0]}/${d[1]};height:auto`;
+        const merge = (a) => a.replace(/\bstyle="([^"]*)"/, (_, v) => `style="${v.trim() ? `${v.trim().replace(/;?$/, ';')}` : ''}${ratio}"`);
+        if (/\bstyle="/.test(pre)) pre = merge(pre);
+        else if (/\bstyle="/.test(post)) post = merge(post);
+        else size = ` style="${ratio}"`;
+      }
 
       return `<img ${pre}src="${esc(local(url))}"${post}${size} loading="lazy" decoding="async">`;
     })
