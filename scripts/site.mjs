@@ -3,7 +3,7 @@
 // site/app.js only adds behaviour (copy, style switch, filter, builder) to this markup.
 
 import { THEMES, DEFAULTS, GENERATORS } from '../src/svg.mjs';
-import { assemble, DEFAULT_STATE, defaultOrder } from '../src/assemble.mjs';
+import { assemble, todoHtml, DEFAULT_STATE, defaultOrder } from '../src/assemble.mjs';
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -187,7 +187,7 @@ export function renderAssembler({ template, raw, elements, sizes }) {
     raw,
     headers: Object.fromEntries(of('headers').map((e) => [e.id, { name: e.name, alt: `${DEFAULTS.name}: ${DEFAULTS.tagline}` }])),
     parts: Object.fromEntries(of('sections').map((e) => [e.id.replace(/^section-/, ''), { name: e.name, blurb: e.blurb, md: e.markdown, html: rewrite(e.rendered) }])),
-    badges: Object.fromEntries(elements.filter((e) => e.kind === 'badge').map((e) => [e.id, { name: e.name, cat: e.category, md: e.markdown, img: e.preview, size: sizes[e.preview] }])),
+    badges: Object.fromEntries(elements.filter((e) => e.kind === 'badge').map((e) => [e.id, { name: e.name, cat: e.category, md: e.markdown, img: e.preview, size: sizes[e.preview], ...(e.note ? { note: e.note } : {}) }])),
   };
   const order = defaultOrder([...Object.keys(data.parts), 'badges']);
   const on = new Set(DEFAULT_STATE.on);
@@ -207,6 +207,7 @@ export function renderAssembler({ template, raw, elements, sizes }) {
     .replace('<!--PARTS-->', order.map(partRow).join('\n'))
     .replace('<!--CHOSEN-->', chosen)
     .replace('<!--PREVIEW-->', out.html)
+    .replace('<!--TODO-->', () => todoHtml(out.todo))
     .replace('<!--MARKDOWN-->', esc(out.markdown))
     .replace(/<!--PART-COUNT-->/g, String(Object.keys(data.parts).length))
     .replace(/<!--BADGE-COUNT-->/g, String(Object.keys(data.badges).length));

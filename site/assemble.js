@@ -1,6 +1,6 @@
 // README assembler: the page arrives with the default README already rendered.
 // This script loads the parts (assemble.json) and rebuilds the README as you change the form.
-import { assemble, DEFAULT_STATE } from './assemble-lib.js';
+import { assemble, todoHtml, DEFAULT_STATE } from './assemble-lib.js';
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -80,9 +80,18 @@ function update() {
     markdown = out.markdown;
     $('#asm-md code').textContent = markdown;
     $('#asm-preview .markdown-body').innerHTML = out.html; // built from this site's own pre-rendered parts
+    showTodo(out.todo);
     setStage(document.documentElement.dataset.stage || 'light', false);
   });
 }
+// "Still to fill in": rewritten only when it changes, so an open list stays open as you type.
+const todoBox = $('#asm-todo');
+function showTodo(todo) {
+  const html = todoHtml(todo);
+  if (html !== todoBox.innerHTML) todoBox.innerHTML = html;
+  todoBox.hidden = !html;
+}
+todoBox.hidden = !todoBox.innerHTML.trim();
 form.addEventListener('input', update);
 form.addEventListener('change', update);
 form.addEventListener('submit', (ev) => ev.preventDefault());

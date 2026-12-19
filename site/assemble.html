@@ -120,7 +120,7 @@
       <legend>Badges</legend>
       <label class="field"><span>Heading above them</span><input name="badgesTitle" type="text" value="Tools I use" spellcheck="false"></label>
       <label class="field"><span>Find a badge</span><input id="badge-q" type="search" placeholder="Search 403 badges: rust, docker, mastodon…" spellcheck="false" aria-describedby="badge-hint" aria-controls="badge-results"></label>
-      <p class="asm-help" id="badge-hint">Pick a result to add it. Social badges link to your handle.</p>
+      <p class="asm-help" id="badge-hint">Pick a result to add it. Social badges link to your handle; anything else a badge needs is listed under your README.</p>
       <ul class="badge-results" id="badge-results" aria-label="Matching badges"></ul>
       <ul class="badge-chosen" id="badge-chosen" aria-label="Badges you picked"><li><span>TypeScript</span><button type="button" class="chip-x" data-remove="languages-typescript" aria-label="Remove TypeScript">×</button></li><li><span>Go</span><button type="button" class="chip-x" data-remove="languages-go" aria-label="Remove Go">×</button></li><li><span>PostgreSQL</span><button type="button" class="chip-x" data-remove="tools-postgresql" aria-label="Remove PostgreSQL">×</button></li><li><span>Docker</span><button type="button" class="chip-x" data-remove="tools-docker" aria-label="Remove Docker">×</button></li><li><span>Neovim</span><button type="button" class="chip-x" data-remove="tools-neovim" aria-label="Remove Neovim">×</button></li></ul>
     </fieldset>
@@ -147,6 +147,7 @@
         <button type="button" class="btn" id="asm-download">Download README.md</button>
       </div>
     </div>
+    <details class="asm-todo" id="asm-todo"><summary>4 things still to fill in</summary><ul><li><code>Your Name</code>: fill in Name above. <span class="asm-todo-where">In Header, Intro.</span></li><li><code>YOUR_HANDLE</code>: fill in GitHub handle above. <span class="asm-todo-where">In Stats row, Contact.</span></li><li><code>you@example.com</code>: your email address. <span class="asm-todo-where">In Contact.</span></li><li>Example links: links to your own pages. <span class="asm-todo-where">In Intro.</span></li></ul></details>
     <div class="stage stage-doc asm-preview" id="asm-preview"><div class="markdown-body"><p><img src="assets/headers/header-blueprint-night.svg" width="100%" alt="Your Name: I build small tools that make other people faster." style="aspect-ratio:4/1;height:auto"></p>
 <h3 class="heading-element">Hi, I'm Your Name</h3>
 <p>I build developer tools and the occasional game. Most of my work is in TypeScript and Go,

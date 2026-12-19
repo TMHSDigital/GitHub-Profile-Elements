@@ -85,7 +85,7 @@
       <legend>Badges</legend>
       <label class="field"><span>Heading above them</span><input name="badgesTitle" type="text" value="Tools I use" spellcheck="false"></label>
       <label class="field"><span>Find a badge</span><input id="badge-q" type="search" placeholder="Search <!--BADGE-COUNT--> badges: rust, docker, mastodon…" spellcheck="false" aria-describedby="badge-hint" aria-controls="badge-results"></label>
-      <p class="asm-help" id="badge-hint">Pick a result to add it. Social badges link to your handle.</p>
+      <p class="asm-help" id="badge-hint">Pick a result to add it. Social badges link to your handle; anything else a badge needs is listed under your README.</p>
       <ul class="badge-results" id="badge-results" aria-label="Matching badges"></ul>
       <ul class="badge-chosen" id="badge-chosen" aria-label="Badges you picked"><!--CHOSEN--></ul>
     </fieldset>
@@ -112,6 +112,7 @@
         <button type="button" class="btn" id="asm-download">Download README.md</button>
       </div>
     </div>
+    <details class="asm-todo" id="asm-todo"><!--TODO--></details>
     <div class="stage stage-doc asm-preview" id="asm-preview"><div class="markdown-body"><!--PREVIEW--></div></div>
     <pre class="snippet asm-md" id="asm-md" hidden><code><!--MARKDOWN--></code></pre>
     <p class="asm-help">The preview shows cards for the TMHSDigital account. The Markdown uses your handle and repositories.</p>

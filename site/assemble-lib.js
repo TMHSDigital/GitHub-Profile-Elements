@@ -36,18 +36,59 @@ export function fillPlaceholders(md, s) {
   return out;
 }
 
-// data: { raw, headers: {id: {alt}}, parts: {id: {name, md, html}}, badges: {id: {name, md, img}} }
+// Placeholders the form above cannot fill, and what goes in their place. Checked against the
+// finished Markdown, so the ones the form did fill drop out of the list.
+const LEFTOVERS = [
+  [/Your Name/, 'Your Name', 'fill in Name above'],
+  [/YOUR_HANDLE/, 'YOUR_HANDLE', 'fill in GitHub handle above'],
+  [/REPO_ONE/, 'REPO_ONE', 'fill in First repository above'],
+  [/REPO_TWO/, 'REPO_TWO', 'fill in Second repository above'],
+  [/YOUR_REPO/, 'YOUR_REPO', 'the name of the repository the badge is about'],
+  [/YOUR_PACKAGE/, 'YOUR_PACKAGE', 'your package name on that registry'],
+  [/YOUR_IMAGE/, 'YOUR_IMAGE', 'your image name on Docker Hub'],
+  [/YOUR_ID/, 'YOUR_ID', 'your ID on that site, from the address of your profile there'],
+  [/YOUR_INVITE/, 'YOUR_INVITE', 'your invite code'],
+  [/you@example\.com/, 'you@example.com', 'your email address'],
+  // These two are kinds of text rather than one token, so the list names them in words.
+  [/https?:\/\/(?:[\w-]+\.)*example(?:\.com)?\b/, 'Example links', 'links to your own pages', true],
+  [/\[[a-z][^\]\n]{2,60}\](?!\()/, 'Text in [brackets]', 'your own words', true],
+];
+
+// What is still to do in a README made of these pieces ({ name, md }): the placeholders left in it,
+// each with the pieces it appears in, and the catalog's notes on the chosen badges.
+function todoFor(pieces, s) {
+  const filled = pieces.map((p) => ({ ...p, md: fillPlaceholders(p.md, s) }));
+  const left = LEFTOVERS.map(([re, token, hint, words]) => ({ token, hint, words, where: filled.filter((p) => re.test(p.md)).map((p) => p.name) }))
+    .filter((x) => x.where.length);
+  const notes = pieces.filter((p) => p.note).map((p) => ({ name: p.name, note: p.note }));
+  return { left, notes };
+}
+
+// The "Still to fill in" list under the README, as HTML. Empty when there is nothing to do.
+export function todoHtml({ left, notes }) {
+  const n = left.length + notes.length;
+  if (!n) return '';
+  const items = [
+    ...left.map((x) => `<li>${x.words ? esc(x.token) : `<code>${esc(x.token)}</code>`}: ${esc(x.hint)}. <span class="asm-todo-where">In ${esc(x.where.join(', '))}.</span></li>`),
+    ...notes.map((x) => `<li><strong>${esc(x.name)}</strong>: ${esc(x.note)}</li>`),
+  ];
+  return `<summary>${n} ${n === 1 ? 'thing' : 'things'} still to fill in</summary><ul>${items.join('')}</ul>`;
+}
+
+// data: { raw, headers: {id: {alt}}, parts: {id: {name, md, html}}, badges: {id: {name, md, img, note?}} }
 export function assemble(state, data) {
   const s = { ...DEFAULT_STATE, ...state };
   const order = s.order && s.order.length ? s.order : defaultOrder(Object.keys(data.parts).concat('badges'));
   const on = new Set(s.on);
   const md = [], html = [];
+  const pieces = []; // { name, md, note? } for the to-do list
 
   if (s.header && data.headers[s.header]) {
     const file = `assets/headers/${s.header}-${s.theme}.svg`;
     const src = s.headerSrc === 'own' ? 'assets/header.svg' : `${data.raw}/${file}`;
     const alt = data.headers[s.header].alt;
     md.push(`<img src="${src}" width="100%" alt="${esc(alt)}">`);
+    pieces.push({ name: 'Header', md: md[md.length - 1] });
     html.push(`<p><img src="${file}" width="100%" alt="${esc(alt)}" style="aspect-ratio:4/1;height:auto"></p>`);
   }
 
@@ -57,6 +98,7 @@ export function assemble(state, data) {
     if (id === 'badges') {
       const picked = s.badges.map((b) => data.badges[b]).filter(Boolean);
       if (!picked.length) continue;
+      for (const b of picked) pieces.push({ name: b.name, md: b.md, note: b.note });
       const title = s.badgesTitle.trim();
       body.push({
         md: `${title ? `#### ${title}\n` : ''}${picked.map((b) => b.md).join('\n')}`,
@@ -64,6 +106,7 @@ export function assemble(state, data) {
       });
     } else if (data.parts[id]) {
       body.push(data.parts[id]);
+      pieces.push({ name: data.parts[id].name, md: data.parts[id].md });
     }
   }
 
@@ -79,5 +122,9 @@ export function assemble(state, data) {
 
   // The preview keeps the sample account in cards and links, but shows your name in the text.
   const preview = html.join('\n');
-  return { markdown: `${fillPlaceholders(md.join('\n\n'), s)}\n`, html: s.name.trim() ? preview.replace(/Your Name/g, esc(s.name.trim())) : preview };
+  return {
+    markdown: `${fillPlaceholders(md.join('\n\n'), s)}\n`,
+    html: s.name.trim() ? preview.replace(/Your Name/g, esc(s.name.trim())) : preview,
+    todo: todoFor(pieces, s),
+  };
 }

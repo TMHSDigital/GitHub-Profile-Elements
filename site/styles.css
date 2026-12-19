@@ -361,6 +361,12 @@ html[data-stage="dark"] .stage-maker { border-color: var(--gh-dark-border); }
 .asm-preview { display: block; padding: 28px 32px; border: 1px solid var(--gh-light-border); max-height: calc(100vh - 140px); overflow: auto; }
 html[data-stage="dark"] .asm-preview { border-color: var(--gh-dark-border); }
 .asm-md { max-height: calc(100vh - 140px); margin: 0; }
+/* "Still to fill in": placeholders the form cannot fill, closed by default so the preview keeps its room. */
+.asm-todo { border: 1px solid var(--ink); border-left: 3px solid var(--red); background: var(--surface); font-size: 0.875rem; }
+.asm-todo summary { padding: 8px 12px; font-weight: 600; cursor: pointer; }
+.asm-todo ul { margin: 0; padding: 0 14px 10px 32px; display: grid; gap: 6px; max-height: 30vh; overflow: auto; }
+.asm-todo-where { color: var(--muted); }
+.asm-out:has(.asm-todo[open]) :is(.asm-preview, .asm-md) { max-height: calc(70vh - 160px); }
 .asm-noscript { max-width: 1320px; margin: 0 auto; padding: 0 28px 24px; color: var(--muted); }
 .masthead-links a[aria-current="page"] { font-weight: 700; }
 .narrow-only { display: none; }
