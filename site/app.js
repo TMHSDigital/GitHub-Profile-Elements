@@ -134,6 +134,11 @@ setStage(document.documentElement.dataset.stage || 'light', false);
 // ones near the viewport at once, the rest in batches when the browser is idle, and everything
 // immediately if someone reaches for find-in-page.
 
+// The URL fragment, decoded. A stray % (from a hand-typed or cut-off link) is not valid percent-encoding
+// and makes decodeURIComponent throw, which at this level would stop the rest of the script; fall back
+// to the raw text.
+const hashId = (() => { const raw = location.hash.slice(1); try { return decodeURIComponent(raw); } catch { return raw; } })();
+
 let tiles = $$('.tile');
 const root = document.documentElement;
 // Tells the fallback timer in the page head that this script is running and builds rows itself.
@@ -206,7 +211,7 @@ if ('IntersectionObserver' in window) {
   startStream();
   addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') releaseAll(); });
   // A link to one tile needs every tile above it at its real size, or the target drifts as they render.
-  const id = decodeURIComponent(location.hash.slice(1));
+  const id = hashId;
   let linked = id && document.getElementById(id);
   if (id && !linked && buildAllRows()) linked = document.getElementById(id);
   if (linked && linked.closest('.shelf')) {
@@ -475,7 +480,4 @@ if (maker) {
 
 /* ---------- deep links to customizable SVGs ---------- */
 
-if (location.hash) {
-  const id = location.hash.slice(1);
-  if (CUSTOM.some((c) => c.id === id)) openBuilder(id);
-}
+if (hashId && CUSTOM.some((c) => c.id === hashId)) openBuilder(hashId);
