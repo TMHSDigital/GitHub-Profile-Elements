@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { GENERATORS, THEMES, DEFAULTS, esc } from '../src/svg.mjs';
 import { wellFormed } from '../scripts/well-formed.mjs';
+import { browserCopy } from '../scripts/build-lib.mjs';
 
 const ids = Object.keys(GENERATORS);
 const themes = Object.keys(THEMES);
@@ -100,5 +101,5 @@ test('the Receipt escapes a handle after upper-casing it', () => {
 });
 
 test('site/svg.js is the same file as src/svg.mjs', () => {
-  assert.equal(readFileSync(new URL('../site/svg.js', import.meta.url), 'utf8'), readFileSync(new URL('../src/svg.mjs', import.meta.url), 'utf8'), 'run node scripts/build.mjs');
+  assert.equal(readFileSync(new URL('../site/svg.js', import.meta.url), 'utf8'), browserCopy(readFileSync(new URL('../src/svg.mjs', import.meta.url), 'utf8')), 'run node scripts/build.mjs');
 });

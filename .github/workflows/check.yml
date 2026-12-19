@@ -26,7 +26,7 @@ jobs:
           node-version: 22
       - name: Every script parses
         # The browser scripts are ES modules that nothing in the build imports, so check them here.
-        run: for f in site/app.js site/assemble.js scripts/*.mjs src/*.mjs; do node --input-type=module --check < "$f" || { echo "::error file=$f::Syntax error in $f"; exit 1; }; done
+        run: for f in site/*.js scripts/*.mjs src/*.mjs; do node --input-type=module --check < "$f" || { echo "::error file=$f::Syntax error in $f"; exit 1; }; done
       - name: Actions are pinned
         run: node scripts/actions.mjs ${{ github.event_name != 'push' && github.event_name != 'pull_request' && '--updates' || '' }}
         env:

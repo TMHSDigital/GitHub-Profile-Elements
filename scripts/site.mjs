@@ -2,8 +2,9 @@
 // before any script runs: faster first paint, no layout shift, readable without JavaScript.
 // site/app.js only adds behaviour (copy, style switch, filter, builder) to this markup.
 
-import { THEMES, DEFAULTS, GENERATORS } from '../src/svg.mjs';
+import { THEMES, DEFAULTS, GENERATORS, fieldsFor } from '../src/svg.mjs';
 import { assemble, todoHtml, DEFAULT_STATE, defaultOrder } from '../src/assemble.mjs';
+import { esc, mdImg, MAKER_DEFAULTS, makerUrl, makerAlt } from '../src/snippet.mjs';
 
 // What a tile reserves before it renders when site/tile-heights.json has no height for it, as rendered
 // height in px. The page gets these as CSS custom properties (--fb-*, used by styles.css for
@@ -16,7 +17,17 @@ const ROW_GAP = { figure: 40, divider: 28 };
 const sizeKind = (e) => (e.kind === 'badge' ? (e.note ? 'noted' : 'badge') : e.category === 'dividers' ? 'divider' : e.kind === 'block' || e.kind === 'layout' ? e.kind : 'figure');
 export const fallbackCss = () => `<style>:root{${Object.entries(FALLBACK).map(([k, v]) => `--fb-${k}:${k === 'badge' || k === 'noted' ? v - BADGE_PAD : v}px`).join(';')}}</style>`;
 
-const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// This repository's assets as paths the deployed site serves itself (assets/ sits beside it), and the
+// width and height attributes for an image whose size the build recorded.
+function imageHelpers({ raw, sizes }) {
+  return {
+    local: (url) => (url && url.startsWith(`${raw}/assets/`) ? url.slice(raw.length + 1) : url),
+    dims: (url) => { const d = sizes[url]; return d ? ` width="${d[0]}" height="${d[1]}"` : ''; },
+  };
+}
+
+// A theme's swatch, as the builder's chips and the assembler's radios show it.
+const swatch = (th) => `<span class="swatch" style="--a:${THEMES[th].bg};--b:${THEMES[th].accent}" aria-hidden="true"></span>`;
 
 const SHORT = { languages: 'Languages', frameworks: 'Frameworks', tools: 'Tools', socials: 'Socials', status: 'Status', cards: 'Stats cards', headers: 'Headers', dividers: 'Dividers', animated: 'Animated', sections: 'Sections', layouts: 'Layouts' };
 const BADGE_CATS = new Set(['languages', 'frameworks', 'tools', 'socials', 'status']);
@@ -33,11 +44,7 @@ function inlineMd(text) {
 // GitHub's rendered HTML, adjusted for the gallery: sized images, local asset paths,
 // <picture> sources pinned to the stage, no dead in-page anchors.
 export function makeRewriter({ raw, sizes }) {
-  const local = (url) => (url && url.startsWith(`${raw}/assets/`) ? url.slice(raw.length + 1) : url);
-  const dims = (url) => {
-    const d = sizes[url];
-    return d ? ` width="${d[0]}" height="${d[1]}"` : '';
-  };
+  const { local, dims } = imageHelpers({ raw, sizes });
   return (html) => html
     // GitHub wraps each heading with a hidden permalink; the gallery hides those, so drop them from the DOM.
     .replace(/<div class="markdown-heading"[^>]*>(<h(\d)[^>]*>[^]*?<\/h\2>)<a [^>]*class="anchor"[^>]*>(?:<span[^>]*><\/span>)?<\/a><\/div>/g, '$1')
@@ -69,11 +76,7 @@ export function makeRewriter({ raw, sizes }) {
 }
 
 export function renderSite({ template, raw, elements, categories, sizes, heights = {} }) {
-  const local = (url) => (url && url.startsWith(`${raw}/assets/`) ? url.slice(raw.length + 1) : url);
-  const dims = (url) => {
-    const d = sizes[url];
-    return d ? ` width="${d[0]}" height="${d[1]}"` : '';
-  };
+  const { local, dims } = imageHelpers({ raw, sizes });
   const byCat = {};
   for (const e of elements) (byCat[e.category] ||= []).push(e);
   // Each tile's rendered height at desktop and phone widths (site/tile-heights.json, written by
@@ -109,7 +112,7 @@ ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
   const imageTile = (e) => {
     const themes = e.themes || [];
     const chips = themes.length > 1
-      ? `<div class="chips" role="group" aria-label="${esc(e.name)} theme">${themes.map((t, i) => `<button type="button" class="chip" aria-pressed="${i === 0}" data-theme-url="${esc(t.url)}"><span class="swatch" style="--a:${THEMES[t.theme].bg};--b:${THEMES[t.theme].accent}" aria-hidden="true"></span>${t.theme}</button>`).join('')}</div>`
+      ? `<div class="chips" role="group" aria-label="${esc(e.name)} theme">${themes.map((t, i) => `<button type="button" class="chip" aria-pressed="${i === 0}" data-theme-url="${esc(t.url)}">${swatch(t.theme)}${t.theme}</button>`).join('')}</div>`
       : '';
     const actions = [
       `<button type="button" class="btn btn-sm" data-copy="snippet" aria-label="Copy snippet for ${esc(e.name)}">Copy snippet</button>`,
@@ -164,24 +167,31 @@ ${deferRows(cat.key) ? `<div class="grid" style="--h:${sum(list)}px;--h-m:${sum(
   // The first preview is inlined rather than an <img>: an SVG image is its own document, and setting
   // up fonts for its text cost about 70 ms of main thread on a throttled phone. Inline, it shares the
   // page's fonts. The builder swaps in an <img> once someone changes it.
+  // The first design's theme chips and inputs, as app.js would draw them, filled with DEFAULTS.
+  const first = custom.find((x) => x.id === 'header-blueprint');
+  const builderThemes = `<span class="field-label" aria-hidden="true">Theme</span>${first.themes.map((th, i) => `<button type="button" class="chip" aria-pressed="${i === 0}">${swatch(th)}${th}</button>`).join('')}`;
+  const builderFields = fieldsFor(first.id).map(([key, label, type]) => `<label class="field"><span>${esc(label)}</span><input type="text" spellcheck="false" value="${esc(DEFAULTS[key])}" data-key="${key}" data-type="${type}"></label>`).join('\n          ');
   const heroSvg = GENERATORS['header-blueprint']({ theme: 'night' }).replace('<svg ', '<svg style="display:block;width:100%;height:auto" ');
 
   /* ---------- badge maker ---------- */
   const slugs = [...new Set(elements.map((e) => (e.preview || '').match(/[?&]logo=([a-z0-9]+)/)?.[1]).filter(Boolean))].sort();
+  // The badge maker starts out showing MAKER_DEFAULTS (src/snippet.mjs), which app.js also builds from.
+  const M = MAKER_DEFAULTS;
+  const makerSrc = makerUrl(M);
   const maker = `<section class="shelf shelf-maker" id="badge-maker" aria-labelledby="badge-maker-h">
 <header class="shelf-head"><h2 id="badge-maker-h">Badge maker</h2><p>For anything not in the drawers above. The logo field takes a <a href="https://simpleicons.org">Simple Icons</a> slug and suggests the ${slugs.length} used here.</p></header>
 <form class="maker" id="maker" autocomplete="off">
 <div class="maker-fields">
-<label class="field"><span>Label</span><input name="label" type="text" value="currently" spellcheck="false"></label>
-<label class="field"><span>Message</span><input name="message" type="text" value="shipping v2" spellcheck="false"></label>
-<label class="field"><span>Color</span><span class="color-pair"><input name="colorPick" type="color" value="#2f5bea" aria-label="Pick a color"><input name="color" type="text" value="2F5BEA" spellcheck="false" aria-label="Color as hex" maxlength="7" pattern="#?[0-9a-fA-F]{6}" aria-describedby="maker-color-hint"></span><span class="maker-hint" id="maker-color-hint" hidden>Use six hex digits, like 2F5BEA.</span></label>
-<label class="field"><span>Logo (optional)</span><input name="logo" type="text" value="githubactions" list="logo-slugs" spellcheck="false"></label>
-<label class="field"><span>Logo color</span><input name="logoColor" type="text" value="white" spellcheck="false"></label>
-<label class="field"><span>Style</span><select name="style"><option>for-the-badge</option><option>flat</option><option>flat-square</option><option>plastic</option><option>social</option></select></label>
+<label class="field"><span>Label</span><input name="label" type="text" value="${esc(M.label)}" spellcheck="false"></label>
+<label class="field"><span>Message</span><input name="message" type="text" value="${esc(M.message)}" spellcheck="false"></label>
+<label class="field"><span>Color</span><span class="color-pair"><input name="colorPick" type="color" value="#${M.color.toLowerCase()}" aria-label="Pick a color"><input name="color" type="text" value="${M.color}" spellcheck="false" aria-label="Color as hex" maxlength="7" pattern="#?[0-9a-fA-F]{6}" aria-describedby="maker-color-hint"></span><span class="maker-hint" id="maker-color-hint" hidden>Use six hex digits, like 2F5BEA.</span></label>
+<label class="field"><span>Logo (optional)</span><input name="logo" type="text" value="${esc(M.logo)}" list="logo-slugs" spellcheck="false"></label>
+<label class="field"><span>Logo color</span><input name="logoColor" type="text" value="${esc(M.logoColor)}" spellcheck="false"></label>
+<label class="field"><span>Style</span><select name="style">${['for-the-badge', 'flat', 'flat-square', 'plastic', 'social'].map((x) => `<option${x === M.style && x !== 'for-the-badge' ? ' selected' : ''}>${x}</option>`).join('')}</select></label>
 <label class="field field-wide"><span>Link (optional)</span><input name="link" type="url" placeholder="https://github.com/YOUR_HANDLE" spellcheck="false"></label>
 </div>
-<div class="maker-out"><div class="stage stage-maker"><img id="maker-img" alt="Your badge preview" src="https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"${dims('https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&logo=githubactions&logoColor=white')} loading="lazy"></div>
-<pre class="snippet"><code id="maker-code">![currently: shipping v2](https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white)</code></pre>
+<div class="maker-out"><div class="stage stage-maker"><img id="maker-img" alt="Your badge preview" src="${esc(makerSrc)}"${dims(makerSrc)} loading="lazy"></div>
+<pre class="snippet"><code id="maker-code">${esc(mdImg(makerAlt(M), makerSrc))}</code></pre>
 <div class="actions"><button type="button" class="btn btn-sm" id="maker-copy-md">Copy Markdown</button><button type="button" class="btn btn-sm btn-quiet" id="maker-copy-html">Copy HTML</button></div></div>
 <datalist id="logo-slugs">${slugs.map((x) => `<option value="${x}">`).join('')}</datalist>
 </form></section>`;
@@ -193,7 +203,9 @@ ${deferRows(cat.key) ? `<div class="grid" style="--h:${sum(list)}px;--h-m:${sum(
     .replace('<!--SHELVES-->', () => shelves)
     .replace('<!--DESIGNS-->', () => options)
     .replace('<!--BUILDER-IMG-->', () => heroSvg)
-    .replace('<!--BUILDER-DATA-->', () => `<script type="application/json" id="builder-data">${JSON.stringify(custom).replace(/</g, '\\u003c')}</script>`)
+    .replace('<!--THEME-CHIPS-->', () => builderThemes)
+    .replace('<!--FIELDS-->', () => builderFields)
+    .replace('<!--BUILDER-DATA-->', () => `<script type="application/json" id="builder-data">${JSON.stringify({ raw, designs: custom }).replace(/</g, '\\u003c')}</script>`)
     .replace(/<!--COUNT-->/g, String(elements.length));
 }
 
@@ -222,6 +234,7 @@ export function renderAssembler({ template, raw, elements, sizes }) {
 
   const html = template
     .replace('<!--HEADER-OPTIONS-->', () => headerOpts)
+    .replace('<!--THEME-RADIOS-->', () => Object.keys(THEMES).map((th) => `<label class="chip"><input type="radio" name="theme" value="${th}"${th === DEFAULT_STATE.theme ? ' checked' : ''}>${swatch(th)}${th}</label>`).join('\n        '))
     .replace('<!--DIVIDER-OPTIONS-->', () => dividerOpts)
     .replace('<!--PARTS-->', () => order.map(partRow).join('\n'))
     .replace('<!--CHOSEN-->', () => chosen)

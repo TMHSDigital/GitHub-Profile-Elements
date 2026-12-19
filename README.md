@@ -70,6 +70,7 @@ The catalog and the SVG generators are data and code; everything you browse is g
 | [`src/catalog.mjs`](src/catalog.mjs) | Every badge, card, SVG, section and layout, with its colors and links |
 | [`src/svg.mjs`](src/svg.mjs) | The SVG generators, shared by the build and the gallery's builder |
 | [`src/assemble.mjs`](src/assemble.mjs) | Puts a README together from parts, shared by the build and the README assembler |
+| [`src/snippet.mjs`](src/snippet.mjs) | Escaping, badge labels, the badge maker's URL and the Markdown and HTML snippets, shared by the build and both pages |
 | [`sections/`](sections/), [`layouts/*/template.md`](layouts/) | Hand-written markdown templates |
 | [`scripts/build.mjs`](scripts/build.mjs) | Writes `assets/`, `elements/`, the layout previews, the pre-rendered gallery page and the table above |
 | [`scripts/build-lib.mjs`](scripts/build-lib.mjs) | The build's logic without its file access: badge URLs and snippets, the element list, the pages under `elements/` and the README table |
@@ -80,7 +81,7 @@ The catalog and the SVG generators are data and code; everything you browse is g
 | [`scripts/actions.mjs`](scripts/actions.mjs) | Fails if a workflow uses an action that isn't pinned to a commit SHA; with `--updates` (the weekly CI run) it warns about actions with a newer release |
 | [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
 | [`test/`](test/) | Unit tests for the SVG generators and builder fields, the assembler, the build and its HTML rewriting, the SVG check and the action pins, run with `node --test` |
-| [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |
+| [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml); `app.js` and `assemble.js` drive its two pages and share [`ui.js`](site/ui.js) |
 
 The whole catalog is also published as [`data.json`](https://tmhsdigital.github.io/GitHub-Profile-Elements/data.json)
 if you want to build your own tool on top of it.

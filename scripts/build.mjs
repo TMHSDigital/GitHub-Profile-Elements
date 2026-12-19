@@ -10,7 +10,7 @@
 // site/image-sizes.json. So the build only needs the network when a template or an image is new.
 // Usage: node scripts/build.mjs [--offline]   (--offline uses the caches only, and fails on a new template)
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync, readdirSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -18,7 +18,9 @@ import { execFileSync } from 'node:child_process';
 import * as C from '../src/catalog.mjs';
 import { GENERATORS, THEMES } from '../src/svg.mjs';
 import { imageProblem } from './image-problem.mjs';
-import { buildElements, categoryList, categoryPage, readmeIndex, uncamo, svgSize } from './build-lib.mjs';
+import { buildElements, categoryList, categoryPage, readmeIndex, uncamo, svgSize, browserCopy } from './build-lib.mjs';
+import { MAKER_DEFAULTS, makerUrl } from '../src/snippet.mjs';
+import { renderSite, renderAssembler } from './site.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OFFLINE = process.argv.includes('--offline');
@@ -73,9 +75,7 @@ write('assets/repo-header.svg', GENERATORS['header-blueprint']({ name: 'GitHub P
 /* ---------- site ---------- */
 
 mkdirSync(p('site'), { recursive: true });
-copyFileSync(p('src/svg.mjs'), p('site/svg.js'));
-copyFileSync(p('src/assemble.mjs'), p('site/assemble-lib.js'));
-copyFileSync(p('src/snippet.mjs'), p('site/snippet.js'));
+for (const [from, to] of [['svg.mjs', 'svg.js'], ['assemble.mjs', 'assemble-lib.js'], ['snippet.mjs', 'snippet.js']]) write(`site/${to}`, browserCopy(read(`src/${from}`)));
 const categories = [...CATS.map(({ key, title, intro }) => ({ key, title, intro: intro.replace('[header builder](PAGES)', '[header builder](#builder) at the top of this page') })),
   { key: 'layouts', title: 'Complete profile layouts', intro: 'Whole READMEs to start from, one per kind of profile. Copy one into the repository named after your username.' }];
 write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.DEMO_USER, categories, elements }));
@@ -84,7 +84,7 @@ write('site/data.json', JSON.stringify({ raw: C.RAW, repo: C.REPO, demoUser: C.D
 // Remote sizes are cached in site/image-sizes.json; --offline uses the cache only.
 const SIZES_FILE = 'site/image-sizes.json';
 const sizeCache = existsSync(p(SIZES_FILE)) ? JSON.parse(read(SIZES_FILE)) : {};
-const MAKER_DEFAULT = 'https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&logo=githubactions&logoColor=white';
+const MAKER_DEFAULT = makerUrl(MAKER_DEFAULTS);
 const renderedImgs = elements.flatMap((e) => [...(e.rendered || '').matchAll(/<img [^>]*?src="(https:\/\/[^"]+)"/g)].map((m) => m[1].replace(/&amp;/g, '&')));
 const wanted = [...new Set([...elements.flatMap((e) => [e.preview, ...(e.themes || []).map((t) => t.url)]), ...renderedImgs, MAKER_DEFAULT, `${C.RAW}/assets/headers/header-blueprint-night.svg`].filter(Boolean))];
 const sizes = {};
@@ -110,11 +110,9 @@ if (missing.length && !OFFLINE) {
 const remoteSizes = Object.fromEntries(Object.entries(sizes).filter(([u, d]) => d && !u.startsWith(`${C.RAW}/`)).sort());
 write(SIZES_FILE, JSON.stringify(remoteSizes, null, 1));
 
-const { renderSite } = await import('./site.mjs');
 // Rendered tile heights, measured by scripts/measure-tiles.mjs.
 const heights = existsSync(p('site/tile-heights.json')) ? JSON.parse(read('site/tile-heights.json')) : {};
 write('site/index.html', renderSite({ template: read('site/template.html'), raw: C.RAW, elements, categories, sizes, heights }));
-const { renderAssembler } = await import('./site.mjs');
 const asm = renderAssembler({ template: read('site/assemble-template.html'), raw: C.RAW, elements, sizes });
 write('site/assemble.html', asm.html);
 write('site/assemble.json', asm.json);

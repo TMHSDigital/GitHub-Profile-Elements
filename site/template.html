@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="styles.css">
 <!--TILE-SIZES-->
 <link rel="modulepreload" href="snippet.js">
+<link rel="modulepreload" href="ui.js">
 <script>var d=document.documentElement;d.classList.add('js');setTimeout(function(){d.classList.add('ready');if(!d.dataset.app)[].forEach.call(document.querySelectorAll('noscript.rows,noscript.doc'),function(n){n.insertAdjacentHTML('afterend',n.textContent);n.remove()})},10000);try{var s=localStorage.getItem('gpe-stage');if(s==='dark')d.dataset.stage='dark'}catch(e){}</script>
 </head>
 <body>
@@ -59,11 +60,9 @@
           <span>Design</span>
           <select id="f-design"><!--DESIGNS--></select>
         </label>
-        <div class="field-row" id="theme-row" role="group" aria-label="Color theme"><span class="field-label" aria-hidden="true">Theme</span><button type="button" class="chip" aria-pressed="true"><span class="swatch" style="--a:#0F1A2B;--b:#5B8CFF" aria-hidden="true"></span>night</button><button type="button" class="chip" aria-pressed="false"><span class="swatch" style="--a:#F6F8FB;--b:#2F5BEA" aria-hidden="true"></span>paper</button><button type="button" class="chip" aria-pressed="false"><span class="swatch" style="--a:#1E1512;--b:#FF8A4C" aria-hidden="true"></span>ember</button></div>
+        <div class="field-row" id="theme-row" role="group" aria-label="Color theme"><!--THEME-CHIPS--></div>
         <div id="fields">
-          <label class="field"><span>Name</span><input type="text" spellcheck="false" value="Your Name" data-key="name" data-type="text"></label>
-          <label class="field"><span>GitHub handle</span><input type="text" spellcheck="false" value="your-handle" data-key="handle" data-type="text"></label>
-          <label class="field"><span>One line about you</span><input type="text" spellcheck="false" value="I build small tools that make other people faster." data-key="tagline" data-type="text"></label>
+          <!--FIELDS-->
         </div>
         <div class="builder-actions">
           <button type="button" class="btn btn-primary" id="b-download">Download SVG</button>

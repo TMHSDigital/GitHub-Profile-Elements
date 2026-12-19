@@ -3,6 +3,8 @@
 // and by the gallery site to build customized copies in the browser.
 // SVGs shown through <img> cannot load web fonts, so every face here is a system stack.
 
+import { esc } from './snippet.js';
+
 export const SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif";
 export const MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace";
 
@@ -55,9 +57,7 @@ export const DEFAULTS = {
 
 const REDUCED = '@media (prefers-reduced-motion: reduce){*{animation:none!important}}';
 
-export function esc(s) {
-  return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-}
+export { esc };
 
 // Rough advance widths, in em, for the system stacks above.
 export function textWidth(text, size, { mono = false, bold = false } = {}) {
@@ -1149,7 +1149,8 @@ function tape({ x, y, rot, text, size, color, track, minW = 0, maxW }) {
 </g>`;
 }
 
-function luminance(hex) {
+// Relative luminance of a #RRGGBB or RRGGBB color, 0 (black) to 1 (white). The build picks badge logo colors with it.
+export function luminance(hex) {
   const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.replace('#', '').slice(i, i + 2), 16) / 255)
     .map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;

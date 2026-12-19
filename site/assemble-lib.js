@@ -2,6 +2,8 @@
 // Shared by scripts/site.mjs (to pre-render the default README into assemble.html)
 // and by the README assembler page in the browser (copied to site/assemble-lib.js).
 
+import { esc } from './snippet.js';
+
 export const DEFAULT_STATE = {
   name: '',
   handle: '',
@@ -17,7 +19,6 @@ export const DEFAULT_STATE = {
   on: ['intro', 'badges', 'now', 'stats', 'contact', 'footer'],
 };
 
-const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 // The order every part starts in: the catalog's, with an away notice first (it is news), your badges
 // after the intro and the footer last.

@@ -1,22 +1,13 @@
 // README assembler: the page arrives with the default README already rendered.
 // This script loads the parts (assemble.json) and rebuilds the README as you change the form.
 import { assemble, todoHtml, DEFAULT_STATE, defaultOrder } from './assemble-lib.js';
+import { $, $$, say, copyText, setStage, initStage } from './ui.js';
 
-const $ = (s, root = document) => root.querySelector(s);
-const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 const form = $('#asm-form');
 const partsList = $('#parts');
 const KEY = 'gpe-readme';
 
 /* ---------- small helpers ---------- */
-const toast = $('#toast');
-let toastTimer;
-function say(msg) {
-  toast.textContent = msg;
-  toast.classList.add('on');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toast.classList.remove('on'), 1800);
-}
 function el(tag, attrs = {}, ...kids) {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) if (v != null) n.setAttribute(k, v);
@@ -25,14 +16,7 @@ function el(tag, attrs = {}, ...kids) {
 }
 
 /* ---------- stage (GitHub light or dark) ---------- */
-function setStage(stage, persist = true) {
-  document.documentElement.dataset.stage = stage;
-  for (const b of $$('[data-stage-set]')) b.setAttribute('aria-pressed', String(b.dataset.stageSet === stage));
-  for (const s of $$('source[data-scheme]')) s.media = s.dataset.scheme === stage ? 'all' : 'not all';
-  if (persist) try { localStorage.setItem('gpe-stage', stage); } catch {}
-}
-for (const b of $$('[data-stage-set]')) b.addEventListener('click', () => setStage(b.dataset.stageSet));
-setStage(document.documentElement.dataset.stage || 'light', false);
+initStage();
 
 /* ---------- preview or Markdown ---------- */
 for (const b of $$('[data-view]')) {
@@ -181,14 +165,7 @@ chosen.addEventListener('click', (ev) => {
 
 /* ---------- copy and download ---------- */
 $('#asm-copy').addEventListener('click', async () => {
-  try { await navigator.clipboard.writeText(markdown); } catch {
-    const ta = el('textarea', { 'aria-hidden': 'true', style: 'position:fixed;opacity:0' });
-    ta.value = markdown;
-    document.body.append(ta);
-    ta.select();
-    document.execCommand('copy');
-    ta.remove();
-  }
+  await copyText(markdown);
   say('Copied README Markdown');
 });
 $('#asm-download').addEventListener('click', () => {

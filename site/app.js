@@ -2,38 +2,19 @@
 // Nothing here builds the catalog; it copies snippets, switches styles and themes, filters,
 // and drives the SVG builder and badge maker.
 
-import { mdImg, htmlImg } from './snippet.js';
+import { mdImg, htmlImg, MAKER_DEFAULTS, makerUrl, makerAlt } from './snippet.js';
+import { $, $$, say, copyText, initStage } from './ui.js';
 
-const $ = (s, el = document) => el.querySelector(s);
-const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const RAW = 'https://raw.githubusercontent.com/TMHSDigital/GitHub-Profile-Elements/main/';
+// The builder's designs and this repository's raw-file address, from the build (scripts/site.mjs).
+const { raw, designs: CUSTOM } = JSON.parse($('#builder-data').textContent);
+const RAW = `${raw}/`;
 const local = (url) => (url && url.startsWith(`${RAW}assets/`) ? url.slice(RAW.length) : url);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 /* ---------- copy + announcements ---------- */
 
-const toast = $('#toast');
-let toastTimer;
-function say(msg) {
-  toast.textContent = msg;
-  toast.classList.add('on');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toast.classList.remove('on'), 1800);
-}
-
 async function copy(text, what, btn) {
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch {
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('aria-hidden', 'true');
-    ta.style.cssText = 'position:fixed;opacity:0';
-    document.body.append(ta);
-    ta.select();
-    document.execCommand('copy');
-    ta.remove();
-  }
+  await copyText(text);
   say(`Copied ${what}`);
   if (btn) {
     btn.classList.add('copied');
@@ -118,15 +99,7 @@ document.addEventListener('click', (ev) => {
 
 /* ---------- preview stage ---------- */
 
-function setStage(stage, persist = true) {
-  document.documentElement.dataset.stage = stage;
-  for (const b of $$('[data-stage-set]')) b.setAttribute('aria-pressed', String(b.dataset.stageSet === stage));
-  // <picture> sources in the templates follow the stage instead of the OS setting
-  for (const s of $$('source[data-scheme]')) s.media = s.dataset.scheme === stage ? 'all' : 'not all';
-  if (persist) try { localStorage.setItem('gpe-stage', stage); } catch {}
-}
-for (const b of $$('[data-stage-set]')) b.addEventListener('click', () => setStage(b.dataset.stageSet));
-setStage(document.documentElement.dataset.stage || 'light', false);
+initStage();
 
 /* ---------- progressive rendering ---------- */
 // styles.css keeps tiles out of layout until they are released (see the note there). Release the
@@ -310,7 +283,6 @@ const svgLib = () => (svgModule ||= import('./svg.js'));
 $('#builder').addEventListener('pointerover', svgLib, { once: true });
 $('#builder').addEventListener('focusin', svgLib, { once: true });
 
-const CUSTOM = JSON.parse($('#builder-data').textContent);
 const builder = { id: 'header-blueprint', theme: 'night', values: null };
 const designSel = $('#f-design');
 
@@ -455,17 +427,12 @@ async function openBuilder(id, theme) {
 
 const maker = $('#maker');
 if (maker) {
-  const enc = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
   const f = maker.elements;
   const hexColor = () => /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.test(f.color.value.trim());
-  const makeUrl = () => {
-    const color = encodeURIComponent(f.color.value.trim().replace('#', '')) || '555555';
-    const path = f.label.value.trim() ? `${enc(f.label.value)}-${enc(f.message.value || ' ')}-${color}` : `${enc(f.message.value || ' ')}-${color}`;
-    const q = new URLSearchParams({ style: f.style.value });
-    if (f.logo.value.trim()) { q.set('logo', f.logo.value.trim().toLowerCase()); q.set('logoColor', f.logoColor.value.trim() || 'white'); }
-    return `https://img.shields.io/badge/${path}?${q}`;
-  };
-  const alt = () => [f.label.value.trim(), f.message.value.trim()].filter(Boolean).join(': ') || 'badge';
+  // The URL and alt text come from src/snippet.mjs, which the build used for the badge the maker starts with.
+  const form = () => Object.fromEntries(Object.keys(MAKER_DEFAULTS).map((k) => [k, f[k].value]));
+  const makeUrl = () => makerUrl(form());
+  const alt = () => makerAlt(form());
   // What people type is escaped by the shared formatter, so quotes and brackets can't break the snippets.
   const snippets = () => {
     const url = makeUrl(), link = f.link.value.trim(), a = alt();

@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { attr, mdAlt, mdLink, mdImg, htmlImg } from '../src/snippet.mjs';
+import { attr, mdAlt, mdLink, mdImg, htmlImg, esc, shieldsLabel, MAKER_DEFAULTS, makerUrl, makerAlt } from '../src/snippet.mjs';
+import { browserCopy } from '../scripts/build-lib.mjs';
 
 test('plain badges come out as before', () => {
   const url = 'https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white';
@@ -22,5 +23,23 @@ test('quotes, brackets and entities in names and links cannot break a snippet', 
 });
 
 test('site/snippet.js is the same file as src/snippet.mjs', () => {
-  assert.equal(readFileSync(new URL('../site/snippet.js', import.meta.url), 'utf8'), readFileSync(new URL('../src/snippet.mjs', import.meta.url), 'utf8'), 'run node scripts/build.mjs');
+  assert.equal(readFileSync(new URL('../site/snippet.js', import.meta.url), 'utf8'), browserCopy(readFileSync(new URL('../src/snippet.mjs', import.meta.url), 'utf8')), 'run node scripts/build.mjs');
+});
+
+test('the badge maker builds its URL and alt text from its form', () => {
+  assert.equal(makerUrl(MAKER_DEFAULTS), 'https://img.shields.io/badge/currently-shipping%20v2-2F5BEA?style=for-the-badge&logo=githubactions&logoColor=white');
+  assert.equal(makerAlt(MAKER_DEFAULTS), 'currently: shipping v2');
+  assert.equal(makerUrl({ message: 'a-b_c', color: '#abc', style: 'flat' }), 'https://img.shields.io/badge/a--b__c-abc?style=flat');
+  assert.equal(makerUrl({ label: 'x', color: '', style: 'flat', logo: ' GitHub ' }), 'https://img.shields.io/badge/x-%20-555555?style=flat&logo=github&logoColor=white');
+  assert.equal(makerAlt({}), 'badge');
+});
+
+test('esc and the label encoder', () => {
+  assert.equal(esc('<a href="x">&</a>'), '&lt;a href=&quot;x&quot;&gt;&amp;&lt;/a&gt;');
+  assert.equal(esc(undefined), '');
+  assert.equal(shieldsLabel('Pi-hole_x y'), 'Pi--hole__x%20y');
+});
+
+test('browser copies point their imports at the other browser copies', () => {
+  assert.equal(browserCopy("import { esc } from './snippet.mjs';\nimport x from 'node:fs';"), "import { esc } from './snippet.js';\nimport x from 'node:fs';");
 });

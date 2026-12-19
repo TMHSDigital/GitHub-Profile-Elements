@@ -22,6 +22,7 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="modulepreload" href="ui.js">
 <script>try{var s=localStorage.getItem('gpe-stage');if(s==='dark')document.documentElement.dataset.stage='dark'}catch(e){}</script>
 </head>
 <body>
@@ -64,9 +65,7 @@
       <legend>Header</legend>
       <label class="field"><span>Design</span><select name="header"><!--HEADER-OPTIONS--></select></label>
       <div class="asm-radios" role="radiogroup" aria-label="Header theme">
-        <label class="chip"><input type="radio" name="theme" value="night" checked><span class="swatch" style="--a:#0F1A2B;--b:#5B8CFF" aria-hidden="true"></span>night</label>
-        <label class="chip"><input type="radio" name="theme" value="paper"><span class="swatch" style="--a:#F6F8FB;--b:#2F5BEA" aria-hidden="true"></span>paper</label>
-        <label class="chip"><input type="radio" name="theme" value="ember"><span class="swatch" style="--a:#1E1512;--b:#FF8A4C" aria-hidden="true"></span>ember</label>
+        <!--THEME-RADIOS-->
       </div>
       <div class="asm-choice">
         <label><input type="radio" name="headerSrc" value="library" checked><span>Link to the library’s copy, which says “Your Name”</span></label>
