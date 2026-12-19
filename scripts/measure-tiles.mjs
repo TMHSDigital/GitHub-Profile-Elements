@@ -12,10 +12,15 @@
 //   4. node scripts/build.mjs --offline             (writes the new heights onto the tiles)
 // Set PLAYWRIGHT to the path of a playwright package if it is not installed here, and CHROME to a
 // Chrome or Chromium executable if Playwright has not downloaded its own.
+//
+// Each height is stored with a fingerprint of its tile's markup in site/index.html, and the file with one
+// of styles.css ("$styles"; see scripts/tiles.mjs), so scripts/check.mjs can name the tiles whose height
+// is out of date. Measure the page that site/index.html holds: build first, as in step 1.
 
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { tileHashes, stylesHash } from './tiles.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'site/tile-heights.json');
@@ -58,8 +63,10 @@ for (const [name, [width, height]] of Object.entries(WIDTHS)) {
 await browser.close();
 
 const before = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
-const sorted = Object.fromEntries(Object.entries(heights).sort(([a], [b]) => a.localeCompare(b)));
+const hashes = tileHashes(readFileSync(join(ROOT, 'site/index.html'), 'utf8'));
+const sorted = Object.fromEntries(Object.entries(heights).sort(([a], [b]) => a.localeCompare(b)).map(([id, h]) => [id, [...h, hashes[id] || '']]));
 // One tile per line, so a re-measure shows up in a diff as the tiles that changed.
-writeFileSync(OUT, `{\n${Object.entries(sorted).map(([id, h]) => ` ${JSON.stringify(id)}: [${h.join(', ')}]`).join(',\n')}\n}\n`);
-const changed = Object.keys(sorted).filter((id) => String(before[id]) !== String(sorted[id])).length;
+const lines = [` "$styles": ${JSON.stringify(stylesHash(readFileSync(join(ROOT, 'site/styles.css'), 'utf8')))}`, ...Object.entries(sorted).map(([id, h]) => ` ${JSON.stringify(id)}: ${JSON.stringify(h).replace(/,/g, ', ')}`)];
+writeFileSync(OUT, `{\n${lines.join(',\n')}\n}\n`);
+const changed = Object.keys(sorted).filter((id) => String(before[id]?.slice(0, 2)) !== String(sorted[id].slice(0, 2))).length;
 console.log(`wrote site/tile-heights.json: ${Object.keys(sorted).length} tiles, ${changed} new or changed`);

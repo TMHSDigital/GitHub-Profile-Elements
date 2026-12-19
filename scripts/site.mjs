@@ -5,6 +5,17 @@
 import { THEMES, DEFAULTS, GENERATORS } from '../src/svg.mjs';
 import { assemble, todoHtml, DEFAULT_STATE, defaultOrder } from '../src/assemble.mjs';
 
+// What a tile reserves before it renders when site/tile-heights.json has no height for it, as rendered
+// height in px. The page gets these as CSS custom properties (--fb-*, used by styles.css for
+// contain-intrinsic-size), and a deferred shelf adds them up to reserve its room.
+export const FALLBACK = { badge: 82, noted: 131, figure: 315, divider: 180, block: 525, layout: 920 };
+// contain-intrinsic-size leaves out padding, and badge tiles have 20px of it.
+const BADGE_PAD = 20;
+// The row gap after each item in a deferred shelf (the shelves' gap in styles.css).
+const ROW_GAP = { figure: 40, divider: 28 };
+const sizeKind = (e) => (e.kind === 'badge' ? (e.note ? 'noted' : 'badge') : e.category === 'dividers' ? 'divider' : e.kind === 'block' || e.kind === 'layout' ? e.kind : 'figure');
+export const fallbackCss = () => `<style>:root{${Object.entries(FALLBACK).map(([k, v]) => `--fb-${k}:${k === 'badge' || k === 'noted' ? v - BADGE_PAD : v}px`).join(';')}}</style>`;
+
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const SHORT = { languages: 'Languages', frameworks: 'Frameworks', tools: 'Tools', socials: 'Socials', status: 'Status', cards: 'Stats cards', headers: 'Headers', dividers: 'Dividers', animated: 'Animated', sections: 'Sections', layouts: 'Layouts' };
@@ -132,18 +143,18 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
   // Every shelf after Languages is deferred, except Sections and Layouts: their previews already sit in
   // a <noscript> of their own, and one noscript cannot hold another.
   const deferRows = (key) => key !== 'languages' && key !== 'sections' && key !== 'layouts';
-  // Typical built height of one item and how many columns a shelf has at most, so a deferred shelf
-  // reserves about the room its parts will take.
-  // Measured at desktop, tablet and phone widths: badge rows 82px (131px with a note), figures about
-  // 315px plus a 40px gap, dividers 180px plus 28px. Columns come from styles.css (--cols).
-  const itemHeight = (e) => (e.kind === 'badge' ? (e.note ? 131 : 82) : e.category === 'dividers' ? 208 : 355);
+  // The height of one item plus its row gap, measured where there is a measurement (desktop, or phone
+  // with phone set) and the fallback otherwise, so a deferred shelf reserves about the room its parts
+  // will take: the sum over the shelf's columns (--cols in styles.css).
+  const itemHeight = (e, phone) => (heights[e.id]?.[phone ? 1 : 0] || FALLBACK[sizeKind(e)]) + (ROW_GAP[sizeKind(e)] || 0);
+  const sum = (list, phone) => list.reduce((n, e) => n + itemHeight(e, phone), 0);
   let shelves = '';
   for (const cat of categories) {
     const list = byCat[cat.key] || [];
     const kind = list[0]?.kind || 'misc';
     shelves += `<section class="shelf shelf-${kind}" id="${cat.key}" aria-labelledby="${cat.key}-h">
 <header class="shelf-head"><h2 id="${cat.key}-h">${esc(cat.title)}</h2><span class="shelf-count">${list.length} ${UNIT[cat.key] || 'parts'}</span><p>${inlineMd(cat.intro)}</p></header>
-${deferRows(cat.key) ? `<div class="grid" style="--h:${list.reduce((n, e) => n + itemHeight(e), 0)}px"><noscript class="rows">${list.map(tile).join('\n')}</noscript></div>` : `<div class="grid">${list.map(tile).join('\n')}</div>`}
+${deferRows(cat.key) ? `<div class="grid" style="--h:${sum(list)}px;--h-m:${sum(list, true)}px"><noscript class="rows">${list.map(tile).join('\n')}</noscript></div>` : `<div class="grid">${list.map(tile).join('\n')}</div>`}
 <p class="empty" hidden>No parts here match the filter.</p></section>\n`;
   }
 
@@ -176,6 +187,7 @@ ${deferRows(cat.key) ? `<div class="grid" style="--h:${list.reduce((n, e) => n +
 </form></section>`;
 
   return template
+    .replace('<!--TILE-SIZES-->', () => fallbackCss())
     .replace('<!--BADGE-MAKER-->', () => maker)
     .replace('<!--INDEX-->', () => index)
     .replace('<!--SHELVES-->', () => shelves)

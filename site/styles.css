@@ -144,6 +144,7 @@ html:not(.js) noscript.rows { display: contents; }
 .shelf-image .grid, .shelf-svg .grid { --cols: 2; }
 #dividers .grid { --cols: 1; }
 .grid:has(> noscript.rows) { min-height: calc(var(--h) / var(--cols)); }
+@media (max-width: 640px) { .grid:has(> noscript.rows) { min-height: calc(var(--h-m) / var(--cols)); } }
 .shelf-image .grid, .shelf-svg .grid { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 40px 32px; }
 #dividers .grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 #cards .grid { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
@@ -239,13 +240,14 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
 .tile-layout .stage-doc { max-height: 760px; overflow: auto; }
 /* Every tile skips rendering until it is near the viewport. The reserved heights are the typical
    rendered heights at desktop and phone widths, so tiles barely change size when they render and
-   anchors land where expected. */
-.tile { content-visibility: auto; contain-intrinsic-size: auto 315px; }
-.tile-dividers { contain-intrinsic-size: auto 180px; }
-.tile-badge { contain-intrinsic-size: auto 62px; } /* plus 20px of padding: 82px rendered */
-.tile-noted { contain-intrinsic-size: auto 111px; }
-.tile-block { contain-intrinsic-size: auto 525px; }
-.tile-layout { contain-intrinsic-size: auto 920px; }
+   anchors land where expected. The --fb-* sizes come from FALLBACK in scripts/site.mjs, written into
+   the page's head. */
+.tile { content-visibility: auto; contain-intrinsic-size: auto var(--fb-figure); }
+.tile-dividers { contain-intrinsic-size: auto var(--fb-divider); }
+.tile-badge { contain-intrinsic-size: auto var(--fb-badge); }
+.tile-noted { contain-intrinsic-size: auto var(--fb-noted); }
+.tile-block { contain-intrinsic-size: auto var(--fb-block); }
+.tile-layout { contain-intrinsic-size: auto var(--fb-layout); }
 /* Tiles other than badges carry their own measured heights (scripts/measure-tiles.mjs): --ih at
    desktop widths, --ih-m on phones. The sizes above stay as the fallback for unmeasured tiles. */
 .tile[style*="--ih"] { contain-intrinsic-size: auto var(--ih); }

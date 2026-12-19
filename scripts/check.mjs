@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { imageProblem } from './image-problem.mjs';
 import { wellFormed } from './well-formed.mjs';
+import { staleHeights } from './tiles.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const REMOTE = process.argv.includes('--remote');
@@ -181,3 +182,7 @@ console.log('every image renders');
 const heights = existsSync(join(ROOT, 'site/tile-heights.json')) ? JSON.parse(readFileSync(join(ROOT, 'site/tile-heights.json'), 'utf8')) : {};
 const unmeasured = data.elements.filter((e) => e.kind !== 'badge' && !heights[e.id]).map((e) => e.id);
 if (unmeasured.length) console.warn(`note: ${unmeasured.length} tile(s) have no measured height; run scripts/measure-tiles.mjs: ${unmeasured.join(', ')}`);
+// Measured heights go stale when a tile's markup or the stylesheet changes after measuring.
+const stale = staleHeights(heights, readFileSync(join(ROOT, 'site/index.html'), 'utf8'), readFileSync(join(ROOT, 'site/styles.css'), 'utf8'));
+if (stale.tiles.length) console.warn(`note: ${stale.tiles.length} tile(s) changed since their height was measured; run scripts/measure-tiles.mjs: ${stale.tiles.join(', ')}`);
+if (stale.styles) console.warn('note: site/styles.css changed since tile heights were measured; if the change moves tiles (padding, gaps, breakpoints), run scripts/measure-tiles.mjs');
