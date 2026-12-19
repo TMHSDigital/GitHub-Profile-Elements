@@ -169,12 +169,12 @@ ${deferRows(cat.key) ? `<div class="grid" style="--h:${list.reduce((n, e) => n +
 </form></section>`;
 
   return template
-    .replace('<!--BADGE-MAKER-->', maker)
-    .replace('<!--INDEX-->', index)
-    .replace('<!--SHELVES-->', shelves)
-    .replace('<!--DESIGNS-->', options)
-    .replace('<!--BUILDER-IMG-->', heroSvg)
-    .replace('<!--BUILDER-DATA-->', `<script type="application/json" id="builder-data">${JSON.stringify(custom).replace(/</g, '\\u003c')}</script>`)
+    .replace('<!--BADGE-MAKER-->', () => maker)
+    .replace('<!--INDEX-->', () => index)
+    .replace('<!--SHELVES-->', () => shelves)
+    .replace('<!--DESIGNS-->', () => options)
+    .replace('<!--BUILDER-IMG-->', () => heroSvg)
+    .replace('<!--BUILDER-DATA-->', () => `<script type="application/json" id="builder-data">${JSON.stringify(custom).replace(/</g, '\\u003c')}</script>`)
     .replace(/<!--COUNT-->/g, String(elements.length));
 }
 
@@ -202,13 +202,13 @@ export function renderAssembler({ template, raw, elements, sizes }) {
   const chosen = DEFAULT_STATE.badges.map((id) => `<li><span>${esc(data.badges[id].name)}</span><button type="button" class="chip-x" data-remove="${id}" aria-label="Remove ${esc(data.badges[id].name)}">×</button></li>`).join('');
 
   const html = template
-    .replace('<!--HEADER-OPTIONS-->', headerOpts)
-    .replace('<!--DIVIDER-OPTIONS-->', dividerOpts)
-    .replace('<!--PARTS-->', order.map(partRow).join('\n'))
-    .replace('<!--CHOSEN-->', chosen)
-    .replace('<!--PREVIEW-->', out.html)
+    .replace('<!--HEADER-OPTIONS-->', () => headerOpts)
+    .replace('<!--DIVIDER-OPTIONS-->', () => dividerOpts)
+    .replace('<!--PARTS-->', () => order.map(partRow).join('\n'))
+    .replace('<!--CHOSEN-->', () => chosen)
+    .replace('<!--PREVIEW-->', () => out.html)
     .replace('<!--TODO-->', () => todoHtml(out.todo))
-    .replace('<!--MARKDOWN-->', esc(out.markdown))
+    .replace('<!--MARKDOWN-->', () => esc(out.markdown))
     .replace(/<!--PART-COUNT-->/g, String(Object.keys(data.parts).length))
     .replace(/<!--BADGE-COUNT-->/g, String(Object.keys(data.badges).length));
   return { html, json: JSON.stringify(data) };

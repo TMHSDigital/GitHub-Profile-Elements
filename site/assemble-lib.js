@@ -27,12 +27,14 @@ export function defaultOrder(partIds) {
   return [...(partIds.includes('away') ? ['away'] : []), ...ids.slice(0, at), 'badges', ...ids.slice(at), ...(partIds.includes('footer') ? ['footer'] : [])];
 }
 
+// Replacements are functions, so `$&`, `$'` and `$$` in what someone types stay as typed instead of
+// being read as String.replace patterns.
 export function fillPlaceholders(md, s) {
   let out = md;
-  if (s.handle) out = out.replace(/YOUR_HANDLE/g, s.handle.trim());
-  if (s.repoOne) out = out.replace(/REPO_ONE/g, s.repoOne.trim());
-  if (s.repoTwo) out = out.replace(/REPO_TWO/g, s.repoTwo.trim());
-  if (s.name) out = out.replace(/Your Name/g, s.name.trim());
+  if (s.handle) out = out.replace(/YOUR_HANDLE/g, () => s.handle.trim());
+  if (s.repoOne) out = out.replace(/REPO_ONE/g, () => s.repoOne.trim());
+  if (s.repoTwo) out = out.replace(/REPO_TWO/g, () => s.repoTwo.trim());
+  if (s.name) out = out.replace(/Your Name/g, () => s.name.trim());
   return out;
 }
 
@@ -124,7 +126,7 @@ export function assemble(state, data) {
   const preview = html.join('\n');
   return {
     markdown: `${fillPlaceholders(md.join('\n\n'), s)}\n`,
-    html: s.name.trim() ? preview.replace(/Your Name/g, esc(s.name.trim())) : preview,
+    html: s.name.trim() ? preview.replace(/Your Name/g, () => esc(s.name.trim())) : preview,
     todo: todoFor(pieces, s),
   };
 }
