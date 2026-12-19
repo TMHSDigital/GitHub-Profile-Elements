@@ -76,6 +76,7 @@ The catalog and the SVG generators are data and code; everything you browse is g
 | [`scripts/check.mjs`](scripts/check.mjs) | Fetches every image URL and fails if one is broken, renders an error card, or lost its logo; also fails if an animated SVG ignores reduced motion or an `<img>` of one of our SVGs has alt text that differs from the SVG's own label |
 | [`scripts/image-problem.mjs`](scripts/image-problem.mjs), [`scripts/well-formed.mjs`](scripts/well-formed.mjs) | Shared tests: whether an image response is a working image (used by the build and the check), and whether an SVG is well formed |
 | [`scripts/measure-tiles.mjs`](scripts/measure-tiles.mjs) | Measures each gallery tile's rendered height at desktop and phone widths into `site/tile-heights.json`, so tiles reserve their real size before they render. Needs [Playwright](https://playwright.dev); run it after adding or changing a template or SVG |
+| [`scripts/actions.mjs`](scripts/actions.mjs) | Fails if a workflow uses an action that isn't pinned to a commit SHA; with `--updates` (the weekly CI run) it warns about actions with a newer release |
 | [`scripts/serve.mjs`](scripts/serve.mjs) | Serves the gallery locally with the same layout as GitHub Pages |
 | [`test/`](test/) | Unit tests for the SVG generators, the assembler, the build's HTML rewriting and the SVG check, run with `node --test` |
 | [`site/`](site/) | The gallery, deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) |
@@ -89,6 +90,7 @@ node scripts/build.mjs             # regenerate everything; a new template is re
 node scripts/build.mjs --offline   # regenerate from the caches only (what CI runs); fails on a new template
 node scripts/check.mjs             # verify every image URL and SVG; --remote also fetches this repo's own SVGs
 node --test                        # unit tests
+node scripts/actions.mjs           # workflow actions pinned to SHAs; --updates also lists newer releases
 node scripts/serve.mjs             # preview the gallery at http://127.0.0.1:8080/
 node scripts/measure-tiles.mjs     # with the preview running: re-measure tile heights (see the file for the steps)
 ```
