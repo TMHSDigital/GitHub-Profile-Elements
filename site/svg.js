@@ -99,6 +99,11 @@ const sentence = (s) => (/[.!?…]$/.test(String(s).trim()) ? String(s).trim() :
 
 const theme = (o) => THEMES[o.theme] || THEMES.night;
 const opts = (o) => ({ ...DEFAULTS, ...o });
+// Defaults a design uses in place of the shared ones above. The builder reads these too, so a design
+// opened there shows its own sample text until someone edits the field.
+export const DESIGN_DEFAULTS = {
+  'anim-equalizer': { playingLabel: 'on repeat while I work', playing: 'Music for Airports, Brian Eno' },
+};
 
 /* ---------- headers (1200 x 300) ---------- */
 
@@ -347,7 +352,7 @@ export function animMarquee(input = {}) {
 }
 
 export function animEqualizer(input = {}) {
-  const o = { ...DEFAULTS, playingLabel: 'on repeat while I work', playing: 'Music for Airports, Brian Eno', ...input }; const t = theme(o);
+  const o = { ...DEFAULTS, ...DESIGN_DEFAULTS['anim-equalizer'], ...input }; const t = theme(o);
   const W = 560, H = 72;
   const durs = [0.9, 1.3, 0.7, 1.1, 0.8];
   const bars = durs.map((d, i) => `<rect class="b" x="${24 + i * 9}" y="20" width="6" height="32" rx="2" fill="${t.accent2}" style="animation-duration:${d}s;animation-delay:-${(i * 0.23).toFixed(2)}s"/>`).join('');
@@ -525,7 +530,7 @@ export function headerReceipt(input = {}) {
 <g clip-path="url(#c)"><g transform="rotate(-3 ${px + pw / 2} 150)">
 <path d="M${px} ${py}${zig(py, -1)}V${bottom}${zig(bottom, 1).replace(/L([\d.]+) /g, (m, x) => `L${2 * px + pw - Number(x)} `)}Z" fill="${paper}"/>
 <g font-family="${MONO}" font-size="13" fill="${ink}">
-<text x="${px + pw / 2}" y="${py + 34}" text-anchor="middle" font-weight="700" font-size="15">@${esc(o.handle).toUpperCase()}</text>
+<text x="${px + pw / 2}" y="${py + 34}" text-anchor="middle" font-weight="700" font-size="15">@${esc(String(o.handle).toUpperCase())}</text>
 <text x="${px + pw / 2}" y="${py + 54}" text-anchor="middle" fill="${faint}" font-size="11">PROFILE README · ORDER #${String(hash(o.handle) % 9000 + 1000)}</text>
 <path d="M${px + 22} ${py + 70}H${px + pw - 22}" stroke="${faint}" stroke-dasharray="3 3"/>
 ${rows}

@@ -336,6 +336,16 @@ function el(tag, attrs = {}, ...kids) {
   return n;
 }
 
+// Fields the visitor has typed in. The rest show and use the open design's own defaults
+// (DESIGN_DEFAULTS in svg.js) where it has them, instead of the shared sample text.
+const edited = new Set();
+async function forDesign(vals) {
+  const own = (await svgLib()).DESIGN_DEFAULTS[builder.id] || {};
+  const out = { ...vals };
+  for (const [k, v] of Object.entries(own)) if (!edited.has(k)) out[k] = v;
+  return out;
+}
+
 async function values() {
   if (!builder.values) {
     builder.values = structuredClone((await svgLib()).DEFAULTS);
@@ -362,7 +372,9 @@ $('#fields').addEventListener('input', async (ev) => {
   const { DEFAULTS } = await svgLib();
   const vals = await values();
   const v = fromText[type](input.value);
-  vals[key] = (Array.isArray(v) && !v.length) || (type === 'text' && !input.value.trim()) ? DEFAULTS[key] : v;
+  const empty = (Array.isArray(v) && !v.length) || (type === 'text' && !input.value.trim());
+  vals[key] = empty ? DEFAULTS[key] : v;
+  if (empty) edited.delete(key); else edited.add(key);
   scheduleRender();
 });
 
@@ -375,7 +387,7 @@ async function renderThemes() {
 }
 
 async function renderFields() {
-  const vals = await values();
+  const vals = await forDesign(await values());
   await renderThemes();
   const list = [...(builder.id.startsWith('header-') ? FIELDS.base : []), ...(FIELDS[builder.id] || [])];
   $('#fields').replaceChildren(...list.map(([key, label, type]) => {
@@ -393,7 +405,7 @@ let frame;
 const scheduleRender = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(() => renderBuilder()); };
 async function renderBuilder() {
   const { GENERATORS } = await svgLib();
-  const vals = await values();
+  const vals = await forDesign(await values());
   svgText = GENERATORS[builder.id]({ ...vals, theme: builder.theme });
   const [, w, h] = svgText.match(/<svg[^>]*?width="([\d.]+)" height="([\d.]+)"/) || [];
   const prev = $('#builder-preview');
