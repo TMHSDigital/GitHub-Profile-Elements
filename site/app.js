@@ -397,7 +397,9 @@ async function renderBuilder() {
   prev.replaceChildren(img);
   $('#b-path').textContent = `assets/${fileName()}`;
 }
-const fileName = () => `${builder.id.replace(/^anim-/, '')}.svg`;
+// Every header design saves as header.svg, the file the README assembler's "own header" option and
+// the README point at. Animations keep their own names, since a profile can use several.
+const fileName = () => (builder.id.startsWith('header-') ? 'header.svg' : `${builder.id.replace(/^anim-/, '')}.svg`);
 function builderMarkdown() {
   // The SVG's own label, already escaped, so the alt says exactly what the image says.
   const alt = (svgText.match(/aria-label="([^"]*)"/) || [])[1] || '';

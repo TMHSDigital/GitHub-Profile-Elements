@@ -38,8 +38,9 @@ divider, and gives you `README.md` to copy or download.
 3. Replace the placeholders: `YOUR_HANDLE`, `YOUR_REPO`, `REPO_ONE`, `REPO_TWO`, and the example links.
 
 Headers and the animated SVGs with text in them carry placeholder copy ("Your Name").
-Make your own version with the gallery's builder, save the `.svg` into your profile repository
-(for example `assets/header.svg`), and point the `<img>` at that file. Dividers and the commit
+Make your own version with the gallery's builder and save the `.svg` into your profile repository:
+headers download as `header.svg` and go in `assets/header.svg`, the path the README assembler uses
+for your own header. Then point the `<img>` at that file. Dividers and the commit
 graph have no text and are fine to link straight from this repository.
 
 ## Before you paste
