@@ -56,7 +56,7 @@ export const DEFAULTS = {
 const REDUCED = '@media (prefers-reduced-motion: reduce){*{animation:none!important}}';
 
 export function esc(s) {
-  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
 // Rough advance widths, in em, for the system stacks above.
@@ -223,7 +223,9 @@ export function headerSpectrum(input = {}) {
   let x = x0;
   const segs = o.langs.map(([name, color, pct], i) => {
     const w = (Number(pct) / total) * barW;
-    const s = `<rect x="${x.toFixed(1)}" y="${y}" width="${Math.max(w - 3, 1).toFixed(1)}" height="22" fill="#${String(color).replace('#', '')}"/>`
+    // The color goes into an attribute, so only a hex code gets through; anything else draws muted.
+    const hex = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.test(String(color).trim()) ? `#${String(color).trim().replace('#', '')}` : t.muted;
+    const s = `<rect x="${x.toFixed(1)}" y="${y}" width="${Math.max(w - 3, 1).toFixed(1)}" height="22" fill="${hex}"/>`
       + (w > 84 ? `<text x="${x.toFixed(1)}" y="${y + 54}" font-family="${MONO}" font-size="20" fill="${t.ink}"${fit(name, 20, w - 12, { mono: true })}>${esc(name)}</text><text x="${x.toFixed(1)}" y="${y + 80}" font-family="${MONO}" font-size="17" fill="${t.muted}">${Math.round((pct / total) * 100)}%</text>` : '');
     x += w;
     return s;
@@ -330,6 +332,7 @@ export function animAvailable(input = {}) {
 
 export function animMarquee(input = {}) {
   const o = opts(input); const t = theme(o);
+  if (!o.stack.length) o.stack = DEFAULTS.stack; // an empty strip has no width to repeat
   const W = 900, H = 56, size = 18, gap = 44;
   let x = 0;
   const items = o.stack.map((s) => {

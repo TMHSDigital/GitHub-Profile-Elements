@@ -80,6 +80,7 @@ if you want to build your own tool on top of it.
 ```sh
 node scripts/build.mjs   # regenerate (needs network and the gh CLI only for new templates or images)
 node scripts/check.mjs   # verify every image URL and SVG
+node --test              # unit tests for the SVG generators, the assembler and the build's HTML rewriting
 node scripts/serve.mjs   # preview the gallery at http://127.0.0.1:8080/
 ```
 

@@ -14,6 +14,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { imageProblem } from './image-problem.mjs';
+import { wellFormed } from './well-formed.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const REMOTE = process.argv.includes('--remote');
@@ -95,20 +96,6 @@ function altWalk(dir) {
 altWalk(ROOT);
 
 /* ---------- local SVG checks ---------- */
-
-function wellFormed(svg) {
-  const body = svg.replace(/<!--[^]*?-->/g, '').replace(/<!\[CDATA\[[^]*?\]\]>/g, '').replace(/<\?[^]*?\?>/g, '');
-  const stack = [];
-  for (const m of body.matchAll(/<(\/?)([A-Za-z][\w:.-]*)((?:"[^"]*"|'[^']*'|[^'">])*?)(\/?)>/g)) {
-    const [, close, name, , self] = m;
-    if (self) continue;
-    if (close) { if (stack.pop() !== name) return `unexpected </${name}>`; } else stack.push(name);
-  }
-  if (stack.length) return `unclosed <${stack.at(-1)}>`;
-  if (!/^\s*<svg[\s>]/.test(body)) return 'does not start with <svg>';
-  if (/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-f]+;)/i.test(body)) return 'unescaped &';
-  return null;
-}
 
 function checkLocalSvg(rel, where) {
   const file = join(ROOT, rel);
