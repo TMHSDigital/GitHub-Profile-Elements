@@ -12,6 +12,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import * as C from '../src/catalog.mjs';
 import { GENERATORS, THEMES } from '../src/svg.mjs';
+import { imageProblem } from './image-problem.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OFFLINE = process.argv.includes('--offline');
@@ -295,7 +296,11 @@ if (missing.length && !OFFLINE) {
   await Promise.all(missing.map(async (url) => {
     try {
       const res = await fetch(url, { headers: { 'user-agent': 'profile-elements-build' }, signal: AbortSignal.timeout(30000) });
-      const d = svgSize(await res.text());
+      const body = await res.text();
+      // Record the size of a working image only: an error badge or card has a different size, and a
+      // cached size is never fetched again.
+      if (imageProblem(url, res.status, res.headers.get('content-type') || '', body)) return;
+      const d = svgSize(body);
       if (d) sizes[url] = d;
     } catch { /* leave unsized; the check script reports broken URLs */ }
   }));

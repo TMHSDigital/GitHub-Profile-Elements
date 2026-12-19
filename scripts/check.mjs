@@ -13,6 +13,7 @@
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { imageProblem } from './image-problem.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const REMOTE = process.argv.includes('--remote');
@@ -134,9 +135,6 @@ for (const dir of ['assets']) {
 
 /* ---------- remote checks ---------- */
 
-const SHIELDS_ERRORS = /^(invalid|not found|repo not found|inaccessible|no releases or repo not found|resource not found|unable to select next github token from pool|custom badge not found|domain is blocked|bad request|unknown error|unparseable json response|no tags found|no status|workflow not found|branch not found)$/i;
-const CARD_ERRORS = /(Something went wrong|Could not fetch|Could not find|Could not resolve|Maximum retries exceeded|User not found|Repo not found|Missing params|Bad credentials|An unexpected error|Please add an? (username|user))/i;
-
 async function fetchCheck(url) {
   let res, body;
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -150,21 +148,7 @@ async function fetchCheck(url) {
     await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
   }
   if (!res.status) return `network error: ${res.error}`;
-  if (res.status !== 200) return `HTTP ${res.status}`;
-  const type = res.headers.get('content-type') || '';
-  if (!type.startsWith('image/')) return `content-type ${type || 'missing'}`;
-  const host = new URL(url).hostname;
-  if (host === 'img.shields.io') {
-    const title = (body.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
-    const message = title.includes(': ') ? title.split(': ').slice(1).join(': ') : title;
-    if (SHIELDS_ERRORS.test(message.trim())) return `badge says "${title}"`;
-    if (new URL(url).searchParams.get('logo') && !body.includes('<image')) return 'logo missing (unknown Simple Icons slug?)';
-  } else if (type.includes('svg')) {
-    const text = [...body.matchAll(/>([^<]{3,})</g)].map((m) => m[1]).join(' ');
-    const hit = text.match(CARD_ERRORS);
-    if (hit) return `image renders an error: "${text.slice(Math.max(0, hit.index - 20), hit.index + 80).trim()}"`;
-  }
-  return null;
+  return imageProblem(url, res.status, res.headers.get('content-type') || '', body);
 }
 
 const failures = [...local];
