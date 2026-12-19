@@ -252,9 +252,18 @@ $('#filter').addEventListener('input', (ev) => {
   clearTimeout(filterFrame);
   filterFrame = setTimeout(() => applyFilter(ev.target.value.trim().toLowerCase()), 90);
 });
+// The names a shelf that is not built yet would filter on, read from its source text: far cheaper
+// than building every shelf to match against (the same data-name or data-alt each tile carries).
+const waitingNames = new WeakMap();
+const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+function namesIn(src) {
+  if (!waitingNames.has(src)) waitingNames.set(src, [...src.textContent.matchAll(/<article [^>]*?data-(?:name|alt)="([^"]*)"/g)].map((m) => unesc(m[1]).toLowerCase()));
+  return waitingNames.get(src);
+}
 function applyFilter(q) {
   if (stream) stream.stop();
-  if (q) buildAllRows();
+  // Build only the shelves with a match; the others stay as source text and show as empty.
+  if (q) for (const src of $$('noscript.rows')) if (namesIn(src).some((n) => n.includes(q))) buildRows(src);
   let shown = 0;
   for (const t of tiles) {
     const hide = !!q && !(t.dataset.name || t.dataset.alt.toLowerCase()).includes(q);
@@ -264,17 +273,21 @@ function applyFilter(q) {
     t.hidden = hide;
     if (!hide) shown++;
   }
+  let total = tiles.length;
   for (const s of $$('.shelf')) {
     const own = $$('.tile', s);
-    if (!own.length) continue;
-    const any = own.some((t) => !t.hidden);
+    const waiting = $('noscript.rows', s);
+    if (waiting) total += namesIn(waiting).length;
+    if (!own.length && !waiting) continue;
+    // A shelf still waiting to be built had no match (it would have been built above).
+    const any = waiting ? !q : own.some((t) => !t.hidden);
     $('.empty', s).hidden = any;
     if (!any) $('.empty', s).textContent = `No parts here match “${q}”. Try another word, or make one in the badge maker.`;
     s.classList.toggle('is-empty', !any);
   }
   if ('IntersectionObserver' in window) startStream(); else releaseAll();
   clearTimeout(filterTimer);
-  filterTimer = setTimeout(() => { filterStatus.textContent = q ? `${shown} of ${tiles.length} elements match “${q}”` : `Showing all ${tiles.length} elements`; }, 400);
+  filterTimer = setTimeout(() => { filterStatus.textContent = q ? `${shown} of ${total} elements match “${q}”` : `Showing all ${total} elements`; }, 400);
 }
 
 /* ---------- index highlight ---------- */

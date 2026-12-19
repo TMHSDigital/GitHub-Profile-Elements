@@ -93,11 +93,17 @@ function update() {
     const out = assemble(state, data);
     markdown = out.markdown;
     $('#asm-md code').textContent = markdown;
-    $('#asm-preview .markdown-body').innerHTML = out.html; // built from this site's own pre-rendered parts
+    // Rewritten only when it changes (a handle, for one, isn't in the preview): replacing it reloads
+    // every image and restarts the animated SVGs.
+    if (out.html !== previewHtml) {
+      previewHtml = out.html;
+      $('#asm-preview .markdown-body').innerHTML = out.html; // built from this site's own pre-rendered parts
+      setStage(document.documentElement.dataset.stage || 'light', false);
+    }
     showTodo(out.todo);
-    setStage(document.documentElement.dataset.stage || 'light', false);
   });
 }
+let previewHtml = null;
 // "Still to fill in": rewritten only when it changes, so an open list stays open as you type.
 const todoBox = $('#asm-todo');
 function showTodo(todo) {
