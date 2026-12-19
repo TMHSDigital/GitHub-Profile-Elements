@@ -977,7 +977,14 @@ function wrap(text, size, maxW, maxLines = 3, o = {}) {
   return lines;
 }
 
-const lettersOf = (s) => [...String(s).toUpperCase()].filter((c) => /[A-Z0-9]/.test(c));
+// The letters of a word as crossword cells: one per character as people read it (a grapheme, so an
+// accent or a combining vowel sign stays with its letter), in any script, digits included.
+const graphemes = (s) => (typeof Intl !== 'undefined' && Intl.Segmenter
+  ? [...new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(s)].map((g) => g.segment)
+  : [...s]);
+const lettersOf = (s) => graphemes(String(s).normalize('NFC').toLocaleUpperCase()).filter((c) => /[\p{L}\p{N}]/u.test(c));
+// Cells cross on the same letter, accents aside: José across can share its E with a word down.
+const baseLetter = (c) => c.normalize('NFD').replace(/\p{M}/gu, '');
 
 // Crossword: your name across, a word for what you do down, sharing a letter; the tagline is the clue.
 export function headerCrossword(input = {}) {
@@ -988,7 +995,7 @@ export function headerCrossword(input = {}) {
   if (down.length > 8) down = [];
   let best = null;
   across.forEach((a, ai) => down.forEach((d, di) => {
-    if (a !== d) return;
+    if (baseLetter(a) !== baseLetter(d)) return;
     const score = Math.abs(di - (down.length - 1) / 2) + Math.abs(ai - (across.length - 1) / 2) * 0.3;
     if (!best || score < best.score) best = { ai, di, score };
   }));
@@ -1006,6 +1013,8 @@ export function headerCrossword(input = {}) {
     + (num ? `<text x="${x + 4}" y="${y + Math.round(s * 0.27)}" font-family="${SANS}" font-size="${Math.max(9, Math.round(s * 0.24))}" fill="${t.muted}">${num}</text>` : '')
     + `<text x="${x + s / 2}" y="${(y + s * 0.74).toFixed(1)}" text-anchor="middle" font-family="${SANS}" font-size="${Math.round(s * 0.54)}" font-weight="600" fill="${t.ink}">${esc(ch)}</text>`;
   const cells = across.map((c, i) => cell(x0 + i * s, yA, c, i === 0 ? numA : (best && i === best.ai && best.di === 0 ? numD : 0), best && i === best.ai));
+  // A name with no letters or digits at all (only symbols or emoji) still appears, as plain text.
+  if (!across.length) cells.push(`<text x="${x0}" y="${H / 2 + 16}" font-family="${SANS}" font-size="44" font-weight="700" fill="${t.ink}">${esc(o.name)}</text>`);
   if (best) down.forEach((c, j) => { if (j !== best.di) cells.push(cell(xD, top + j * s, c, j === 0 ? numD : 0, false)); });
   const enumOf = (str) => String(str).trim().split(/[\s-]+/).map((w) => lettersOf(w).length).filter(Boolean).join(',');
   const cx = Math.max(x0 + across.length * s + 84, 560), cw = W - 60 - cx;
