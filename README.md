@@ -89,6 +89,8 @@ node scripts/build.mjs             # regenerate everything; a new template is re
                                    # `gh auth login` once, and a new image is fetched to record its size
 node scripts/build.mjs --offline   # regenerate from the caches only (what CI runs); fails on a new template
 node scripts/check.mjs             # verify every image URL and SVG; --remote also fetches this repo's own SVGs
+node scripts/check.mjs --changed   # fetch only image URLs that aren't in the last commit (pull requests do this)
+node scripts/check.mjs --local     # no network: relative images, alt text, local SVGs, reduced motion
 node --test                        # unit tests
 node scripts/actions.mjs           # workflow actions pinned to SHAs; --updates also lists newer releases
 node scripts/serve.mjs             # preview the gallery at http://127.0.0.1:8080/
@@ -110,7 +112,7 @@ offline and fails if they differ.
 - **A badge:** add one line to the matching list in `src/catalog.mjs` (the comment above each list
   gives its format), run `node scripts/build.mjs`, then `node scripts/check.mjs`. The check catches a
   Simple Icons slug that doesn't exist, which would otherwise render as a badge with a silently
-  missing logo.
+  missing logo. `--changed` checks just the URLs you added, which is quicker.
 - **A section:** write `sections/<id>.md` and add `{ id, name, blurb }` to `sections` in
   `src/catalog.mjs`. Use `YOUR_HANDLE`, `REPO_ONE` and `REPO_TWO` where the reader's own details go;
   the previews fill them with a sample account. Run `node scripts/build.mjs` (signed in with

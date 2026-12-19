@@ -18,6 +18,9 @@ jobs:
       # Actions are pinned to commit SHAs; scripts/actions.mjs checks that, and the weekly run reports
       # newer releases.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # A pull request's merge commit and its first parent (the base branch), for check.mjs --changed.
+          fetch-depth: ${{ github.event_name == 'pull_request' && 2 || 1 }}
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
@@ -35,4 +38,6 @@ jobs:
           node scripts/build.mjs --offline
           git diff --exit-code || { echo "::error::Run node scripts/build.mjs and commit the result."; exit 1; }
       - name: Every image renders
-        run: node scripts/check.mjs ${{ github.event_name == 'pull_request' && ' ' || '--remote' }}
+        # A pull request fetches only the image URLs it adds, so an outage of a stats service can't fail an
+        # unrelated change; pushes to main and the weekly run fetch every URL, this repo's own SVGs included.
+        run: node scripts/check.mjs ${{ github.event_name == 'pull_request' && '--changed=HEAD^1' || '--remote' }}

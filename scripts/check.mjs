@@ -8,17 +8,23 @@
 //    requested logo is missing; stats cards are rejected when they render an error message.
 //  - This repo's raw.githubusercontent.com URLs are checked against the local file (exists and is
 //    well-formed SVG) unless --remote is given, in which case they are fetched like the rest.
-// Usage: node scripts/check.mjs [--remote] [--verbose]
+//  - --local fetches nothing: only the checks that need no network (relative images, alt text, local
+//    SVGs, reduced motion). --changed[=<git ref>] fetches only the URLs that are not already in <ref>
+//    (default HEAD), so a change is checked for what it adds; CI does this on pull requests.
+// Usage: node scripts/check.mjs [--remote | --local | --changed[=<ref>]] [--verbose]
 
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { imageProblem } from './image-problem.mjs';
 import { wellFormed } from './well-formed.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const REMOTE = process.argv.includes('--remote');
 const VERBOSE = process.argv.includes('--verbose');
+const LOCAL = process.argv.includes('--local');
+const CHANGED = process.argv.find((a) => a === '--changed' || a.startsWith('--changed='));
 const data = JSON.parse(readFileSync(join(ROOT, 'site/data.json'), 'utf8'));
 const OWN_RAW = data.raw;
 
@@ -138,9 +144,17 @@ async function fetchCheck(url) {
   return imageProblem(url, res.status, res.headers.get('content-type') || '', body);
 }
 
+// With --changed, the URLs already in the base commit: every URL-like token in its Markdown, HTML and
+// data.json. Anything not found there counts as new and is fetched.
+function urlsAt(ref) {
+  const out = execFileSync('git', ['grep', '-h', '-o', '-I', '-E', 'https?://[^"<>)\\\\[:space:]]+', ref, '--', '*.md', '*.html', 'site/data.json'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
+  return new Set(out.split('\n').map((u) => u.replace(/&amp;/g, '&')));
+}
+const known = CHANGED ? urlsAt(CHANGED.split('=')[1] || 'HEAD') : null;
+
 const failures = [...local];
 const list = [...urls.keys()];
-let done = 0;
+let fetched = 0, skipped = 0;
 const queue = [...list];
 async function worker() {
   while (queue.length) {
@@ -148,15 +162,15 @@ async function worker() {
     const where = [...urls.get(url)].slice(0, 2).join(', ');
     let err;
     if (!REMOTE && url.startsWith(`${OWN_RAW}/`)) err = checkLocalSvg(url.slice(OWN_RAW.length + 1), where);
-    else err = await fetchCheck(url);
-    done++;
+    else if (LOCAL || known?.has(url)) { skipped++; continue; }
+    else { fetched++; err = await fetchCheck(url); }
     if (err) failures.push(`${url}\n    ${err}\n    used in ${where}`);
     else if (VERBOSE) console.log(`ok  ${url}`);
   }
 }
 await Promise.all(Array.from({ length: 8 }, worker));
 
-console.log(`checked ${list.length} image URLs and ${local.length ? 'found local problems' : 'all local SVG files'}`);
+console.log(`checked ${list.length - skipped} of ${list.length} image URLs (${fetched} fetched${skipped ? `, ${skipped} left out by ${LOCAL ? '--local' : '--changed'}` : ''}) and ${local.length ? 'found local problems' : 'all local SVG files'}`);
 if (failures.length) {
   console.error(`\n${failures.length} problem(s):\n\n${failures.join('\n\n')}`);
   process.exit(1);
