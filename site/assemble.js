@@ -1,6 +1,6 @@
 // README assembler: the page arrives with the default README already rendered.
 // This script loads the parts (assemble.json) and rebuilds the README as you change the form.
-import { assemble, todoHtml, DEFAULT_STATE } from './assemble-lib.js';
+import { assemble, todoHtml, DEFAULT_STATE, defaultOrder } from './assemble-lib.js';
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -58,12 +58,26 @@ function readForm() {
   state.on = $$('.part', partsList).filter((li) => $('input', li).checked).map((li) => li.dataset.id);
 }
 
+// A saved order, with any part it doesn't know (one added to the catalog since it was saved) put
+// where the default order has it: right after the closest part before it that is already placed.
+function mergeOrder(saved, all) {
+  const def = defaultOrder(all);
+  const out = (Array.isArray(saved) ? saved : []).filter((id, i, a) => all.includes(id) && a.indexOf(id) === i);
+  def.forEach((id, i) => {
+    if (out.includes(id)) return;
+    let at = 0;
+    for (let j = i - 1; j >= 0; j--) { const k = out.indexOf(def[j]); if (k >= 0) { at = k + 1; break; } }
+    out.splice(at, 0, id);
+  });
+  return out;
+}
+
 function writeForm() {
   for (const name of ['name', 'handle', 'repoOne', 'repoTwo', 'badgesTitle', 'header', 'divider']) form.elements[name].value = state[name];
   for (const r of form.elements.theme) r.checked = r.value === state.theme;
   for (const r of form.elements.headerSrc) r.checked = r.value === state.headerSrc;
   const rows = Object.fromEntries($$('.part', partsList).map((li) => [li.dataset.id, li]));
-  for (const id of state.order) if (rows[id]) partsList.append(rows[id]);
+  for (const id of mergeOrder(state.order, Object.keys(rows))) partsList.append(rows[id]);
   for (const li of Object.values(rows)) $('input', li).checked = state.on.includes(li.dataset.id);
   renderChosen();
 }
