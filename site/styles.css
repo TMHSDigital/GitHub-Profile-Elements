@@ -245,6 +245,10 @@ html[data-stage="dark"] .markdown-body pre { background: #151B23; }
 .tile-noted { contain-intrinsic-size: auto 111px; }
 .tile-block { contain-intrinsic-size: auto 525px; }
 .tile-layout { contain-intrinsic-size: auto 920px; }
+/* Tiles other than badges carry their own measured heights (scripts/measure-tiles.mjs): --ih at
+   desktop widths, --ih-m on phones. The sizes above stay as the fallback for unmeasured tiles. */
+.tile[style*="--ih"] { contain-intrinsic-size: auto var(--ih); }
+@media (max-width: 640px) { .tile[style*="--ih"] { contain-intrinsic-size: auto var(--ih-m); } }
 /* content-visibility: auto still lays each tile out once before it knows it is off screen, which on a
    phone made the first layout of this page one 650 ms task. So while the page streams in, tiles are
    hidden outright, keeping the same reserved heights; app.js releases those near the viewport first

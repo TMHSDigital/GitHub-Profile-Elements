@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir _site
           cp -r site/. _site/
-          rm -f _site/render-cache.json _site/image-sizes.json _site/template.html _site/assemble-template.html
+          rm -f _site/render-cache.json _site/image-sizes.json _site/tile-heights.json _site/template.html _site/assemble-template.html
           cp -r assets _site/assets
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5

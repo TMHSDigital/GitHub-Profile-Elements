@@ -48,7 +48,7 @@ export function makeRewriter({ raw, sizes }) {
     .replace(/<themed-picture[^>]*>|<\/themed-picture>/g, '');
 }
 
-export function renderSite({ template, raw, elements, categories, sizes }) {
+export function renderSite({ template, raw, elements, categories, sizes, heights = {} }) {
   const local = (url) => (url && url.startsWith(`${raw}/assets/`) ? url.slice(raw.length + 1) : url);
   const dims = (url) => {
     const d = sizes[url];
@@ -56,6 +56,12 @@ export function renderSite({ template, raw, elements, categories, sizes }) {
   };
   const byCat = {};
   for (const e of elements) (byCat[e.category] ||= []).push(e);
+  // Each tile's rendered height at desktop and phone widths (site/tile-heights.json, written by
+  // scripts/measure-tiles.mjs), reserved by styles.css until the tile renders.
+  const reserve = (e) => {
+    const h = heights[e.id];
+    return h ? ` style="--ih:${h[0]}px;--ih-m:${h[1]}px"` : '';
+  };
 
   /* ---------- index ---------- */
   let index = '';
@@ -93,7 +99,7 @@ ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}</article>`;
       !e.custom && themes.length ? `<a class="btn btn-sm btn-quiet" href="${esc(local(themes[0].url))}" download="${e.id}.svg" data-download>Download<span class="visually-hidden"> ${esc(e.name)}</span></a>` : '',
     ].join('');
     const service = e.service ? `<p class="blurb">Served by <a href="${esc(e.serviceUrl)}">${esc(e.service)}</a>, which you can also host yourself.</p>` : '';
-    return `<article class="tile tile-image tile-${e.category}" id="${e.id}" data-name="${esc(`${e.name} ${e.service || ''} ${e.blurb || ''}`.toLowerCase())}" data-first="${esc(themes[0]?.url || '')}">
+    return `<article class="tile tile-image tile-${e.category}" id="${e.id}" data-name="${esc(`${e.name} ${e.service || ''} ${e.blurb || ''}`.toLowerCase())}" data-first="${esc(themes[0]?.url || '')}"${reserve(e)}>
 <div class="stage"><img src="${esc(local(e.preview))}" alt=""${dims(e.preview)} loading="lazy" decoding="async"${e.width ? ` style="--w:${e.width}px"` : ''}></div>
 <div class="spec"><h3>${esc(e.name)}</h3>${chips}<div class="actions">${actions}</div>
 ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
@@ -105,7 +111,7 @@ ${e.blurb ? `<p class="blurb">${esc(e.blurb)}</p>` : ''}${service}
   // Template previews are a third of the page's elements. They ship inside <noscript>: with scripting
   // on that is plain text, and app.js builds the preview when the tile is released; with scripting
   // off the browser renders it as usual.
-  const blockTile = (e) => `<article class="tile tile-block tile-${e.kind}" id="${e.id}" data-name="${esc(`${e.name} ${e.blurb}`.toLowerCase())}">
+  const blockTile = (e) => `<article class="tile tile-block tile-${e.kind}" id="${e.id}" data-name="${esc(`${e.name} ${e.blurb}`.toLowerCase())}"${reserve(e)}>
 <div class="spec"><h3>${esc(e.name)}</h3><button type="button" class="btn btn-sm" data-copy="source" aria-label="Copy Markdown for ${esc(e.name)}">Copy Markdown</button>
 <p class="blurb">${esc(e.blurb)}</p></div>
 <div class="stage stage-doc"><noscript class="doc"><div class="markdown-body">${rewriteRendered(e.rendered)}</div></noscript></div>

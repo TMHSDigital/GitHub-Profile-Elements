@@ -191,3 +191,8 @@ if (failures.length) {
   process.exit(1);
 }
 console.log('every image renders');
+
+// Tiles without a measured height reserve a generic one and can shift the page as they render.
+const heights = existsSync(join(ROOT, 'site/tile-heights.json')) ? JSON.parse(readFileSync(join(ROOT, 'site/tile-heights.json'), 'utf8')) : {};
+const unmeasured = data.elements.filter((e) => e.kind !== 'badge' && !heights[e.id]).map((e) => e.id);
+if (unmeasured.length) console.warn(`note: ${unmeasured.length} tile(s) have no measured height; run scripts/measure-tiles.mjs: ${unmeasured.join(', ')}`);

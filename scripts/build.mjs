@@ -304,7 +304,9 @@ const remoteSizes = Object.fromEntries(Object.entries(sizes).filter(([u, d]) => 
 write(SIZES_FILE, JSON.stringify(remoteSizes, null, 1));
 
 const { renderSite } = await import('./site.mjs');
-write('site/index.html', renderSite({ template: read('site/template.html'), raw: C.RAW, elements, categories, sizes }));
+// Rendered tile heights, measured by scripts/measure-tiles.mjs.
+const heights = existsSync(p('site/tile-heights.json')) ? JSON.parse(read('site/tile-heights.json')) : {};
+write('site/index.html', renderSite({ template: read('site/template.html'), raw: C.RAW, elements, categories, sizes, heights }));
 const { renderAssembler } = await import('./site.mjs');
 const asm = renderAssembler({ template: read('site/assemble-template.html'), raw: C.RAW, elements, sizes });
 write('site/assemble.html', asm.html);
