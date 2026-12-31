@@ -312,9 +312,28 @@ function el(tag, attrs = {}, ...kids) {
   return n;
 }
 
-// Fields the visitor has typed in. The rest show and use the open design's own defaults
-// (DESIGN_DEFAULTS in svg.js) where it has them, instead of the shared sample text.
-const edited = new Set();
+// Keep just the edited fields as text. Reuse the input parsers for lists and
+// leave every other field free to pick up the current design's defaults.
+const edited = new Map();
+function stored(key) {
+  try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
+}
+function saveBuilder() {
+  const state = { theme: builder.theme, fields: Object.fromEntries(edited) };
+  try { localStorage.setItem('gpe-builder', JSON.stringify(state)); } catch {}
+}
+
+const saved = stored('gpe-builder');
+const profile = saved?.fields ? null : stored('gpe-readme');
+if (typeof saved?.theme === 'string') builder.theme = saved.theme;
+// The first design's inputs are already on the page. Prefill them without
+// replacing a focused field while the generators load.
+for (const input of $$('#fields [data-key]')) {
+  const key = input.dataset.key;
+  const value = saved?.fields?.[key] ?? (key === 'name' || key === 'handle' ? profile?.[key] : null);
+  if (typeof value === 'string' && value.trim() && input.value === input.defaultValue) input.value = value;
+}
+
 async function forDesign(vals) {
   const own = (await svgLib()).DESIGN_DEFAULTS[builder.id] || {};
   const out = { ...vals };
@@ -323,19 +342,34 @@ async function forDesign(vals) {
 }
 
 async function values() {
+  const { DEFAULTS, FIELDS } = await svgLib();
   if (!builder.values) {
-    builder.values = structuredClone((await svgLib()).DEFAULTS);
+    builder.values = structuredClone(DEFAULTS);
+    for (const [key, , type] of Object.values(FIELDS).flat()) {
+      const text = saved?.fields?.[key];
+      if (typeof text !== 'string' || !text.trim()) continue;
+      const value = fromText[type](text);
+      if (!value.length) continue;
+      edited.set(key, text);
+      builder.values[key] = value;
+    }
     // keep anything typed into the pre-rendered inputs before the module arrived
-    for (const input of $$('#fields [data-key]')) builder.values[input.dataset.key] = fromText[input.dataset.type](input.value) || builder.values[input.dataset.key];
+    for (const input of $$('#fields [data-key]')) {
+      const { key, type } = input.dataset;
+      if (input.value !== input.defaultValue && input.value.trim()) edited.set(key, input.value);
+      builder.values[key] = fromText[type](input.value) || builder.values[key];
+    }
   }
   return builder.values;
 }
 
 // Theme chips: one delegated handler, works for the pre-rendered chips too.
-$('#theme-row').addEventListener('click', (ev) => {
+$('#theme-row').addEventListener('click', async (ev) => {
   const chip = ev.target.closest('.chip');
   if (!chip) return;
   builder.theme = chip.textContent.trim();
+  await values();
+  saveBuilder();
   for (const c of $$('#theme-row .chip')) c.setAttribute('aria-pressed', String(c === chip));
   scheduleRender();
 });
@@ -350,7 +384,8 @@ $('#fields').addEventListener('input', async (ev) => {
   const v = fromText[type](input.value);
   const empty = (Array.isArray(v) && !v.length) || (type === 'text' && !input.value.trim());
   vals[key] = empty ? DEFAULTS[key] : v;
-  if (empty) edited.delete(key); else edited.add(key);
+  if (empty) edited.delete(key); else edited.set(key, input.value);
+  saveBuilder();
   scheduleRender();
 });
 
@@ -464,3 +499,4 @@ if (maker) {
 /* ---------- deep links to customizable SVGs ---------- */
 
 if (hashId && CUSTOM.some((c) => c.id === hashId)) openBuilder(hashId);
+else if (saved || profile?.name || profile?.handle) renderThemes().then(renderBuilder);
